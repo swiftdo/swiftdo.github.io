@@ -108,6 +108,42 @@ function urlToRepoFile(pathname: string): string {
   return `docs${pathname.replace(/\/$/, '')}/index.md`
 }
 
+/**
+ * 文件 -> 手写的「内容最后修订时间」（仓库相对路径 -> ISO 时间串）。
+ *
+ * sitemap 的 lastmod 与 JSON-LD 的 dateModified 都优先用它，取不到再退回 git 时间。
+ * 为什么需要这一层：git 时间回答的是「这个文件动过吗」，不是「这篇内容改过吗」。
+ * 一次目录迁移会让几百个页面在同秒更新（本站 2026-10-30 就是 338 条同 lastmod），
+ * 而「所有 URL 同一个时间戳」正是 Google 判定 lastmod 不可信、进而整站忽略的模式。
+ * frontmatter 里写 updateTime 是作者主动声明的「这篇真的改了」，比推测可靠。
+ */
+let updateTimeCache: Map<string, string> | null = null
+
+function collectUpdateTime(): Map<string, string> {
+  updateTimeCache ??= (() => {
+    const map = new Map<string, string>()
+    for (const full of listMarkdownFiles(DOCS_DIR)) {
+      const raw = readFrontmatter(full).updateTime
+      if (!raw)
+        continue
+      const time = new Date(raw)
+      if (Number.isNaN(time.getTime())) {
+        console.warn(`[lastmod] updateTime 无法解析，已忽略：${path.relative(DOCS_DIR, full)} -> ${raw}`)
+        continue
+      }
+      const repoRel = `docs/${path.relative(DOCS_DIR, full)}`.split(path.sep).join('/')
+      map.set(repoRel, time.toISOString())
+    }
+    return map
+  })()
+  return updateTimeCache
+}
+
+/** 页面文件的最后修改时间：手写 updateTime 优先，其次 git 提交时间 */
+function contentModified(repoRel: string): string | undefined {
+  return collectUpdateTime().get(repoRel) ?? gitLastmod().get(repoRel)
+}
+
 function xmlEscape(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
@@ -522,7 +558,6 @@ export default defineConfig({
     // 正文为空的占位页（SwiftUI API 索引、SwiftPM 文档占位等）标了 sitemap: false
     transformItems: (items) => {
       const excluded = collectSitemapExcluded()
-      const lastmod = collectGitLastmod()
       return items
         .filter((item) => {
           const pathname = new URL(item.url, 'https://oldbird.run').pathname
@@ -530,7 +565,7 @@ export default defineConfig({
         })
         .map((item) => {
           const pathname = new URL(item.url, 'https://oldbird.run').pathname
-          const fileTime = lastmod.get(urlToRepoFile(pathname))
+          const fileTime = contentModified(urlToRepoFile(pathname))
           if (fileTime)
             item.lastmod = fileTime
           return item
@@ -549,9 +584,10 @@ export default defineConfig({
     const isArticle = pageData.relativePath.startsWith('article/')
     const fm = pageData.frontmatter
 
-    // 修改时间取 git 提交时间：frontmatter 里没有可靠的手写 dateModified，
-    // 而「这份资料多久没更新」是引擎判断能不能引用的主要信号之一
-    const modified = gitLastmod().get(`docs/${pageData.relativePath}`)
+    // 修改时间：frontmatter 的 updateTime 优先，没有就退回 git 提交时间。
+    // 「这份资料多久没更新」是引擎判断能不能引用的主要信号之一，
+    // 而 git 时间会被批量迁移污染，所以手写的那份更可信。
+    const modified = contentModified(`docs/${pageData.relativePath}`)
 
     fm.head ??= []
     fm.head.push(

@@ -4,6 +4,8 @@ export interface Frontmatter {
   title?: string
   permalink?: string
   sitemap?: string
+  /** 内容最后一次「真的改过」的时间，优先作为 sitemap lastmod 与 JSON-LD dateModified */
+  updateTime?: string
   [key: string]: string | undefined
 }
 

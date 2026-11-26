@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" width="680" height="428" role="img" aria-labelledby="stGateT stGateD">
+  <title id="stGateT">react-components 的三道闸门与 AST 校验器</title>
+  <desc id="stGateD">三个 Phase 各自有一个必须先满足的 GATE：取回并目视审查全部截图、用本项目令牌覆盖 style-guide.json、组件满足架构规则。最后一道由 validate.js 用 SWC 解析 AST 完成，检查 Props 接口是否导出、是否出现硬编码颜色、是否把 HTML 标签当 JSX 用，不通过则 CI 失败。</desc>
+  <defs>
+    <marker id="stGateArw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8b8f9a"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9.5px; letter-spacing: 1px; }
+      .ph { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 10.5px; }
+      .gate { fill: #8a4a34; font-size: 10.5px; }
+      .gl { fill: #b4543c; font-size: 9px; letter-spacing: 1.2px; }
+      .foot { fill: #52565f; font-size: 11.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="428" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">每一步都有闸门，最后一道是机器判定</text>
+  <text class="t sub" x="32" y="68">SKILL.md 反复写 MUST / PROHIBITED，但真正不会被人情说服的是 CI 里那条命令</text>
+
+  <rect x="32" y="90" width="196" height="196" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="46" y="112">PHASE 1</text>
+  <text class="t ph" x="46" y="134">取回与联网</text>
+  <text class="t body" x="46" y="156">每个 screen 都走 get_screen</text>
+  <text class="t body" x="46" y="172">用 fetch-stitch.sh 下载</text>
+  <text class="t body" x="46" y="188">截图 URL 补 =w宽度</text>
+  <text class="t body" x="46" y="204">目视审查每张 png</text>
+  <rect x="40" y="220" width="180" height="52" rx="4" fill="#faf4f1"/>
+  <rect x="40" y="220" width="3" height="52" rx="1.5" fill="#b4543c"/>
+  <text class="t gl" x="52" y="236">GATE</text>
+  <text class="t gate" x="52" y="252">全部下载完且看过图</text>
+  <text class="t gate" x="52" y="266">才能进下一阶段</text>
+
+  <rect x="242" y="90" width="196" height="196" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="256" y="112">PHASE 2</text>
+  <text class="t ph" x="256" y="134">抽样式</text>
+  <text class="t body" x="256" y="156">从 HTML 的 head 里</text>
+  <text class="t body" x="256" y="172">读 tailwind.config</text>
+  <text class="t body" x="256" y="188">颜色 / 字体 / 间距 / 圆角</text>
+  <text class="t body" x="256" y="204">覆盖 style-guide.json</text>
+  <rect x="250" y="220" width="180" height="52" rx="4" fill="#faf4f1"/>
+  <rect x="250" y="220" width="3" height="52" rx="1.5" fill="#b4543c"/>
+  <text class="t gl" x="262" y="236">GATE</text>
+  <text class="t gate" x="262" y="252">令牌必须来自本项目</text>
+  <text class="t gate" x="262" y="266">上一个项目的残留不算</text>
+
+  <rect x="452" y="90" width="196" height="196" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="466" y="112">PHASE 3</text>
+  <text class="t ph" x="466" y="134">架构规则</text>
+  <text class="t body" x="466" y="156">一屏一个文件，不许整页堆</text>
+  <text class="t body" x="466" y="172">逻辑挪进 src/hooks</text>
+  <text class="t body" x="466" y="188">文案挪进 mockData.ts</text>
+  <text class="t body" x="466" y="204">href="#" 换成 Router Link</text>
+  <rect x="460" y="220" width="180" height="52" rx="4" fill="#faf4f1"/>
+  <rect x="460" y="220" width="3" height="52" rx="1.5" fill="#b4543c"/>
+  <text class="t gl" x="472" y="236">GATE</text>
+  <text class="t gate" x="472" y="252">违反任一条，validate</text>
+  <text class="t gate" x="472" y="266">直接报错退出</text>
+
+  <line x1="330" y1="290" x2="330" y2="304" stroke="#8b8f9a" stroke-width="1" marker-end="url(#stGateArw)"/>
+
+  <rect x="32" y="308" width="616" height="86" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="308" width="4" height="86" rx="2" fill="#b4543c"/>
+  <text class="t lab" x="48" y="328">MACHINE CHECK · node scripts/validate.js</text>
+  <text class="mono" x="48" y="348" font-size="11" fill="#33363e">swc.parse(tsx) → 遍历 AST</text>
+
+  <text class="t body" x="48" y="372">· Props 接口存在且导出</text>
+  <text class="t body" x="238" y="372">· 没有硬编码 hex / rgba</text>
+  <text class="t body" x="424" y="372">· JSX 里没有 HTML 标签</text>
+  <text class="t body" x="238" y="386">· 每个组件一个文件</text>
+  <text class="t body" x="424" y="386">· 不通过则 CI 红</text>
+  <text class="t body" x="48" y="386">· 接口名须以 Props 结尾</text>
+
+  <text class="t foot" x="32" y="418">这套校验不管设计好不好看，只管代码有没有走样。</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 440" width="1020" height="440" role="img">
+  <title>RAGFlow 参考 harness 中一次查询经过的五个站点</title>
+  <desc>查询依次经过能力检查、证据预取、证据门控、工具循环、确定性收尾五个站点。证据门控若判定充分，则一次模型调用直接作答、不读原文；若判定不足，则整块丢弃并进入工具循环。</desc>
+
+  <rect width="1020" height="440" fill="#FBFAF8"/>
+
+  <text x="46" y="46" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="21" font-weight="600" fill="#1B1B1B">一次查询，五个站点，顺序不可乱</text>
+  <text x="46" y="72" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6E6E6E">默认全走，只有显式配置才能跳过其中某一站</text>
+
+  <!-- 站点 1 -->
+  <rect x="46" y="100" width="168" height="124" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="64" y="126" font-family="'Helvetica Neue',sans-serif" font-size="10.5" fill="#A8A29A">01</text>
+  <text x="64" y="152" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#1B1B1B">能力检查</text>
+  <text x="64" y="176" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">没编译过产物</text>
+  <text x="64" y="196" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">结构化工具不暴露</text>
+
+  <!-- 站点 2 -->
+  <rect x="236" y="100" width="168" height="124" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="254" y="126" font-family="'Helvetica Neue',sans-serif" font-size="10.5" fill="#A8A29A">02</text>
+  <text x="254" y="152" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#1B1B1B">证据预取</text>
+  <text x="254" y="176" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">全语料一次召回</text>
+  <text x="254" y="196" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">扁平读，不路由</text>
+
+  <!-- 站点 3（核心） -->
+  <rect x="426" y="100" width="168" height="124" rx="5" fill="#FDF8EF" stroke="#C79A56" stroke-width="1"/>
+  <text x="444" y="126" font-family="'Helvetica Neue',sans-serif" font-size="10.5" fill="#BFA16E">03</text>
+  <text x="444" y="152" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#8A5210">证据门控</text>
+  <text x="444" y="176" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#8A6A38">数量 · 来源 · 覆盖</text>
+  <text x="444" y="196" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#8A6A38">判断够不够答</text>
+
+  <!-- 站点 4 -->
+  <rect x="616" y="100" width="168" height="124" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="634" y="126" font-family="'Helvetica Neue',sans-serif" font-size="10.5" fill="#A8A29A">04</text>
+  <text x="634" y="152" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#1B1B1B">工具循环</text>
+  <text x="634" y="176" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">并行检索，双预算</text>
+  <text x="634" y="196" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">构造上保证收敛</text>
+
+  <!-- 站点 5 -->
+  <rect x="806" y="100" width="168" height="124" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="824" y="126" font-family="'Helvetica Neue',sans-serif" font-size="10.5" fill="#A8A29A">05</text>
+  <text x="824" y="152" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="14" font-weight="600" fill="#1B1B1B">确定性收尾</text>
+  <text x="824" y="176" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">异常也强制作答</text>
+  <text x="824" y="196" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">或显式报失败</text>
+
+  <!-- 站点间箭头 -->
+  <g stroke="#C9C3BA" stroke-width="1" fill="#C9C3BA">
+    <line x1="216" y1="162" x2="228" y2="162"/><path d="M226 158 L234 162 L226 166 Z"/>
+    <line x1="406" y1="162" x2="418" y2="162"/><path d="M416 158 L424 162 L416 166 Z"/>
+    <line x1="596" y1="162" x2="608" y2="162"/><path d="M606 158 L614 162 L606 166 Z"/>
+    <line x1="786" y1="162" x2="798" y2="162"/><path d="M796 158 L804 162 L796 166 Z"/>
+  </g>
+
+  <!-- 门控分叉 -->
+  <path d="M510 224 L510 244 L392 244 L392 264" fill="none" stroke="#C79A56" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M388 262 L392 270 L396 262 Z" fill="#C79A56"/>
+  <path d="M510 224 L510 244 L700 244 L700 264" fill="none" stroke="#C79A56" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M696 262 L700 270 L704 262 Z" fill="#C79A56"/>
+
+  <!-- 两个分支结果 -->
+  <rect x="264" y="272" width="256" height="60" rx="5" fill="#FFFFFF" stroke="#D9BE8E" stroke-width="1"/>
+  <text x="280" y="296" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" font-weight="600" fill="#8A5210">证据充分 → 一次作答</text>
+  <text x="280" y="316" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">单次模型调用，循环里不读原文</text>
+
+  <rect x="576" y="272" width="256" height="60" rx="5" fill="#FFFFFF" stroke="#D9BE8E" stroke-width="1"/>
+  <text x="592" y="296" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" font-weight="600" fill="#8A5210">证据不足 → 整块丢弃</text>
+  <text x="592" y="316" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">不塞进 prompt，带着剩余工具进循环</text>
+
+  <!-- 不变量 -->
+  <line x1="46" y1="364" x2="974" y2="364" stroke="#E8E4DE" stroke-width="1"/>
+  <text x="510" y="392" text-anchor="middle" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">不变量：证据先于思考 · 不充分即整体丢弃 · 工具门控 · 调用有预算 · 引用编号在交付时分配 · 保证收尾</text>
+  <text x="510" y="416" text-anchor="middle" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#A8A29A">这六条写在框架里，不是写在提示词里</text>
+</svg>

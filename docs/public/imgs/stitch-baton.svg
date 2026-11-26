@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 396" width="680" height="396" role="img" aria-labelledby="stLoopT stLoopD">
+  <title id="stLoopT">stitch-loop 的接力棒循环</title>
+  <desc id="stLoopD">一次迭代读 next-prompt.md 拿到页名与提示词，调用 Stitch 生成屏幕并下载 HTML 与截图，把页面集成进站点、修好导航，再更新 SITE.md 的站点地图，最后写出下一棒 next-prompt.md 才结束。循环的连续性靠文件而非模型记忆，因此换 agent 或隔天再跑都能接着做。</desc>
+  <defs>
+    <marker id="stLoopArw" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#8b8f9a"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9.5px; letter-spacing: 1px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 10.5px; }
+      .mid { fill: #8a4a34; font-size: 11px; font-weight: 700; }
+      .mid2 { fill: #6f7480; font-size: 10px; }
+      .foot { fill: #52565f; font-size: 11.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="396" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">下一棒写在文件里</text>
+  <text class="t sub" x="32" y="68">每一轮结束前必须改写 next-prompt.md，否则循环当场断掉——这是 SKILL.md 里唯一标了 Critical 的步骤</text>
+
+  <rect x="32" y="96" width="232" height="78" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="96" width="4" height="78" rx="2" fill="#b4543c"/>
+  <text class="t lab" x="48" y="116">01 · 接手</text>
+  <text class="t name" x="48" y="138">读 next-prompt.md</text>
+  <text class="t body" x="48" y="158">frontmatter 的 page 决定文件名</text>
+
+  <rect x="416" y="96" width="232" height="78" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="432" y="116">02 · 生成</text>
+  <text class="t name" x="432" y="138">调 Stitch 出屏</text>
+  <text class="t body" x="432" y="158">提示词里必须带设计系统段</text>
+
+  <rect x="416" y="248" width="232" height="78" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="432" y="268">03 · 落地</text>
+  <text class="t name" x="432" y="290">搬进站点，接导航</text>
+  <text class="t body" x="432" y="310">把 href=# 换成真实链接</text>
+
+  <rect x="32" y="248" width="232" height="78" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="248" width="4" height="78" rx="2" fill="#b4543c"/>
+  <text class="t lab" x="48" y="268">04 · 交棒</text>
+  <text class="t name" x="48" y="290">更新 SITE.md</text>
+  <text class="t body" x="48" y="310">勾掉地图、写好下一棒</text>
+
+  <line x1="268" y1="135" x2="410" y2="135" stroke="#8b8f9a" stroke-width="1" marker-end="url(#stLoopArw)"/>
+  <line x1="532" y1="178" x2="532" y2="242" stroke="#8b8f9a" stroke-width="1" marker-end="url(#stLoopArw)"/>
+  <line x1="412" y1="287" x2="270" y2="287" stroke="#8b8f9a" stroke-width="1" marker-end="url(#stLoopArw)"/>
+  <line x1="148" y1="244" x2="148" y2="180" stroke="#8b8f9a" stroke-width="1" marker-end="url(#stLoopArw)"/>
+
+  <text class="t mid" x="340" y="206" text-anchor="middle">无状态 agent</text>
+  <text class="t mid" x="340" y="224" text-anchor="middle">靠一个 md 文件</text>
+  <text class="t mid" x="340" y="242" text-anchor="middle">变成流水线</text>
+
+  <text class="t foot" x="32" y="356">没人规定这一棒由谁来跑：可以人工反复执行，也可以是 GitHub Actions 监听文件变化，或者一个 agent 派活给另一个。</text>
+  <text class="t foot" x="32" y="378" fill="#8b8f9a">代价是每一步都写进 git —— 过程可审计，也意味着每次迭代都会产生一条提交。</text>
+</svg>

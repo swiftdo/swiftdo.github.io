@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 486" width="680" height="486" role="img" aria-labelledby="mmpipe-title mmpipe-desc">
+  <title id="mmpipe-title">MiniMind 的训练链路：从分词器到 Agentic RL 的九个脚本</title>
+  <desc id="mmpipe-desc">主链路为分词器训练、预训练、监督微调，得到对话模型；旁支是知识蒸馏与 LoRA；后训练依次是 DPO、PPO 或 GRPO 或 CISPO、多轮工具调用的 Agentic RL。每个方框标出对应脚本的代码行数。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ax { fill: #8b8f9a; font-size: 10.5px; }
+      .vl { fill: #23262e; font-size: 11.5px; font-weight: 700; }
+      .nm { fill: #23262e; font-size: 12px; }
+      .cap { fill: #6f7480; font-size: 10.5px; }
+      .anno { fill: #c0492b; font-size: 11px; }
+      .wh { fill: #ffffff; font-size: 10.5px; font-weight: 700; }
+    </style>
+  </defs>
+  <defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b8f9a"/></marker></defs>
+  <rect x="0" y="0" width="680" height="486" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="46">一条链，九个脚本</text>
+  <text class="t sub" x="32" y="70">方框里是脚本名与行数；实线为必经，虚线为可选</text>
+  <rect x="32" y="96" width="132" height="54" rx="4" fill="#ffffff" stroke="#d3d5da" stroke-width="1"/>
+  <text class="t nm" x="98.0" y="120" text-anchor="middle">Tokenizer</text>
+  <text class="t cap" x="98.0" y="137" text-anchor="middle">train_tokenizer · 189 行</text>
+  <rect x="196" y="96" width="132" height="54" rx="4" fill="#ffffff" stroke="#d3d5da" stroke-width="1"/>
+  <text class="t nm" x="262.0" y="120" text-anchor="middle">Pretrain</text>
+  <text class="t cap" x="262.0" y="137" text-anchor="middle">train_pretrain · 166 行</text>
+  <rect x="360" y="96" width="132" height="54" rx="4" fill="#ffffff" stroke="#d3d5da" stroke-width="1"/>
+  <text class="t nm" x="426.0" y="120" text-anchor="middle">SFT</text>
+  <text class="t cap" x="426.0" y="137" text-anchor="middle">train_full_sft · 167 行</text>
+  <rect x="524" y="96" width="124" height="54" rx="4" fill="#ffffff" stroke="#c0492b" stroke-width="1.4"/>
+  <text class="t nm" x="586.0" y="120" text-anchor="middle">对话模型</text>
+  <text class="t cap" x="586.0" y="137" text-anchor="middle">full_sft_768.pth</text>
+  <line x1="166" y1="123" x2="192" y2="123" stroke="#8b8f9a" stroke-width="1.2" marker-end="url(#ah)"/>
+  <line x1="330" y1="123" x2="356" y2="123" stroke="#8b8f9a" stroke-width="1.2" marker-end="url(#ah)"/>
+  <line x1="494" y1="123" x2="520" y2="123" stroke="#8b8f9a" stroke-width="1.2" marker-end="url(#ah)"/>
+  <text class="t anno" x="32" y="88">① 从零到会说</text>
+  <rect x="524" y="196" width="124" height="54" rx="4" fill="#fbfbfa" stroke="#c9cbd1" stroke-width="1" stroke-dasharray="5 4"/>
+  <text class="t nm" x="586" y="219" text-anchor="middle">KD / LoRA</text>
+  <text class="t cap" x="586" y="237" text-anchor="middle">243 ／ 181 行 · 白盒 KL</text>
+  <line x1="586" y1="150" x2="586" y2="193" stroke="#8b8f9a" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+  <text class="t cap" x="654" y="190" text-anchor="end">可选</text>
+  <text class="t anno" x="32" y="292">② 偏好与在线 RL</text>
+  <rect x="196" y="300" width="132" height="54" rx="4" fill="#ffffff" stroke="#d3d5da" stroke-width="1" stroke-dasharray="5 4"/>
+  <text class="t nm" x="262.0" y="324" text-anchor="middle">DPO</text>
+  <text class="t cap" x="262.0" y="341" text-anchor="middle">train_dpo · 221 行</text>
+  <rect x="360" y="300" width="288" height="54" rx="4" fill="#ffffff" stroke="#d3d5da" stroke-width="1" stroke-dasharray="5 4"/>
+  <text class="t nm" x="504.0" y="324" text-anchor="middle">PPO ／ GRPO ／ CISPO</text>
+  <text class="t cap" x="504.0" y="341" text-anchor="middle">train_ppo 443 行 ／ train_grpo 322 行</text>
+  <line x1="330" y1="327" x2="356" y2="327" stroke="#8b8f9a" stroke-width="1.2" marker-end="url(#ah)" stroke-dasharray="4 4"/>
+  <path d="M 426 150 L 426 268 L 262 268 L 262 296" fill="none" stroke="#8b8f9a" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+  <text class="t anno" x="32" y="384">③ Agentic RL</text>
+  <rect x="196" y="392" width="452" height="56" rx="4" fill="#fbfbfa" stroke="#c9cbd1" stroke-width="1" stroke-dasharray="5 4"/>
+  <text class="t nm" x="212" y="415">train_agent · 484 行　多轮工具调用（最多 3 轮）＋ 自建奖励</text>
+  <text class="t cap" x="212" y="433">6 个模拟工具；答案分 +2.5 × 命中率，未完成 −0.5，重复 3-gram 扣分</text>
+  <path d="M 504 354 L 504 388" fill="none" stroke="#8b8f9a" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 560" width="1020" height="560" role="img">
+  <title>RAGFlow 1.0 的三层分工：模型层、Harness 层、上下文层</title>
+  <desc>模型层负责推理与作答，Harness 层负责编排检索循环，上下文层即 RAGFlow 自身，通过查询接口提供编译后的证据、导航树、图谱与记忆，并附带版本与审计治理。上下文层只返回候选与证据，从不给出结论。</desc>
+
+  <rect width="1020" height="560" fill="#FBFAF8"/>
+
+  <!-- 标题 -->
+  <text x="60" y="46" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="21" font-weight="600" fill="#1B1B1B">三层分工：harness 编排，数据库供货</text>
+  <text x="60" y="72" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6E6E6E">RAGFlow 1.0 把自己放在了最下面一层，而不是继续做一个检索工具</text>
+
+  <!-- 模型层 -->
+  <rect x="60" y="96" width="900" height="88" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="84" y="134" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="16" font-weight="600" fill="#1B1B1B">模型层</text>
+  <text x="84" y="156" font-family="'Helvetica Neue',sans-serif" font-size="10.5" letter-spacing="1.4" fill="#A8A29A">MODEL</text>
+  <line x1="196" y1="112" x2="196" y2="168" stroke="#E8E4DE" stroke-width="1"/>
+  <text x="220" y="132" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#2A2A2A">大语言模型：推理与作答。</text>
+  <text x="220" y="156" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#6E6E6E">与 harness 紧耦合，跟着 harness 一起演进。</text>
+
+  <!-- Harness 层 -->
+  <rect x="60" y="200" width="900" height="88" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="84" y="238" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="16" font-weight="600" fill="#1B1B1B">Harness 层</text>
+  <text x="84" y="260" font-family="'Helvetica Neue',sans-serif" font-size="10.5" letter-spacing="1.4" fill="#A8A29A">HARNESS</text>
+  <line x1="196" y1="216" x2="196" y2="272" stroke="#E8E4DE" stroke-width="1"/>
+  <text x="220" y="236" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#2A2A2A">Agent 循环：决定搜什么、读什么、何时停。</text>
+  <text x="220" y="260" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" fill="#6E6E6E">可以是 LangGraph、自研循环，或 RAGFlow 的参考实现。</text>
+  <rect x="806" y="230" width="130" height="28" rx="14" fill="#F4F1EC"/>
+  <text x="871" y="249" text-anchor="middle" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#7A7369">可换，不被锁定</text>
+
+  <!-- 上下文层 -->
+  <rect x="60" y="304" width="900" height="196" rx="6" fill="#FDF8EF" stroke="#D9BE8E" stroke-width="1"/>
+  <text x="84" y="342" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="16" font-weight="600" fill="#8A5210">上下文层</text>
+  <text x="84" y="364" font-family="'Helvetica Neue',sans-serif" font-size="10.5" letter-spacing="1.4" fill="#BFA16E">CONTEXT</text>
+  <text x="84" y="384" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#9A8259">就是 RAGFlow 1.0</text>
+  <line x1="196" y1="320" x2="196" y2="480" stroke="#E4D0AC" stroke-width="1"/>
+
+  <text x="220" y="340" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" font-weight="600" fill="#2A2A2A">查询接口</text>
+  <text x="220" y="364" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">工具调用，不是搜索框：</text>
+  <text x="220" y="384" font-family="'Helvetica Neue',sans-serif" font-size="12" fill="#4A4A4A">search · grep · read</text>
+  <text x="220" y="404" font-family="'Helvetica Neue',sans-serif" font-size="12" fill="#4A4A4A">navigation · graph · memory</text>
+
+  <line x1="452" y1="322" x2="452" y2="450" stroke="#ECDCBE" stroke-width="1"/>
+  <text x="476" y="340" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" font-weight="600" fill="#2A2A2A">Collections</text>
+  <text x="476" y="364" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">按类型、带版本、可查询：</text>
+  <text x="476" y="384" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">证据（claim + 逐字跨度）</text>
+  <text x="476" y="404" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">导航树 · 实体图 · 时间线</text>
+  <text x="476" y="424" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">Wiki · 记忆</text>
+
+  <line x1="716" y1="322" x2="716" y2="450" stroke="#ECDCBE" stroke-width="1"/>
+  <text x="740" y="340" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" font-weight="600" fill="#2A2A2A">治理</text>
+  <text x="740" y="364" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">一句结论能追到原文：</text>
+  <text x="740" y="384" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">版本快照 · 血缘</text>
+  <text x="740" y="404" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">访问控制 · 审计</text>
+
+  <line x1="220" y1="450" x2="920" y2="450" stroke="#EFE2C9" stroke-width="1"/>
+  <text x="220" y="476" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#8A5210">它返回候选与证据，从不返回结论——结论留给上面的 harness 和模型。</text>
+
+  <!-- 底部 -->
+  <text x="510" y="536" text-anchor="middle" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13" font-weight="600" fill="#8A5210">官方用一句话划清边界：the harness orchestrates, the database supplies.</text>
+</svg>

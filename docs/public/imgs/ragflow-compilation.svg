@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 560" width="1020" height="560" role="img">
+  <title>RAGFlow 的知识编译流水线：从原始文档到六类结构化产物</title>
+  <desc>原始数据经过 Parser 解析、Chunker 切分、Compiler 编译、Indexer 建索引四个步骤，Compiler 依据模板产出知识图谱、知识树、页面索引、思维导图、时间线、知识页六种产物。产物只读，永不写回源文档；编译在索引时完成，与后续查询无关。</desc>
+
+  <rect width="1020" height="560" fill="#FBFAF8"/>
+
+  <text x="60" y="46" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="21" font-weight="600" fill="#1B1B1B">知识编译：把理解从查询时挪到索引时</text>
+  <text x="60" y="72" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6E6E6E">流水线固定四步，真正的差别在第三步——由模板决定抽什么、怎么组织</text>
+
+  <!-- 原始数据 -->
+  <rect x="60" y="96" width="900" height="64" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="84" y="124" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="13.5" font-weight="600" fill="#2A2A2A">原始数据</text>
+  <text x="184" y="124" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6E6E6E">文档 · 表格 · 日志 · 会话 · 数据库 · API</text>
+  <text x="84" y="145" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#A8A29A">这一层只读：派生产物永远不写回源文件</text>
+
+  <!-- 流程箭头 -->
+  <line x1="510" y1="160" x2="510" y2="182" stroke="#C9C3BA" stroke-width="1"/>
+  <path d="M506 180 L510 188 L514 180 Z" fill="#C9C3BA"/>
+
+  <!-- 四个步骤 -->
+  <g font-family="'PingFang SC','Noto Sans SC',sans-serif">
+    <rect x="58" y="190" width="200" height="78" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+    <text x="74" y="212" font-size="10.5" font-family="'Helvetica Neue',sans-serif" fill="#A8A29A">01</text>
+    <text x="74" y="236" font-size="15" font-weight="600" fill="#1B1B1B">Parser</text>
+    <text x="74" y="256" font-size="11.5" fill="#6E6E6E">版面分析 · OCR · 表格</text>
+
+    <rect x="282" y="190" width="200" height="78" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+    <text x="298" y="212" font-size="10.5" font-family="'Helvetica Neue',sans-serif" fill="#A8A29A">02</text>
+    <text x="298" y="236" font-size="15" font-weight="600" fill="#1B1B1B">Chunker</text>
+    <text x="298" y="256" font-size="11.5" fill="#6E6E6E">按模板切分，过程可解释</text>
+
+    <rect x="506" y="190" width="200" height="78" rx="5" fill="#FDF8EF" stroke="#D9BE8E" stroke-width="1"/>
+    <text x="522" y="212" font-size="10.5" font-family="'Helvetica Neue',sans-serif" fill="#BFA16E">03</text>
+    <text x="522" y="236" font-size="15" font-weight="600" fill="#8A5210">Compiler</text>
+    <text x="522" y="256" font-size="11.5" fill="#8A6A38">LLM 抽取 claim-evidence</text>
+
+    <rect x="730" y="190" width="200" height="78" rx="5" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+    <text x="746" y="212" font-size="10.5" font-family="'Helvetica Neue',sans-serif" fill="#A8A29A">04</text>
+    <text x="746" y="236" font-size="15" font-weight="600" fill="#1B1B1B">Indexer</text>
+    <text x="746" y="256" font-size="11.5" fill="#6E6E6E">建词法索引与结构索引</text>
+  </g>
+
+  <!-- 步骤间箭头 -->
+  <g stroke="#C9C3BA" stroke-width="1" fill="#C9C3BA">
+    <line x1="262" y1="229" x2="274" y2="229"/><path d="M272 225 L280 229 L272 233 Z"/>
+    <line x1="486" y1="229" x2="498" y2="229"/><path d="M496 225 L504 229 L496 233 Z"/>
+    <line x1="710" y1="229" x2="722" y2="229"/><path d="M720 225 L728 229 L720 233 Z"/>
+  </g>
+
+  <!-- Compiler 引出产物 -->
+  <line x1="606" y1="268" x2="606" y2="300" stroke="#D9BE8E" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="618" y="318" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#8A6A38">六种模板，产物既可挂在单篇文档，也可挂在整个数据集上</text>
+
+  <!-- 六种产物 -->
+  <g font-family="'PingFang SC','Noto Sans SC',sans-serif">
+    <rect x="58" y="332" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="74" y="356" font-size="13.5" font-weight="600" fill="#2A2A2A">知识图谱 <tspan font-size="11.5" font-weight="400" fill="#8A847B">Graph</tspan></text>
+    <text x="74" y="375" font-size="11.5" fill="#6E6E6E">实体与实体之间的关系</text>
+
+    <rect x="360" y="332" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="376" y="356" font-size="13.5" font-weight="600" fill="#2A2A2A">知识树 <tspan font-size="11.5" font-weight="400" fill="#8A847B">Tree</tspan></text>
+    <text x="376" y="375" font-size="11.5" fill="#6E6E6E">按主题与层级组织的骨架</text>
+
+    <rect x="662" y="332" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="678" y="356" font-size="13.5" font-weight="600" fill="#2A2A2A">页面索引 <tspan font-size="11.5" font-weight="400" fill="#8A847B">PageIndex</tspan></text>
+    <text x="678" y="375" font-size="11.5" fill="#6E6E6E">保留原文章节，便于定位</text>
+
+    <rect x="58" y="402" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="74" y="426" font-size="13.5" font-weight="600" fill="#2A2A2A">思维导图 <tspan font-size="11.5" font-weight="400" fill="#8A847B">Mindmap</tspan></text>
+    <text x="74" y="445" font-size="11.5" fill="#6E6E6E">围绕核心主题展开分支</text>
+
+    <rect x="360" y="402" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="376" y="426" font-size="13.5" font-weight="600" fill="#2A2A2A">时间线 <tspan font-size="11.5" font-weight="400" fill="#8A847B">Timeline</tspan></text>
+    <text x="376" y="445" font-size="11.5" fill="#6E6E6E">事件按时间顺序排列</text>
+
+    <rect x="662" y="402" width="276" height="58" rx="5" fill="#FFFFFF" stroke="#E8E4DE" stroke-width="1"/>
+    <text x="678" y="426" font-size="13.5" font-weight="600" fill="#2A2A2A">知识页 <tspan font-size="11.5" font-weight="400" fill="#8A847B">Wiki</tspan></text>
+    <text x="678" y="445" font-size="11.5" fill="#6E6E6E">互相链接的百科式页面</text>
+  </g>
+
+  <!-- 两条原则 -->
+  <line x1="58" y1="490" x2="962" y2="490" stroke="#E8E4DE" stroke-width="1"/>
+  <text x="58" y="514" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" font-weight="600" fill="#2A2A2A">原始与派生分离</text>
+  <text x="58" y="534" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">产物只读，读到一句结论时总能退回原文核对</text>
+
+  <text x="520" y="514" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" font-weight="600" fill="#2A2A2A">编译与查询无关</text>
+  <text x="520" y="534" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#6E6E6E">编译一次，跨查询、跨产物、跨会话复用</text>
+</svg>

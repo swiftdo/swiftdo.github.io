@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="mmp-title mmp-desc">
+  <title id="mmp-title">minimind-3 的 64M 参数构成，以及换一套词表会变成什么样</title>
+  <desc id="mmp-desc">上条为 63.9M 参数的构成：8 层 Transformer 58.98M，词嵌入 4.92M。下条对比不同词表在 768 维下的嵌入参数量：Qwen2 的 151643 词表单独就要 116.5M，是整个模型 63.9M 的约 1.8 倍。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ax { fill: #8b8f9a; font-size: 10.5px; }
+      .vl { fill: #23262e; font-size: 11.5px; font-weight: 700; }
+      .nm { fill: #23262e; font-size: 12px; }
+      .cap { fill: #6f7480; font-size: 10.5px; }
+      .anno { fill: #c0492b; font-size: 11px; }
+      .wh { fill: #ffffff; font-size: 10.5px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="430" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="46">64M 里，词表只占 4.9M</text>
+  <text class="t sub" x="32" y="70">按 model_minimind.py 默认配置逐项加起来是 63.90M</text>
+  <text class="t cap" x="40" y="102">minimind-3 参数构成</text>
+  <rect x="40" y="112" width="535.3" height="44" fill="#3a3f4a"/>
+  <rect x="575.3" y="112" width="44.7" height="44" fill="#c0492b"/>
+  <text class="t wh" x="307.7" y="139" text-anchor="middle">8 层 Transformer · 58.98M（92%）</text>
+  <line x1="597.3" y1="108" x2="597.3" y2="96" stroke="#c0492b" stroke-width="1"/>
+  <text class="t anno" x="620" y="92" text-anchor="end">词嵌入 4.92M</text>
+  <text class="t ax" x="40" y="172">0</text>
+  <text class="t ax" x="620" y="172" text-anchor="end">63.9M</text>
+  <text class="t cap" x="32" y="196">每层 7.37M ＝ 注意力 1.77M（8 头 / 4 组 KV）＋ SwiGLU 前馈 5.60M（中间维 2432）；输出层与词嵌入共享权重，不额外计。</text>
+  <text class="t nm" x="32" y="236" style="font-weight:700">同一套 768 维，换成别家的词表</text>
+  <text class="t nm" x="168" y="269" text-anchor="end">MiniMind 6,400</text>
+  <rect x="178" y="256" width="19.2" height="18" fill="#c9cbd1"/>
+  <text class="t vl" x="203.2" y="269">4.9M</text>
+  <text class="t nm" x="168" y="303" text-anchor="end">Mistral 32,000</text>
+  <rect x="178" y="290" width="95.9" height="18" fill="#c9cbd1"/>
+  <text class="t" x="267.9" y="303" text-anchor="end" style="font-size:10.5px;font-weight:700;fill:#ffffff">24.6M</text>
+  <text class="t nm" x="168" y="337" text-anchor="end">Llama 3 128,000</text>
+  <rect x="178" y="324" width="383.4" height="18" fill="#c9cbd1"/>
+  <text class="t" x="555.4" y="337" text-anchor="end" style="font-size:10.5px;font-weight:700;fill:#ffffff">98.3M</text>
+  <text class="t nm" x="168" y="371" text-anchor="end">Qwen2 151,643</text>
+  <rect x="178" y="358" width="454.3" height="18" fill="#c9cbd1"/>
+  <text class="t" x="626.3" y="371" text-anchor="end" style="font-size:10.5px;font-weight:700;fill:#ffffff">116.5M</text>
+  <line x1="427.2" y1="244" x2="427.2" y2="388" stroke="#c0492b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text class="t anno" x="434.2" y="252">整个 MiniMind 63.9M</text>
+</svg>

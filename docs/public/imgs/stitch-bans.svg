@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" role="img" aria-labelledby="stBanT stBanD">
+  <title id="stBanT">taste-design 第 9 节列出的 19 条禁令</title>
+  <desc id="stBanD">严格按 taste-design 第 9 节 Anti-Patterns 计数，共 19 条，按主题重排为四组：字体与颜色五条，含 Inter、通用衬线、纯黑、霓虹外发光、过饱和强调色；布局与交互五条，含通体渐变字、居中 Hero、三列等宽卡、元素重叠、自定义光标；文案与素材五条，含 AI 腔动词、Scroll to explore、John Doe 式假名、LABEL 加年份、坏掉的外链图；数据与杂项四条，含编造统计、假 SYSTEM METRICS、假整数百分比、emoji。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .col { fill: #33363e; font-size: 11px; font-weight: 700; }
+      .num { fill: #b4543c; font-size: 10px; font-weight: 700; }
+      .item { fill: #52565f; font-size: 10.5px; }
+      .itemm { font-family: "SF Mono", Menlo, Consolas, monospace; fill: #52565f; font-size: 10px; }
+      .foot { fill: #52565f; font-size: 11.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="380" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">19 条 NEVER DO</text>
+  <text class="t sub" x="32" y="68">taste-design 第 9 节的全部条目，按主题重排；每条都能在一张生成的页面上指认出来</text>
+
+  <g>
+    <rect x="32" y="90" width="148" height="24" rx="3" fill="#b4543c"/>
+    <text class="t col" x="44" y="106" style="fill:#ffffff">字体 · 颜色</text>
+    <text class="t num" x="158" y="106" style="fill:#ffffff">5</text>
+    <text class="t itemm" x="44" y="136">Inter</text>
+    <text class="t item" x="44" y="162">通用衬线：Times / Georgia</text>
+    <text class="t item" x="44" y="188">纯黑 #000000</text>
+    <text class="t item" x="44" y="214">霓虹色 / 外发光阴影</text>
+    <text class="t item" x="44" y="240">饱和度超过 80% 的强调色</text>
+  </g>
+
+  <g>
+    <rect x="196" y="90" width="148" height="24" rx="3" fill="#3b3f48"/>
+    <text class="t col" x="208" y="106" style="fill:#ffffff">布局 · 交互</text>
+    <text class="t num" x="322" y="106" style="fill:#ffffff">5</text>
+    <text class="t item" x="208" y="136">大标题通体渐变字</text>
+    <text class="t item" x="208" y="162">居中 Hero 段</text>
+    <text class="t item" x="208" y="188">三列等宽卡片行</text>
+    <text class="t item" x="208" y="214">元素重叠 / 绝对定位堆叠</text>
+    <text class="t item" x="208" y="240">自定义鼠标光标</text>
+  </g>
+
+  <g>
+    <rect x="360" y="90" width="148" height="24" rx="3" fill="#3b3f48"/>
+    <text class="t col" x="372" y="106" style="fill:#ffffff">文案 · 素材</text>
+    <text class="t num" x="486" y="106" style="fill:#ffffff">5</text>
+    <text class="t item" x="372" y="136">Elevate / Seamless / Unleash</text>
+    <text class="t item" x="372" y="162">Scroll to explore / 回弹箭头</text>
+    <text class="t item" x="372" y="188">John Doe / Acme / Nexus</text>
+    <text class="t itemm" x="372" y="214">LABEL // 2024</text>
+    <text class="t item" x="372" y="240">坏掉的 Unsplash 外链图</text>
+  </g>
+
+  <g>
+    <rect x="524" y="90" width="124" height="24" rx="3" fill="#3b3f48"/>
+    <text class="t col" x="536" y="106" style="fill:#ffffff">数据 · 杂项</text>
+    <text class="t num" x="626" y="106" style="fill:#ffffff">4</text>
+    <text class="t item" x="536" y="136">编造的指标与统计</text>
+    <text class="t item" x="536" y="162">假的 SYSTEM METRICS</text>
+    <text class="t item" x="536" y="188">99.99% 这种整数</text>
+    <text class="t item" x="536" y="214">任何 emoji</text>
+  </g>
+
+  <line x1="32" y1="268" x2="648" y2="268" stroke="#dcdde2" stroke-width="1"/>
+
+  <text class="t foot" x="32" y="292">其中「绝不生成用户没有提供的数字」最不像一条设计规则。</text>
+  <text class="t foot" x="32" y="312">它防的不是丑，是那种一眼看着专业、点开全是编的仪表盘。</text>
+  <text class="t foot" x="32" y="332" fill="#8b8f9a">计数口径：仅第 9 节，同一条在正文重复出现的不重复计数。</text>
+  <text class="t foot" x="32" y="352" fill="#8b8f9a">清单并非原创，来源是把 anti-slop 阵营的前端吐槽改写成 Stitch 能读的语义描述。</text>
+</svg>

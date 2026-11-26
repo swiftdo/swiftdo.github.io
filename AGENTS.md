@@ -69,6 +69,7 @@ title: 页面标题
 description: 一句话摘要（≤120 字，用于 meta description 与搜索结果）
 createTime: 2025/08/13 09:21:29           # 仅展示用，可省略
 date: 2025-08-13                          # 博客文章用
+updateTime: 2026-03-07                    # 内容真的改过时才写，见下
 tags:                                     # 仅博客文章用
   - SwiftUI
 sitemap: false                            # 正文为空的占位页用，从 sitemap 排除
@@ -76,7 +77,8 @@ sitemap: false                            # 正文为空的占位页用，从 si
 ```
 
 - **没有 `permalink` 字段**，URL 由路径决定；写了也不会生效。
-- `createTime` / `date` / `tags` 不是 VitePress 内置字段，仅用于展示或数据加载，不会报错。
+- `createTime` / `date` / `tags` / `updateTime` 不是 VitePress 内置字段，仅用于展示或数据加载，不会报错。
+- `updateTime` 是「这篇内容最后一次真的改过」的日期，`config.mts` 的 `collectUpdateTime()` 会扫全站收集，**优先**作为 sitemap 的 `lastmod` 与 JSON-LD 的 `dateModified`；没写就退回 git 提交时间。为什么需要它：git 时间回答的是「文件动过吗」，一次目录迁移就能让 338 个页面同秒更新，而「所有 URL 同一个 lastmod」正是 Google 判定 lastmod 不可信、进而整站忽略的模式。只在大改正文（改结论、补内容、修错误）时写，改错别字或调格式不要写。
 - `sitemap: false` 由 `config.mts` 的 `collectSitemapExcluded()` 识别，从 sitemap.xml 中剔除，同时 `transformPageData` 会给这些页注入 `noindex, nofollow` 拒绝抓取。**目前只有 1 篇在用**（`draft/personal-agent`）；大量正文近乎为空的历史页面并未标记，仍在 sitemap 里。
 - `transformPageData` 还会给每页注入 canonical、OG / Twitter 卡片，并给 `/article/` 下的文章注入 BlogPosting JSON-LD（datePublished 取 `date`，缺省用 `createTime`）。
 - 正文里**不要用相对链接**（`./xxx.md`）。站内链接一律写绝对路径 `/swift/swiftui/alert/`。

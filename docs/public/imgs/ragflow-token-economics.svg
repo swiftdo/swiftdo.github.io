@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 430" width="1020" height="430" role="img">
+  <title>RAGFlow 论文中的三组关键数字：token 收益、充分率门槛与延迟代价</title>
+  <desc>平均每次查询 token 减少 38%，其中证据充分时减少 91%、不足时增加 1.9%；盈亏平衡所需的最低证据充分率约 2%，而 FRAMES 实测充分率约 43%；证据门控把延迟从 140 秒降到 30 秒，但 token 节省依赖更多检索轮次，端到端延迟在配对子集上约为 3 倍。</desc>
+
+  <rect width="1020" height="430" fill="#FBFAF8"/>
+
+  <text x="46" y="46" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="21" font-weight="600" fill="#1B1B1B">三组数字，两个方向</text>
+  <text x="46" y="72" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12.5" fill="#6E6E6E">同一套 harness、同一个回答模型，只换上下文的供给方式；数据出自作者自测，非第三方复现</text>
+
+  <!-- 列 1 -->
+  <rect x="46" y="100" width="286" height="204" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="70" y="130" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#A8A29A">TOKEN 成本</text>
+  <text x="70" y="184" font-family="'Helvetica Neue',sans-serif" font-size="40" font-weight="600" fill="#8A5210">−38%</text>
+  <text x="70" y="208" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">平均每次查询的 token 变化</text>
+  <line x1="70" y1="228" x2="308" y2="228" stroke="#EFEBE5" stroke-width="1"/>
+  <text x="70" y="252" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">证据够用时</text>
+  <text x="308" y="252" text-anchor="end" font-family="'Helvetica Neue',sans-serif" font-size="13" font-weight="600" fill="#8A5210">−91%</text>
+  <text x="70" y="276" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">证据不够时</text>
+  <text x="308" y="276" text-anchor="end" font-family="'Helvetica Neue',sans-serif" font-size="13" font-weight="600" fill="#8A847B">+1.9%</text>
+
+  <!-- 列 2 -->
+  <rect x="366" y="100" width="286" height="204" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="390" y="130" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#A8A29A">盈亏平衡</text>
+  <text x="390" y="184" font-family="'Helvetica Neue',sans-serif" font-size="40" font-weight="600" fill="#8A5210">2%</text>
+  <text x="462" y="184" font-family="'Helvetica Neue',sans-serif" font-size="15" fill="#C9C3BA">vs</text>
+  <text x="494" y="184" font-family="'Helvetica Neue',sans-serif" font-size="40" font-weight="600" fill="#2A2A2A">43%</text>
+  <text x="390" y="208" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">门槛需要 2%，实测站在 43%</text>
+  <line x1="390" y1="228" x2="628" y2="228" stroke="#EFEBE5" stroke-width="1"/>
+  <text x="390" y="252" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">省得狠的幅度，远大于亏得少的幅度，</text>
+  <text x="390" y="272" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">所以只要证据充分率不太低，这笔账就划得来。</text>
+
+  <!-- 列 3 -->
+  <rect x="686" y="100" width="286" height="204" rx="6" fill="#FFFFFF" stroke="#E2DED8" stroke-width="1"/>
+  <text x="710" y="130" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#A8A29A">延迟</text>
+  <text x="710" y="184" font-family="'Helvetica Neue',sans-serif" font-size="34" font-weight="600" fill="#2A2A2A">140s → 30s</text>
+  <text x="710" y="208" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">加入门控后的单次查询耗时</text>
+  <line x1="710" y1="228" x2="948" y2="228" stroke="#EFEBE5" stroke-width="1"/>
+  <text x="710" y="252" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">但 token 是用检索轮次换来的：</text>
+  <text x="710" y="272" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#6E6E6E">配对子集上端到端延迟约 3 倍。</text>
+
+  <!-- 底部提示 -->
+  <line x1="46" y1="330" x2="972" y2="330" stroke="#E8E4DE" stroke-width="1"/>
+  <text x="46" y="358" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">结构本身不提升准确率：摘要树、PageIndex 大纲、Wiki、实体图在 FRAMES 上都没有可测增益。</text>
+  <text x="46" y="380" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="12" fill="#4A4A4A">PageIndex 式大纲在语料变大后反而下降；加一条 dense 向量腿，在作者自测中同样拉低了准确率。</text>
+  <text x="46" y="406" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="11.5" fill="#A8A29A">FRAMES 主实验 N = 200 题，延迟对比仅基于两组都答对的 7 题。</text>
+</svg>
