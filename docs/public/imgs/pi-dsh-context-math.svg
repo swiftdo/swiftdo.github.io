@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="c2-t c2-d">
+  <title id="c2-t">常驻的工具定义是乘法，按需加载是加法</title>
+  <desc id="c2-d">上半部分对比两种把能力放进上下文的方式：左侧把 21 个浏览器工具定义常驻在系统提示里，约 13,700 token；右侧只有 4 个原语工具，说明书在需要时才读一次。下半部分是同一次 10 轮会话的柱状示意：左侧每一轮都重新携带这份定义，右侧只在其中一轮读了一次 README。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .stage { fill: #8b8f9a; font-size: 10px; letter-spacing: 1.2px; }
+      .bt { fill: #23262e; font-size: 12.5px; font-weight: 600; }
+      .bd { fill: #6f7480; font-size: 10.5px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="440" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">壳的成本是乘法，不是加法</text>
+  <text class="t sub" x="32" y="66">同一个能力（浏览器自动化），两种放进上下文的方式</text>
+
+  <!-- 左：常驻 -->
+  <text class="t stage" x="32" y="98">① 常驻 · 工具定义写进系统提示</text>
+  <g fill="#f2eeea" stroke="#b4543c" stroke-width="0.8">
+    <rect x="32"  y="110" width="22" height="22" rx="2"/><rect x="60" y="110" width="22" height="22" rx="2"/>
+    <rect x="88"  y="110" width="22" height="22" rx="2"/><rect x="116" y="110" width="22" height="22" rx="2"/>
+    <rect x="144" y="110" width="22" height="22" rx="2"/><rect x="172" y="110" width="22" height="22" rx="2"/>
+    <rect x="200" y="110" width="22" height="22" rx="2"/>
+    <rect x="32"  y="138" width="22" height="22" rx="2"/><rect x="60" y="138" width="22" height="22" rx="2"/>
+    <rect x="88"  y="138" width="22" height="22" rx="2"/><rect x="116" y="138" width="22" height="22" rx="2"/>
+    <rect x="144" y="138" width="22" height="22" rx="2"/><rect x="172" y="138" width="22" height="22" rx="2"/>
+    <rect x="200" y="138" width="22" height="22" rx="2"/>
+    <rect x="32"  y="166" width="22" height="22" rx="2"/><rect x="60" y="166" width="22" height="22" rx="2"/>
+    <rect x="88"  y="166" width="22" height="22" rx="2"/><rect x="116" y="166" width="22" height="22" rx="2"/>
+    <rect x="144" y="166" width="22" height="22" rx="2"/><rect x="172" y="166" width="22" height="22" rx="2"/>
+    <rect x="200" y="166" width="22" height="22" rx="2"/>
+  </g>
+  <text class="t bd" x="32" y="208">21 个工具定义 · 约 13,700 token · 开局占掉 7% 窗口</text>
+
+  <!-- 右：按需 -->
+  <text class="t stage" x="360" y="98">② 按需 · 4 个原语，说明书用时才读</text>
+  <g fill="#eef5f1" stroke="#2f7d5b" stroke-width="0.8">
+    <rect x="360" y="110" width="22" height="22" rx="2"/><rect x="388" y="110" width="22" height="22" rx="2"/>
+    <rect x="416" y="110" width="22" height="22" rx="2"/><rect x="444" y="110" width="22" height="22" rx="2"/>
+  </g>
+  <text class="t bd" x="478" y="125">read / write / edit / bash</text>
+  <rect x="360" y="146" width="288" height="42" rx="3" fill="none" stroke="#b9bcc4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text class="t bd" x="372" y="164">README · skill · CLI 手册</text>
+  <text class="t bd" x="372" y="180" fill="#8b8f9a">触发时读一次，读完即可丢弃</text>
+  <text class="t bd" x="360" y="208">系统提示不足 1,000 token · 约 0.8k 只在需要那轮进场</text>
+
+  <!-- 时间轴对比 -->
+  <text class="t stage" x="32" y="248">③ 同一段 10 轮会话，壳的实际占用</text>
+  <line x1="32" y1="352" x2="302" y2="352" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="360" y1="352" x2="648" y2="352" stroke="#c8cad0" stroke-width="1"/>
+
+  <!-- 左柱：每轮都有 -->
+  <g>
+    <rect x="32"  y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="60"  y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="88"  y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="116" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="144" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="172" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="200" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="228" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="256" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="284" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+  </g>
+  <g fill="#f2eeea" stroke="#b4543c" stroke-width="0.8">
+    <rect x="32"  y="274" width="18" height="22"/>
+    <rect x="60"  y="274" width="18" height="22"/>
+    <rect x="88"  y="274" width="18" height="22"/>
+    <rect x="116" y="274" width="18" height="22"/>
+    <rect x="144" y="274" width="18" height="22"/>
+    <rect x="172" y="274" width="18" height="22"/>
+    <rect x="200" y="274" width="18" height="22"/>
+    <rect x="228" y="274" width="18" height="22"/>
+    <rect x="256" y="274" width="18" height="22"/>
+    <rect x="284" y="274" width="18" height="22"/>
+  </g>
+  <text class="t bd" x="32" y="370">13.7k × 10 轮，每一轮都重新付一次</text>
+
+  <!-- 右柱：只有一轮有 -->
+  <g>
+    <rect x="360" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="388" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="416" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="444" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="472" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="500" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="528" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="556" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="584" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+    <rect x="612" y="296" width="18" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="0.8"/>
+  </g>
+  <rect x="416" y="288" width="18" height="8" fill="#eef5f1" stroke="#2f7d5b" stroke-width="0.8"/>
+  <text class="t bd" x="360" y="370">0.8k × 1 次，读完不留</text>
+
+  <line x1="32" y1="398" x2="648" y2="398" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t note" x="32" y="420">省下的不是 13,700 个 token，是 13,700 × 轮次；反过来，代价是模型每次都得先学会说明书。</text>
+</svg>

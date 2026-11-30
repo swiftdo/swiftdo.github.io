@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 496" width="680" height="496" role="img" aria-labelledby="c4-t c4-d">
+  <title id="c4-t">用「使用还是建设」与「返工还是越权」两个轴，把选型落到四个象限</title>
+  <desc id="c4-d">横轴从「拿它干活」到「拿它造东西」，纵轴从「失败像返工」到「失败像越权」。左下象限是 Pi，个人日常编码、做完就改；右上象限是 DeepSeek Harness，需要留痕、多模型与可扩展；左上象限是 Pi 加容器与审批扩展；右下象限两者皆可，取决于团队里有没有人维护这层壳。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .qt { fill: #23262e; font-size: 13px; font-weight: 600; }
+      .qd { fill: #6f7480; font-size: 10.5px; }
+      .axis { fill: #8b8f9a; font-size: 11px; }
+      .note { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="496" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">三个问题，落到一张图上</text>
+  <text class="t sub" x="32" y="66">横轴问用途，纵轴问代价，第三问（谁来维护）决定你能往右走多远</text>
+
+  <!-- 坐标轴 -->
+  <line x1="120" y1="400" x2="648" y2="400" stroke="#23262e" stroke-width="1"/>
+  <line x1="120" y1="400" x2="120" y2="112" stroke="#23262e" stroke-width="1"/>
+  <polygon points="648,400 640,396 640,404" fill="#23262e"/>
+  <polygon points="120,112 116,120 124,120" fill="#23262e"/>
+  <line x1="380" y1="120" x2="380" y2="400" stroke="#dcdde2" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="120" y1="260" x2="640" y2="260" stroke="#dcdde2" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- 轴标签 -->
+  <text class="t axis" x="120" y="424">拿它干活</text>
+  <text class="t axis" x="648" y="424" text-anchor="end">拿它造东西</text>
+  <text class="t note" x="384" y="444" text-anchor="middle">越往右，越是要交付给别人用</text>
+  <text class="t axis" transform="rotate(-90 94 260)" x="94" y="260" text-anchor="middle">失败更像越权</text>
+  <text class="t axis" transform="rotate(-90 94 390)" x="94" y="390" text-anchor="middle">失败更像返工</text>
+
+  <!-- 象限 1：左上 -->
+  <circle cx="250" cy="176" r="5" fill="#8b8f9a"/>
+  <text class="t qt" x="250" y="200" text-anchor="middle">Pi ＋ 容器与审批扩展</text>
+  <text class="t qd" x="250" y="218" text-anchor="middle">能力够用，但不敢让它裸跑</text>
+  <text class="t qd" x="250" y="234" text-anchor="middle">隔离成本由你补上</text>
+
+  <!-- 象限 2：右上 -->
+  <circle cx="510" cy="176" r="5" fill="#b4543c"/>
+  <text class="t qt" x="510" y="200" text-anchor="middle">DeepSeek Harness</text>
+  <text class="t qd" x="510" y="218" text-anchor="middle">要留痕、要接多模型、</text>
+  <text class="t qd" x="510" y="234" text-anchor="middle">要被别人继续扩展</text>
+
+  <!-- 象限 3：左下 -->
+  <circle cx="250" cy="316" r="5" fill="#2f7d5b"/>
+  <text class="t qt" x="250" y="340" text-anchor="middle">Pi</text>
+  <text class="t qd" x="250" y="358" text-anchor="middle">个人日常编码，做完就改</text>
+  <text class="t qd" x="250" y="374" text-anchor="middle">装完默认配置就能跑</text>
+
+  <!-- 象限 4：右下 -->
+  <circle cx="510" cy="316" r="5" fill="#8b8f9a"/>
+  <text class="t qt" x="510" y="340" text-anchor="middle">两者皆可</text>
+  <text class="t qd" x="510" y="358" text-anchor="middle">取决于有没有人维护这层壳</text>
+  <text class="t qd" x="510" y="374" text-anchor="middle">没人维护就往左走</text>
+
+  <line x1="32" y1="462" x2="648" y2="462" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t note" x="32" y="484">象限不判断谁更好，只判断「哪一种失败你更付得起」。</text>
+</svg>

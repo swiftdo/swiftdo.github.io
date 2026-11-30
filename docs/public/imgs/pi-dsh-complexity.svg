@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 452" width="680" height="452" role="img" aria-labelledby="c3-t c3-d">
+  <title id="c3-t">同一个需求，Pi 把复杂度推到外部，DSH 把复杂度做成插件接口</title>
+  <desc id="c3-d">图上方是一个任务的真实需求，向下分成两条路。左边 Pi 把内核压到四个原语，其余能力外推给人、容器和 TypeScript 扩展；右边 DSH 以 ctx 为中心，模型、工具、会话、沙箱、循环、存储六个插件紧紧围绕，需要就挂，不要就摘。两边的代价相反：Pi 让使用者承担判断与隔离，DSH 让使用者先学会一套接口。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .bt { fill: #23262e; font-size: 12.5px; font-weight: 600; }
+      .bd { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="452" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">复杂度不会消失，只会换地方</text>
+  <text class="t sub" x="32" y="66">同一个问题：新能力从哪进来，旧能力往哪退出</text>
+
+  <!-- 源 -->
+  <rect x="250" y="92" width="180" height="40" rx="3" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="t bt" x="340" y="117" text-anchor="middle" font-size="11.5">这个任务真正需要的全部能力</text>
+  <polyline points="340,132 340,150 176,150 176,172" fill="none" stroke="#c8cad0" stroke-width="1"/>
+  <polyline points="340,150 504,150 504,172" fill="none" stroke="#c8cad0" stroke-width="1"/>
+
+  <!-- 左：Pi -->
+  <text class="t bt" x="32" y="192">Pi：内核压到最小</text>
+  <text class="t bd" x="32" y="208">不够用？让模型自己写代码来补</text>
+
+  <rect x="32" y="222" width="196" height="66" rx="4" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="t bd" x="44" y="238" fill="#8b8f9a">4 个原语 · 系统提示不足 1k</text>
+  <g fill="#f4f9f6" stroke="#2f7d5b" stroke-width="0.8">
+    <rect x="44"  y="248" width="38" height="20" rx="2"/>
+    <rect x="88"  y="248" width="38" height="20" rx="2"/>
+    <rect x="132" y="248" width="38" height="20" rx="2"/>
+    <rect x="176" y="248" width="40" height="20" rx="2"/>
+  </g>
+  <g class="mono" fill="#2f7d5b" font-size="8.5">
+    <text x="48"  y="262">read</text><text x="92" y="262">write</text>
+    <text x="137" y="262">edit</text><text x="181" y="262">bash</text>
+  </g>
+
+  <polyline points="130,288 130,300" fill="none" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="63" y1="300" x2="195" y2="300" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="63"  y1="300" x2="63"  y2="312" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="129" y1="300" x2="129" y2="312" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="195" y1="300" x2="195" y2="312" stroke="#c8cad0" stroke-width="1"/>
+
+  <rect x="32" y="312" width="62" height="50" rx="3" fill="none" stroke="#b9bcc4" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="t bd" x="63" y="332" text-anchor="middle" font-size="9.5">你的判断</text>
+  <text class="t bd" x="63" y="347" text-anchor="middle" font-size="8" fill="#8b8f9a">何时停</text>
+  <rect x="98" y="312" width="62" height="50" rx="3" fill="none" stroke="#b9bcc4" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="t bd" x="129" y="332" text-anchor="middle" font-size="9.5">容器</text>
+  <text class="t bd" x="129" y="347" text-anchor="middle" font-size="8" fill="#8b8f9a">隔离环境</text>
+  <rect x="164" y="312" width="62" height="50" rx="3" fill="none" stroke="#b9bcc4" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="t bd" x="195" y="332" text-anchor="middle" font-size="9.5">TS 扩展</text>
+  <text class="t bd" x="195" y="347" text-anchor="middle" font-size="8" fill="#8b8f9a">补工具</text>
+
+  <text class="t note" x="32" y="390" font-weight="600">复杂度落点：人、外部运行时、你写的扩展</text>
+  <text class="t note" x="32" y="408" fill="#8b8f9a">代价：安全边界与任务分解都归你</text>
+
+  <!-- 右：DSH -->
+  <text class="t bt" x="360" y="192">DSH：四个量都做成插座</text>
+  <text class="t bd" x="360" y="208">不合适？换掉那个插件</text>
+
+  <!-- 连线 -->
+  <line x1="442" y1="234" x2="484" y2="250" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="504" y1="234" x2="504" y2="246" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="566" y1="234" x2="524" y2="250" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="442" y1="330" x2="484" y2="294" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="504" y1="330" x2="504" y2="298" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="566" y1="330" x2="524" y2="294" stroke="#c8cad0" stroke-width="1"/>
+
+  <circle cx="504" cy="272" r="26" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="mono" x="504" y="276" text-anchor="middle" fill="#23262e" font-size="10" font-weight="600">ctx</text>
+
+  <g fill="#ffffff" stroke="#b4543c" stroke-width="0.8">
+    <rect x="414" y="212" width="56" height="22" rx="2"/>
+    <rect x="478" y="212" width="56" height="22" rx="2"/>
+    <rect x="542" y="212" width="56" height="22" rx="2"/>
+    <rect x="414" y="308" width="56" height="22" rx="2"/>
+    <rect x="478" y="308" width="56" height="22" rx="2"/>
+    <rect x="542" y="308" width="56" height="22" rx="2"/>
+  </g>
+  <g class="t" fill="#6f7480" font-size="9" text-anchor="middle">
+    <text x="442" y="227">模型</text>
+    <text x="506" y="227">工具</text>
+    <text x="570" y="227">会话</text>
+    <text x="442" y="323">沙箱</text>
+    <text x="506" y="323">循环</text>
+    <text x="570" y="323">存储</text>
+  </g>
+
+  <text class="t note" x="360" y="390" font-weight="600">复杂度落点：插件契约、事件流、配置分层</text>
+  <text class="t note" x="360" y="408" fill="#8b8f9a">代价：先学会接口，再谈产出</text>
+
+  <line x1="32" y1="428" x2="648" y2="428" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t note" x="32" y="446" fill="#8b8f9a">两边都没有让复杂度消失。判断「你更付得起哪一种」，比判断「谁更强」有用得多。</text>
+</svg>

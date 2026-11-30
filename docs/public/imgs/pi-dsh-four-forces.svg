@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 476" width="680" height="476" role="img" aria-labelledby="h4-t h4-d">
+  <title id="h4-t">harness 的全部职责可以归到四个量：上下文、动作、循环、边界</title>
+  <desc id="h4-d">图中心是模型，一个无状态、无时钟、只有 context 到 token 的纯函数。四个方向各有一张卡片：上下文负责把世界投影成 token，动作负责把 token 变成副作用，循环负责把结果回投并决定是否继续，边界负责拦下不允许发生的动作。四者共享同一份有限预算，因此互相挤占。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .stage { font-size: 10px; letter-spacing: 1.2px; }
+      .bt { fill: #23262e; font-size: 13px; font-weight: 600; }
+      .bd { fill: #6f7480; font-size: 10.5px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="476" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">harness 只做四件事</text>
+  <text class="t sub" x="32" y="66">把「给定上下文，输出下一段 token」变成一个能改变世界的闭环</text>
+
+  <!-- 中心：模型 -->
+  <circle cx="340" cy="262" r="60" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="mono" x="340" y="250" text-anchor="middle" fill="#23262e" font-size="11" font-weight="600">MODEL</text>
+  <text class="t" x="340" y="268" text-anchor="middle" fill="#6f7480" font-size="10">context → token</text>
+  <text class="t" x="340" y="286" text-anchor="middle" fill="#8b8f9a" font-size="9.5">无状态 · 无时钟</text>
+
+  <!-- 连线：从卡片边缘到圆周 -->
+  <line x1="228" y1="170" x2="297" y2="219" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="452" y1="170" x2="383" y2="219" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="228" y1="354" x2="297" y2="305" stroke="#c8cad0" stroke-width="1"/>
+  <line x1="452" y1="354" x2="383" y2="305" stroke="#c8cad0" stroke-width="1"/>
+
+  <!-- ① 上下文 -->
+  <rect x="32" y="124" width="196" height="78" rx="4" fill="#ffffff" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t stage" x="46" y="144" fill="#2f7d5b">① 上下文 · 投影</text>
+  <text class="t bt" x="46" y="164">把世界变成 token</text>
+  <text class="t bd" x="46" y="182">文件、报错、文档、上一步结果</text>
+
+  <!-- ② 动作 -->
+  <rect x="452" y="124" width="196" height="78" rx="4" fill="#ffffff" stroke="#b4543c" stroke-width="1"/>
+  <text class="t stage" x="466" y="144" fill="#b4543c">② 动作 · 落子</text>
+  <text class="t bt" x="466" y="164">把 token 变成副作用</text>
+  <text class="t bd" x="466" y="182">读、写、跑命令、调接口</text>
+
+  <!-- ③ 循环 -->
+  <rect x="32" y="338" width="196" height="78" rx="4" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="46" y="358" fill="#8b8f9a">③ 循环 · 何时停</text>
+  <text class="t bt" x="46" y="378">把结果再投回去</text>
+  <text class="t bd" x="46" y="396">判断继续、压缩历史、结束</text>
+
+  <!-- ④ 边界 -->
+  <rect x="452" y="338" width="196" height="78" rx="4" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="466" y="358" fill="#8b8f9a">④ 边界 · 允不允许</text>
+  <text class="t bt" x="466" y="378">拦下不该发生的动作</text>
+  <text class="t bd" x="466" y="396">审批、沙箱、凭据、可回滚</text>
+
+  <!-- 底部结论 -->
+  <line x1="32" y1="440" x2="648" y2="440" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t note" x="32" y="462">四个量共用一份有限预算：工具定义多占一分，读代码就少一分；循环多一层，可观测性就少一层。</text>
+</svg>
