@@ -26,7 +26,7 @@ swiftdo.github.io/
 │   │   ├── config.mts        # 站点主配置（导航、搜索、sitemap、重定向）
 │   │   ├── sidebar.ts        # 侧边栏生成器（扫描目录树）
 │   │   ├── frontmatter.ts    # frontmatter 解析（只读开头 --- 块）
-│   │   ├── redirects.json    # 旧 URL → 现 URL 映射（614 条）
+│   │   ├── redirects.json    # 旧 URL → 现 URL 映射（807 条）
 │   │   └── theme/
 │   │       ├── index.ts      # 主题入口：注册组件、挂载 AdSense
 │   │       ├── custom.css    # 样式覆盖
@@ -59,7 +59,7 @@ docs/swift/swiftui/alert.md  -> /swift/swiftui/alert.html   ← 别这么放
 - **新增页面**：建目录 + `index.md`，目录名就是 URL 段。目录名全小写 kebab-case。
 - **不要**把页面写成 `foo.md`，那会得到 `/foo.html`，与全站 URL 风格不一致。
 - 不要开 `cleanUrls: true`，那会丢掉尾斜杠，等于让这 388 个已收录 URL 全部失效。
-- 移动已有页面记得在 `redirects.json` 补旧链接。
+- 移动已有页面记得在 `redirects.json` 补旧链接；旧站是 `.html` 形态，`.html` 与斜杠版两条都要写。
 
 ## Frontmatter 规范
 
@@ -191,9 +191,11 @@ URL 直接用 loader 给出的 `url`，不需要额外字段。
 ## 重定向
 
 `config.mts` 的 `buildEnd` 钩子在构建后读取 `redirects.json`，为每个来源路径生成
-一个静态跳转页（meta refresh + `noindex`），共 614 条、307 个唯一路径。
+一个静态跳转页（meta refresh + `noindex`），共 807 条、455 个唯一路径。
 
 - 格式：`{ "/old-path": "/new-path/", "/old-path/": "/new-path/" }`，**每条要写带尾斜杠和不带尾斜杠两个 key**。
+- **来源带扩展名（`.html`）时写成同名文件，不是目录**：旧 VuePress 站的 URL 全是 `/x/y.html`，按目录写出去会得到 `/x/y.html/index.html`，正主依旧 404。这条规则由 `buildEnd` 里的 `asFile` 判断处理，补映射时不用手动区分。
+- 同理，「来源与真实页面冲突」只对目录形态生效：`/x.html` 与 `/x/` 本就能共存，而 `/x.html` 往往正是 `/x/` 这页在旧站上的地址，拦下来等于把旧地址判了 404。
 - 生成的跳转页带 `noindex, nofollow` 且不进 sitemap，不会产生重复收录。
 - 新增重定向直接改 `redirects.json`，不需要动代码。
 - 同一个 `buildEnd` 还会生成 `rss.xml`（博客文章的 RSS 2.0 feed，按发布日期倒序）、`llms.txt`（给 AI 引擎的站点导读：顶层板块 + AI 工具评测按分类列到文章级 + 博客文章）和 `llms-full.txt`（只收工具评测与博客文章的全文）；sitemap 的 lastmod 由 `transformItems` 用 `contentModified()` 的三级时间覆盖（浅克隆拿不到历史时退到 frontmatter 日期）。
