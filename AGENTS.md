@@ -14,7 +14,7 @@ yarn                # 安装依赖
 yarn dev            # 本地开发服务器
 yarn build          # 生产构建
 yarn preview        # 预览构建产物
-./deploy.sh         # 部署：构建 → 校验 → 推源码 → rsync → 探活
+./deploy.sh         # 部署：提交 → 构建 → 校验 → 推源码 → rsync → 探活
 ```
 
 ## 项目结构
@@ -78,7 +78,10 @@ sitemap: false                            # 正文为空的占位页用，从 si
 
 - **没有 `permalink` 字段**，URL 由路径决定；写了也不会生效。
 - `createTime` / `date` / `tags` / `updateTime` 不是 VitePress 内置字段，仅用于展示或数据加载，不会报错。
-- `updateTime` 是「这篇内容最后一次真的改过」的日期，`config.mts` 的 `collectUpdateTime()` 会扫全站收集，**优先**作为 sitemap 的 `lastmod` 与 JSON-LD 的 `dateModified`；没写就退回 git 提交时间。为什么需要它：git 时间回答的是「文件动过吗」，一次目录迁移就能让 338 个页面同秒更新，而「所有 URL 同一个 lastmod」正是 Google 判定 lastmod 不可信、进而整站忽略的模式。只在大改正文（改结论、补内容、修错误）时写，改错别字或调格式不要写。
+- `updateTime` 是「这篇内容最后一次真的改过」的日期。`config.mts` 的 `contentModified()` 按三级取 sitemap 的 `lastmod` 与 JSON-LD 的 `dateModified`：`updateTime` → **非批量提交**的 git 时间 → frontmatter 的 `date`（再退 `createTime`），三级都取不到就不写 lastmod。
+  - 「批量提交」指单次改动 ≥ 40 个文件（`BULK_COMMIT_FILES`）。目录迁移、清理失效配置、统一版式刷新的是文件不是内容，采信它就会让几百个页面同秒更新——而「所有 URL 同一个 lastmod」正是 Google 判定 lastmod 不可信、进而整站忽略的模式（2026-10 那次 `refactor!: 文档结构即 URL` 改了 400 个文件，曾让 338 条 URL 共用同一秒）。
+  - 兜底顺序是 `date` 优先于 `createTime`（见 `post-date.ts` 的 `contentStamp()`，和排序用的 `sortKey()` 刻意相反）：整站导入会把 `createTime` 刷成同一秒（2024-08-02 那批 162 条），`date` 才是逐页不同的发布日。
+  - 只在大改正文（改结论、补内容、修错误）时写 `updateTime`，改错别字或调格式不要写。
 - `sitemap: false` 由 `config.mts` 的 `collectSitemapExcluded()` 识别，从 sitemap.xml 中剔除，同时 `transformPageData` 会给这些页注入 `noindex, nofollow` 拒绝抓取。**目前只有 1 篇在用**（`draft/personal-agent`）；大量正文近乎为空的历史页面并未标记，仍在 sitemap 里。
 - `transformPageData` 还会给每页注入 canonical、OG / Twitter 卡片，并给 `/article/` 下的文章注入 BlogPosting JSON-LD（datePublished 取 `date`，缺省用 `createTime`）。
 - 正文里**不要用相对链接**（`./xxx.md`）。站内链接一律写绝对路径 `/swift/swiftui/alert/`。
@@ -193,7 +196,7 @@ URL 直接用 loader 给出的 `url`，不需要额外字段。
 - 格式：`{ "/old-path": "/new-path/", "/old-path/": "/new-path/" }`，**每条要写带尾斜杠和不带尾斜杠两个 key**。
 - 生成的跳转页带 `noindex, nofollow` 且不进 sitemap，不会产生重复收录。
 - 新增重定向直接改 `redirects.json`，不需要动代码。
-- 同一个 `buildEnd` 还会生成 `rss.xml`（博客文章的 RSS 2.0 feed，按发布日期倒序）、`llms.txt`（给 AI 引擎的站点导读：顶层板块 + AI 工具评测按分类列到文章级 + 博客文章）和 `llms-full.txt`（只收工具评测与博客文章的全文）；sitemap 的 lastmod 由 `transformItems` 用 git 提交时间覆盖（浅克隆拿不到历史时回退默认值）。
+- 同一个 `buildEnd` 还会生成 `rss.xml`（博客文章的 RSS 2.0 feed，按发布日期倒序）、`llms.txt`（给 AI 引擎的站点导读：顶层板块 + AI 工具评测按分类列到文章级 + 博客文章）和 `llms-full.txt`（只收工具评测与博客文章的全文）；sitemap 的 lastmod 由 `transformItems` 用 `contentModified()` 的三级时间覆盖（浅克隆拿不到历史时退到 frontmatter 日期）。
 - 跳转目标不存在的映射会被跳过并打一行 warn（`redirects.json` 是旧站历史，其中约 41 个落点在迁移时没有跟过来），不要为了「条数好看」把它们补回去。
 - 注意：config.mts 里的块注释不要出现 `*/` 字样（如 `article/*/index.md`），会把注释提前闭合导致构建失败。
 
@@ -205,9 +208,11 @@ URL 直接用 loader 给出的 `url`，不需要额外字段。
 
 ## 部署
 
-`./deploy.sh` 一条龙：构建 → 产物校验 → 提交并推送源码 → rsync 到自建服务器（**不是 GitHub Pages**）→ 线上探活。
+`./deploy.sh` 一条龙：提交源码 → 构建 → 产物校验 → 推送 → rsync 到自建服务器（**不是 GitHub Pages**）→ 线上探活。
 
-先推源码再上传，是为了保证线上产物一定对应某个已推送的提交；任一步失败都会中止，不会留下「站点已更新、代码没推」的状态。
+**提交必须在构建之前。** sitemap 的 `lastmod` 取自 git 提交时间，先构建后提交的话，本次新增的文章在构建时还没入库，`git log` 里查不到，恰好是最需要被重抓的页面反而没有时间戳（现在有 frontmatter 兜底，但会丢掉时刻精度）。
+
+推送放在构建之后，是为了保证线上产物一定对应某个已推送的提交；任一步失败都会中止，不会留下「站点已更新、代码没推」的状态。构建失败时会留下一个本地未推送的提交，修好重跑即可。
 
 常用参数与环境变量：
 

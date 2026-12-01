@@ -42,6 +42,19 @@ export function sortKey(frontmatter: Record<string, unknown>): string {
   return dated.length === 19 ? dated : `${dated.slice(0, 10) || '0000-00-00'} 00:00:00`
 }
 
+/**
+ * 内容自身的日期，`date` 优先、`createTime` 其次。
+ *
+ * 和 `sortKey` 刻意相反：`sortKey` 要的是「谁更新」，取带时刻的 `createTime`；
+ * 这里要的是「这篇内容属于哪个时间点」，取页面自己声明的发布日。
+ * 整站导入时 `createTime` 会被刷成同一秒（本站 2024-08-02 那批 162 条），
+ * 拿它当 sitemap lastmod 就是又造一批同秒时间戳。
+ */
+export function contentStamp(frontmatter: Record<string, unknown>): string {
+  const dated = toStamp(frontmatter.date)
+  return dated.length === 19 ? dated : toStamp(frontmatter.createTime)
+}
+
 /** 显示用日期：只取日期部分。 */
 export function displayDate(frontmatter: Record<string, unknown>): string {
   const created = toStamp(frontmatter.createTime)

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { buildSidebar } from './sidebar'
 import { listMarkdownFiles, readFrontmatter } from './frontmatter'
-import { displayDate, sortKey } from './post-date'
+import { contentStamp, displayDate, sortKey } from './post-date'
 import { tagSlug } from './tag-slug'
 
 const DOCS_DIR = fileURLToPath(new URL('..', import.meta.url))
@@ -120,23 +120,27 @@ function collectGitLastmod(): Map<string, string> {
 }
 
 /**
- * 兜底：用 frontmatter 里声明的创建时间。
+ * 兜底：用 frontmatter 里声明的日期。
  *
  * 触发场景有两类，都是「git 给不出可信答案」：
  * 1. 新文章在构建时还没提交（deploy.sh 先 build 后 commit 的历史顺序），git log 里查不到；
  * 2. 页面只出现在批量提交里，被上面的过滤挡掉。
  *
- * 优先 `createTime`（带时刻，比只有日期的 `date` 精确），再退 `date`。
- * 两者都没有就不写 lastmod —— 官方口径是宁可不写，也不填猜测值。
+ * 顺序是 `date` 优先、`createTime` 其次，不是反过来：`date` 是这篇内容自己的发布日，
+ * 逐页不同；`createTime` 在整站导入时会被刷成同一个时刻——本站 2024-08-02 导进来的
+ * 162 条笔记就共享 `2024-08-02T01:19:27`，直接用它等于把「全站同秒」的问题缩小一号重演一遍。
+ * 两者的真实分布见：162 条里有 156 条带各自的 date（2021-12-05 44 条、2020-08-17 15 条…）。
+ *
+ * 两个都没有就不写 lastmod —— 官方口径是宁可不写，也不填猜测值。
  */
 function frontmatterCreated(repoRel: string): string | undefined {
   const full = path.resolve(DOCS_DIR, '..', repoRel)
   if (!fs.existsSync(full))
     return undefined
   const fm = readFrontmatter(full)
-  if (!fm.createTime && !fm.date)
+  const stamp = contentStamp(fm)
+  if (stamp.length !== 19)
     return undefined
-  const stamp = sortKey(fm)
   const time = new Date(stamp.replace(' ', 'T'))
   return Number.isNaN(time.getTime()) ? undefined : time.toISOString()
 }
