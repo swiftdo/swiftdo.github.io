@@ -793,9 +793,17 @@ buildEnd(siteConfig) {
     const clean = from.replace(/^\/+|\/+$/g, '')
     if (!clean)
       continue
+    /**
+     * 来源带扩展名时要写成「同名文件」，不能建成 `foo.html/` 目录。
+     * 旧站（VuePress）的 URL 全是 `/swift/vapor/t10-docker-k8s-8.html` 这种形态，
+     * 按目录写出去会得到 `/…html/index.html`，正主 `/…html` 依旧 404。
+     */
+    const asFile = /\.[a-z0-9]+$/i.test(clean)
     // 来源路径如果本身就是一个真实页面，写跳转页会把页面覆盖掉，且构建不报错。
-    // 目前 0 冲突，这道判断是防止以后补映射时踩到。
-    if (fs.existsSync(path.join(DOCS_DIR, clean, 'index.md'))) {
+    // 只对「按目录写」的来源成立：`/x.html` 写成同名文件，和 `/x/` 目录井水不犯河水，
+    // 而 `/x.html` 恰恰是 `/x/` 这页在旧站上的地址——拦下来就等于把旧地址判了 404。
+    const pageDir = asFile ? clean.replace(/\.[a-z0-9]+$/i, '') : clean
+    if (!asFile && fs.existsSync(path.join(DOCS_DIR, pageDir, 'index.md'))) {
       conflicts.push(clean)
       continue
     }
@@ -804,9 +812,11 @@ buildEnd(siteConfig) {
       continue
     }
     dirs.add(clean)
-    const dir = path.join(siteConfig.outDir, clean)
-    fs.mkdirSync(dir, { recursive: true })
-    fs.writeFileSync(path.join(dir, 'index.html'), redirectPage(to), 'utf8')
+    const dest = asFile
+      ? path.join(siteConfig.outDir, clean)
+      : path.join(siteConfig.outDir, clean, 'index.html')
+    fs.mkdirSync(path.dirname(dest), { recursive: true })
+    fs.writeFileSync(dest, redirectPage(to), 'utf8')
     written++
   }
   console.log(`[redirect] 生成 ${written} 条跳转（${dirs.size} 个路径）`)
