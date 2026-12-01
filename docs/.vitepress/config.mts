@@ -64,8 +64,21 @@ function mdPathToUrl(rel: string): string {
 }
 
 /**
- * 文件 -> git 最后一次修改时间（仓库相对路径 -> ISO 时间串）。
- * 一次 `git log` 全量扫描，取每个文件在历史中最近一次出现的提交时间。
+ * 一个提交动了超过这么多文件，就按「全站批量改动」处理，不采信它的时间。
+ *
+ * 批量提交刷新的是文件、不是内容：目录迁移、清理失效配置、统一版式，
+ * 都会让几百个页面落在同一个时间戳上。实测本站的批量提交改动 47～400 个文件，
+ * 真实的内容提交都在 30 个以内，所以 40 是能干净切开两类的阈值。
+ *
+ * 为什么必须切：Google 明确说 lastmod「在始终准确时才用于安排抓取」。
+ * 一份 sitemap 里 85% 的 URL 写着同一个时间，等于每次读取都告诉它「什么都没变」，
+ * 于是不仅这些页面的 lastmod 被忽略，整站的 lastmod 都会被打上不可信的标记。
+ */
+const BULK_COMMIT_FILES = 40
+
+/**
+ * 文件 -> git 最后一次「内容级」修改时间（仓库相对路径 -> ISO 时间串）。
+ * 一次 `git log` 全量扫描，取每个文件在最近一次非批量提交里的时间。
  * VitePress 默认的 sitemap lastmod 是构建时刻，每次部署全站「都更新过」，
  * 这个信号很快会被搜索引擎降权，所以改用真实的提交时间。
  */
@@ -80,27 +93,52 @@ function gitLastmod(): Map<string, string> {
 function collectGitLastmod(): Map<string, string> {
   const map = new Map<string, string>()
   try {
-    const out = execSync('git log --format=%cI --name-only', {
+    // %x00 是提交之间的分隔符：--name-only 的文件名里不会出现空字节，
+    // 这样才能在一个提交内数出它改了多少个文件（判定是否为批量提交）。
+    const out = execSync('git log --format=%x00%cI --name-only', {
       cwd: DOCS_DIR,
       encoding: 'utf8',
       maxBuffer: 64 * 1024 * 1024,
     })
-    let time = ''
-    for (const line of out.split('\n')) {
-      const trimmed = line.trim()
-      if (/^\d{4}-\d{2}-\d{2}T/.test(trimmed)) {
-        time = trimmed
+    for (const chunk of out.split('\0')) {
+      const [time, ...files] = chunk.split('\n').map(line => line.trim()).filter(Boolean)
+      if (!time || !/^\d{4}-\d{2}-\d{2}T/.test(time))
         continue
+      if (files.length >= BULK_COMMIT_FILES)
+        continue
+      // 按新到旧遍历，第一次出现即该文件最新一次内容提交，后续的旧值直接跳过
+      for (const file of files) {
+        if (!map.has(file))
+          map.set(file, time)
       }
-      if (!trimmed || time === '' || map.has(trimmed))
-        continue
-      map.set(trimmed, time)
     }
   }
   catch {
-    // 非 git 环境（如 CI 浅克隆）拿不到历史，回退 VitePress 默认行为
+    // 非 git 环境（如 CI 浅克隆）拿不到历史，回退 frontmatter 声明的日期
   }
   return map
+}
+
+/**
+ * 兜底：用 frontmatter 里声明的创建时间。
+ *
+ * 触发场景有两类，都是「git 给不出可信答案」：
+ * 1. 新文章在构建时还没提交（deploy.sh 先 build 后 commit 的历史顺序），git log 里查不到；
+ * 2. 页面只出现在批量提交里，被上面的过滤挡掉。
+ *
+ * 优先 `createTime`（带时刻，比只有日期的 `date` 精确），再退 `date`。
+ * 两者都没有就不写 lastmod —— 官方口径是宁可不写，也不填猜测值。
+ */
+function frontmatterCreated(repoRel: string): string | undefined {
+  const full = path.resolve(DOCS_DIR, '..', repoRel)
+  if (!fs.existsSync(full))
+    return undefined
+  const fm = readFrontmatter(full)
+  if (!fm.createTime && !fm.date)
+    return undefined
+  const stamp = sortKey(fm)
+  const time = new Date(stamp.replace(' ', 'T'))
+  return Number.isNaN(time.getTime()) ? undefined : time.toISOString()
 }
 
 /** 页面 URL -> 仓库内文件路径：`/swift/foo/` -> `docs/swift/foo/index.md` */
@@ -139,9 +177,15 @@ function collectUpdateTime(): Map<string, string> {
   return updateTimeCache
 }
 
-/** 页面文件的最后修改时间：手写 updateTime 优先，其次 git 提交时间 */
+/**
+ * 页面文件的最后修改时间，三级取值：
+ * 手写 updateTime（作者声明「这篇真的改了」） → 非批量提交的 git 时间 → frontmatter 创建时间。
+ * 三者都取不到就不写，让 sitemap 里该条没有 lastmod。
+ */
 function contentModified(repoRel: string): string | undefined {
-  return collectUpdateTime().get(repoRel) ?? gitLastmod().get(repoRel)
+  return collectUpdateTime().get(repoRel)
+    ?? gitLastmod().get(repoRel)
+    ?? frontmatterCreated(repoRel)
 }
 
 function xmlEscape(text: string): string {
@@ -584,7 +628,7 @@ export default defineConfig({
     const isArticle = pageData.relativePath.startsWith('article/')
     const fm = pageData.frontmatter
 
-    // 修改时间：frontmatter 的 updateTime 优先，没有就退回 git 提交时间。
+    // 修改时间：frontmatter 的 updateTime 优先，其次非批量提交的 git 时间，再退创建时间。
     // 「这份资料多久没更新」是引擎判断能不能引用的主要信号之一，
     // 而 git 时间会被批量迁移污染，所以手写的那份更可信。
     const modified = contentModified(`docs/${pageData.relativePath}`)

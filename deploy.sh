@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 #
-# 部署：构建 → 产物校验 → 提交并推送源码 → rsync 上传 → 线上探活
+# 部署：提交源码 → 构建 → 产物校验 → 推送 → rsync 上传 → 线上探活
+#
+# 提交排在最前不是顺序偏好：sitemap 的 lastmod 取自 git 提交时间，
+# 先构建后提交的话，本次新增的文章在构建时还没入库，
+# 查不到提交就写不出 lastmod —— 最需要被重抓的页面反而没有时间戳。
 #
 # 用法：
 #   ./deploy.sh                 完整流程
@@ -74,18 +78,34 @@ SSH_OPTS=(-p "$SSH_PORT" -o ConnectTimeout=10 -o ControlMaster=auto
 cleanup() { ssh -O exit -o ConnectTimeout=2 -o "ControlPath=$SSH_CTL" "$SERVER" >/dev/null 2>&1 || true; }
 trap cleanup EXIT
 
-# ---------- 1. 构建 ----------
+# ---------- 1. 提交源码（只落到本地，推送放在构建之后） ----------
+if [ "$DO_GIT" = 1 ] && [ "$DRY_RUN" = 0 ]; then
+  step "提交源码"
+  BRANCH=$(git rev-parse --abbrev-ref HEAD)
+  [ "$BRANCH" = "HEAD" ] && die "当前处于 detached HEAD，请先切到分支再部署"
+  git add -A
+  if git diff --cached --quiet; then
+    ok "无源码变更，跳过提交"
+  else
+    git commit -m "$COMMIT_MSG" >/dev/null || die "提交失败，已中止（未构建、未上传）"
+    ok "已提交 $(git log --oneline -1)"
+  fi
+else
+  warn "跳过提交（dry-run 或 --no-git）：本次新增文件的 sitemap lastmod 会退回 frontmatter 日期"
+fi
+
+# ---------- 2. 构建 ----------
 if [ "$DO_BUILD" = 1 ]; then
   step "构建站点"
   if ! yarn build 2>&1 | tee "$BUILD_LOG"; then
-    die "构建失败，已中止（未提交、未上传）。日志：$BUILD_LOG"
+    die "构建失败，已中止（未推送、未上传）。日志：$BUILD_LOG"
   fi
   ok "构建完成"
 else
   warn "跳过构建，直接使用已有产物"
 fi
 
-# ---------- 2. 产物校验 ----------
+# ---------- 3. 产物校验 ----------
 # 空产 + --delete-after = 清空线上目录，这一步必须拦住
 step "校验产物"
 [ -f "$BUILD_DIR/index.html" ] || die "产物缺少 index.html：$BUILD_DIR"
@@ -105,25 +125,17 @@ if [ "$SITEMAP_URLS" -lt 100 ]; then
 fi
 ok "sitemap.xml $SITEMAP_URLS 条 URL"
 
-# ---------- 3. 提交并推送（先于上传，保证线上产物有对应提交） ----------
+# ---------- 4. 推送（构建已通过，再推源码，保证线上产物有对应提交） ----------
 if [ "$DO_GIT" = 1 ] && [ "$DRY_RUN" = 0 ]; then
-  step "提交并推送源码"
+  step "推送源码"
   BRANCH=$(git rev-parse --abbrev-ref HEAD)
-  [ "$BRANCH" = "HEAD" ] && die "当前处于 detached HEAD，请先切到分支再部署"
-  git add -A
-  if git diff --cached --quiet; then
-    ok "无源码变更，跳过提交"
-  else
-    git commit -m "$COMMIT_MSG" >/dev/null || die "提交失败，已中止（未上传）"
-    ok "已提交 $(git log --oneline -1)"
-  fi
   if ! git push origin "$BRANCH"; then
     die "推送失败，已中止（未上传）。线上仍为旧版本，修复后重跑即可"
   fi
   ok "已推送 origin/$BRANCH"
 fi
 
-# ---------- 4. 服务器预检 ----------
+# ---------- 5. 服务器预检 ----------
 step "检查目标目录"
 ssh "${SSH_OPTS[@]}" "$SERVER" "test -d '$DEPLOY_DIR'"
 case $? in
@@ -132,7 +144,7 @@ case $? in
   *)   die "目标目录不存在：$SERVER:${DEPLOY_DIR}（避免误建目录，需先手动创建）" ;;
 esac
 
-# ---------- 5. 上传 ----------
+# ---------- 6. 上传 ----------
 step "上传到 $SERVER:$DEPLOY_DIR"
 # 注意：不要把 .DS_Store 加进排除列表——被排除的文件不会删除，
 # 会让只剩 .DS_Store 的旧目录删不掉（cannot delete non-empty directory）。
@@ -153,7 +165,7 @@ if [ "$DRY_RUN" = 1 ]; then
 fi
 ok "上传完成"
 
-# ---------- 6. 线上探活 ----------
+# ---------- 7. 线上探活 ----------
 # 服务器返回非 200 只告警不中断：可能只是 CDN 缓存或探活地址写错
 if [ -n "$VERIFY_URL" ]; then
   step "线上探活"
