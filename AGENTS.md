@@ -230,7 +230,11 @@ RSYNC_DELETE=0 ./deploy.sh # 保留服务端多余文件
 - `sitemap.xml` 每次构建都会重新生成（VitePress 用流式写入，进程退出才落盘，所以 `buildEnd` 里读不到它）。
 - `.user.ini`、`.well-known/***`、`.htaccess`、`*.log` 在排除列表里，**不会被删除**，可安全放置面板或证书验证文件。
 - 服务器地址、端口、目标目录可用 `DEPLOY_SERVER` / `DEPLOY_PORT` / `DEPLOY_DIR` 覆盖；`VERIFY_URL` 设空字符串可跳过探活。
-- 探活非 200 只告警不中断（可能是 CDN 缓存或地址写错），以 rsync 结果为准。
+- 探活会从本地产物生成全量静态文件清单（包括 `index.html`、重定向页和 `public/` 资源），
+  用 8 个并行 HEAD 请求确认终态为 200；任何 404 / 5xx 都会让部署硬失败，不再只告警。
+  目录 URL 的尾斜杠 301 是预期行为，探活跟随重定向并校验最终状态。
+- 构建前会清理 `docs/.vitepress/cache` 和 `config.mts.timestamp-*.mjs`，
+  避免陈旧配置缓存让产物引用服务器上不存在的旧 hash 资产。
 - 构建日志落在 `.deploy-build.log`（已 gitignore），失败时直接看这个文件。
 
 ## 排错速查
@@ -247,4 +251,5 @@ RSYNC_DELETE=0 ./deploy.sh # 保留服务端多余文件
 | 正文栏宽改了没反应 | 选择器要写 `.container > .content`；`.content` 被右侧目录复用，写宽了目录会被截断 |
 | 点 `public/` 里的 `.html` 显示"页面不存在" | `docs/.env` 的 `VITE_EXTRA_EXTENSIONS` 是否还在、是否包含 `html` |
 | 代码块高亮报错 | Shiki 不认识该语言，改成 `text` 或确认是内置语言 |
-| 缓存导致内容不更新 | 删 `docs/.vitepress/cache` 后重新构建 |
+| 缓存导致内容不更新 | 删 `docs/.vitepress/cache` 后重新构建（`deploy.sh` 构建前会自动清理） |
+| 部署探活报 404 | 查看失败清单里的 hash 资产是否为本产物引用；确认构建前缓存已清理 |
