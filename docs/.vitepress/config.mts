@@ -6,7 +6,6 @@ import { defineConfig } from 'vitepress'
 import { buildSidebar } from './sidebar'
 import { listMarkdownFiles, readFrontmatter } from './frontmatter'
 import { contentStamp, displayDate, sortKey } from './post-date'
-import { tagSlug } from './tag-slug'
 
 const DOCS_DIR = fileURLToPath(new URL('..', import.meta.url))
 
@@ -460,7 +459,7 @@ ${entries}
 function collectSitemapExcluded(): Set<string> {
   const excluded = new Set<string>()
   for (const full of listMarkdownFiles(DOCS_DIR)) {
-    if (readFrontmatter(full).sitemap === 'false')
+    if (readFrontmatter(full).sitemap === false)
       excluded.add(pageUrl(full))
   }
   return excluded
@@ -509,87 +508,6 @@ const FOOTER_MESSAGE = `<a style="text-decoration:none; display: inline-block;" 
 </a>
 `
 
-function toISODate(value: unknown): string {
-  if (value instanceof Date && !Number.isNaN(value.getTime()))
-    return value.toISOString().slice(0, 10)
-  const text = String(value ?? '').trim()
-  if (!text)
-    return ''
-  return /^\d{4}[/-]\d{1,2}[/-]\d{1,2}/.test(text)
-    ? text.replace(/\//g, '-').slice(0, 10)
-    : text
-}
-
-/**
- * 文章头部元信息：build 时插到首个 h1 之后。
- * 用 html_block 而不是前端组件，避免在 .vp-doc 里塞一个需要 hydration 的浮层。
- * 标签是可点击链接，指向 /tag/ 总览页里对应的锚点；锚点规则由 tag-slug.ts 统一。
- */
-function articleMetaHtml(frontmatter: Record<string, unknown>): string {
-  const date = toISODate(frontmatter.date ?? frontmatter.createTime)
-  const tags = Array.isArray(frontmatter.tags)
-    ? frontmatter.tags.map(String).filter(Boolean)
-    : []
-  if (!date && tags.length === 0)
-    return ''
-
-  const dateHtml = date ? `<time datetime="${date}">${date}</time>` : ''
-  const tagsHtml = tags.length
-    ? `<ul class="article-meta__tags">${tags.map((tag) => {
-        const slug = tagSlug(tag)
-        const href = slug ? `/tag/#${encodeURIComponent(slug)}` : '/tag/'
-        // target="_self" 让 VitePress router 跳过拦截（它只接管没有 target 的同源链接）。
-        // SPA 切换时页面高度仍在变，hash 滚动会停在上一个分组；整页加载由浏览器
-        // 直接定位锚点，中文 hash 也能准确落到对应分组。
-        return `<li><a class="article-meta__tag" href="${xmlEscape(href)}" target="_self">${xmlEscape(tag)}</a></li>`
-      }).join('')}</ul>`
-    : ''
-  const separator = dateHtml && tagsHtml
-    ? '<span class="article-meta__sep" aria-hidden="true">·</span>'
-    : ''
-
-  return `<div class="article-meta">${dateHtml}${separator}${tagsHtml}</div>`
-}
-
-function articleMetaPlugin(md: any): void {
-  md.core.ruler.push('ob_article_meta', (state: any) => {
-    const relativePath = state.env?.relativePath
-    if (!relativePath || !/^article\/[^/]+\/index\.md$/.test(relativePath))
-      return
-
-    const frontmatter = state.env?.frontmatter ?? {}
-    const html = articleMetaHtml(frontmatter)
-    if (!html)
-      return
-
-    const tokens = state.tokens
-    const headingOpen = tokens.findIndex(
-      (token: any) => token.type === 'heading_open' && token.tag === 'h1',
-    )
-
-    // 有 h1 的页面插在标题后；没有 h1 的旧文章补一个可见标题，再插元信息
-    let insertAt = 0
-    let content = html
-    if (headingOpen >= 0) {
-      let headingClose = headingOpen + 1
-      while (headingClose < tokens.length && tokens[headingClose].type !== 'heading_close')
-        headingClose++
-      if (headingClose >= tokens.length)
-        return
-      insertAt = headingClose + 1
-    }
-    else {
-      const title = String(frontmatter.title ?? '').trim()
-      if (title)
-        content = `<h1 class="article-title">${xmlEscape(title)}</h1>${content}`
-    }
-
-    const token = new state.Token('html_block', '', 0)
-    token.content = content
-    tokens.splice(insertAt, 0, token)
-  })
-}
-
 export default defineConfig({
   lang: 'zh-CN',
   title: 'OldBird',
@@ -602,9 +520,6 @@ export default defineConfig({
   // 教程正文里的 http://localhost:8080 是示例地址，不是站内页面
   ignoreDeadLinks: 'localhostLinks',
   lastUpdated: true,
-  markdown: {
-    config: articleMetaPlugin,
-  },
   sitemap: {
     hostname: 'https://oldbird.run',
     // 正文为空的占位页（SwiftUI API 索引、SwiftPM 文档占位等）标了 sitemap: false
@@ -838,21 +753,6 @@ buildEnd(siteConfig) {
   console.log(`[llms] 生成 llms.txt`)
   fs.writeFileSync(path.join(siteConfig.outDir, 'llms-full.txt'), buildLlmsFullTxt(), 'utf8')
   console.log(`[llms] 生成 llms-full.txt`)
-  const removed: string[] = []
-  const removeMetadata = (dir: string): void => {
-    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-      const current = path.join(dir, entry.name)
-      if (entry.isDirectory()) {
-        removeMetadata(current)
-      } else if (entry.name === '.DS_Store') {
-        fs.unlinkSync(current)
-        removed.push(path.relative(siteConfig.outDir, current))
-      }
-    }
-  }
-  removeMetadata(siteConfig.outDir)
-  if (removed.length)
-    console.log(`[build] 清理 ${removed.length} 个 .DS_Store`)
 },
   themeConfig: {
     logo: '/logo.png',

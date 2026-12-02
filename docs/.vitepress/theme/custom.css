@@ -764,7 +764,7 @@ body .VPSwitch::before {
 }
 
 /* ── 文章元信息 ─────────────────────────────────────────────
-   build 时插到首个 h1 之后（见 config.mts 的 articleMetaPlugin）。
+   通过 VitePress 的 doc-before 插槽渲染（见 ArticleMeta.vue）。
    日期与标签用 text-2，避免小字号元信息掉到 3:1。 */
 body .VPDoc .vp-doc .article-meta {
   display: flex;
@@ -803,7 +803,7 @@ body .VPDoc .vp-doc .article-meta__tags li + li {
   line-height: 1.5;
 }
 
-/* 标签是链接：pill 挂在 a 上，整块都是点击区域（见 config.mts 的 articleMetaHtml） */
+/* 标签是链接：pill 挂在 a 上，整块都是点击区域（见 ArticleMeta.vue） */
 body .VPDoc .vp-doc .article-meta__tags .article-meta__tag {
   display: inline-block;
   padding: 2px 8px;

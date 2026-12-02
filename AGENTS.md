@@ -124,10 +124,9 @@ URL 直接用 loader 给出的 `url`，不需要额外字段。
 - `date` 在 frontmatter 里写 `2025-08-13` 会被 YAML 解析成 Date 对象，`String()` 之后是
   `Wed Aug 13 2025 ...`。`post-date.ts` 已经处理 Date 与 `2025/08/13 09:21:29` 两种写法，
   模板里直接用 `post.date`，不要再 `slice(0, 10)`。
-- 文章页的日期与标签由 `config.mts` 的 `articleMetaPlugin` 在构建时插到首个 `h1` 之后；
-  没有可见 `h1` 的旧文章会先用 frontmatter 的 `title` 补一个 `h1`。正文末尾的「继续阅读」
-  由 `theme/components/ArticleMore.vue` 通过 `doc-after` 插槽渲染。两者都只作用于
-  `article/` 下的页面，不需要在每篇文章里手写。
+- 文章页的日期与标签由 `theme/components/ArticleMeta.vue` 通过默认主题的 `doc-before`
+  插槽渲染；正文末尾的「继续阅读」由 `theme/components/ArticleMore.vue` 通过 `doc-after`
+  插槽渲染。两者都只作用于 `article/` 下的页面，不需要在每篇文章里手写。
 - 提示词、模板这类散文型代码块较多的文章，在 frontmatter 加 `pageClass: article-prompts`，
   `custom.css` 会把该页代码块改成自动换行；普通源码页仍保持横向滚动。
 
@@ -185,8 +184,8 @@ URL 直接用 loader 给出的 `url`，不需要额外字段。
   - **15 个集合首页是刻意不带 h1 的**：首元素是 `<p>` 的按导语处理（字号提一档、颜色降一档）；
     首元素是 `<h2>` 的直接按标题尺寸渲染，后面的 h2 才是章节。
   - **另有约 260 篇旧笔记页没有可见 h1**，是主题迁移的遗留：theme-plume 会把 frontmatter 的
-    `title` 自动渲染成页面标题，VitePress 不会。目前只有 `/article/` 下的文章由
-    `articleMetaPlugin` 回填 h1，其余页面既没有 h1 也没有回填。
+    `title` 自动渲染成页面标题，VitePress 不会。`/article/` 下的文章必须保留可见 h1；
+    其余页面既没有 h1 也没有回填。
 
 ## 重定向
 

@@ -116,6 +116,8 @@ else
   warn "跳过构建，直接使用已有产物"
 fi
 
+find "$BUILD_DIR" -name '.DS_Store' -type f -delete
+
 # ---------- 3. 产物校验 ----------
 # 空产 + --delete-after = 清空线上目录，这一步必须拦住
 step "校验产物"

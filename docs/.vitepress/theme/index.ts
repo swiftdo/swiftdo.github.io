@@ -2,6 +2,7 @@ import { defineComponent, h, nextTick, onMounted, onUnmounted, watch } from 'vue
 import type { Theme } from 'vitepress'
 import { useRoute } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
+import ArticleMeta from './components/ArticleMeta.vue'
 import ArticleMore from './components/ArticleMore.vue'
 import HomeShowcase from './components/HomeShowcase.vue'
 import Portfolio from './components/Portfolio.vue'
@@ -67,6 +68,7 @@ export default {
   Layout() {
     return h(DefaultTheme.Layout, null, {
       'layout-top': () => h(NavA11y),
+      'doc-before': () => h(ArticleMeta),
       'doc-after': () => h(ArticleMore),
       // 易经相关页面底部追加的练习入口，原站通过 rootComponents 全站挂载
       'layout-bottom': () => h(YiqiguaDocAddon),
