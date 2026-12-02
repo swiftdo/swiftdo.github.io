@@ -82,7 +82,12 @@ done
 SSH_CTL="/tmp/deploy-ssh-%C"
 SSH_OPTS=(-p "$SSH_PORT" -o ConnectTimeout=10 -o ControlMaster=auto
           -o "ControlPath=$SSH_CTL" -o ControlPersist=60)
-cleanup() { ssh -O exit -o ConnectTimeout=2 -o "ControlPath=$SSH_CTL" "$SERVER" >/dev/null 2>&1 || true; }
+VERIFY_LIST=""
+VERIFY_FAILED=""
+cleanup() {
+  [ -n "$VERIFY_LIST" ] && rm -f "$VERIFY_LIST" "$VERIFY_FAILED"
+  ssh -O exit -o ConnectTimeout=2 -o "ControlPath=$SSH_CTL" "$SERVER" >/dev/null 2>&1 || true
+}
 trap cleanup EXIT
 
 if [ "$SKIP_BUILD_WARNING_SHOWN" = 1 ]; then
@@ -188,7 +193,6 @@ if [ -n "$VERIFY_URL" ]; then
   BASE_URL=${VERIFY_URL%/}
   VERIFY_LIST=$(mktemp)
   VERIFY_FAILED=$(mktemp)
-  trap 'rm -f "$VERIFY_LIST" "$VERIFY_FAILED"' EXIT
 
   # 只验证当前构建确实会输出的静态文件；跳过旧构建残留的 hash 资产。
   # 目录 URL 服务器会做尾斜杠重定向，这是预期行为，直接用 -L 验证终态。
