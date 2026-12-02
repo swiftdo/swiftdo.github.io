@@ -108,6 +108,8 @@ fi
 # ---------- 2. 构建 ----------
 if [ "$DO_BUILD" = 1 ]; then
   step "构建站点"
+  # 陈旧的配置缓存曾导致模块解析复用旧配置，产物里的静态资源会被服务器 404。
+  rm -rf docs/.vitepress/cache docs/.vitepress/config.mts.timestamp-*.mjs
   if ! yarn build 2>&1 | tee "$BUILD_LOG"; then
     die "构建失败，已中止（未推送、未上传）。日志：$BUILD_LOG"
   fi
@@ -179,16 +181,49 @@ fi
 ok "上传完成"
 
 # ---------- 7. 线上探活 ----------
-# 服务器返回非 200 只告警不中断：可能只是 CDN 缓存或探活地址写错
+# 只探首页会漏掉路径错误、rsync 漏传和服务器规则误删；部署后的静态文件
+# 都要逐个确认 200。URL 清单来自本地产物，能覆盖重定向页和 public 资源。
 if [ -n "$VERIFY_URL" ]; then
   step "线上探活"
-  CODE=$(curl -s -o /dev/null -m 15 -w '%{http_code}' "$VERIFY_URL" 2>/dev/null)
-  CODE=${CODE:-000}
-  if [ "$CODE" = "200" ]; then
-    ok "$VERIFY_URL → 200"
-  else
-    warn "$VERIFY_URL 返回 ${CODE}，请手动确认（不影响本次上传结果）"
+  BASE_URL=${VERIFY_URL%/}
+  VERIFY_LIST=$(mktemp)
+  VERIFY_FAILED=$(mktemp)
+  trap 'rm -f "$VERIFY_LIST" "$VERIFY_FAILED"' EXIT
+
+  # 只验证当前构建确实会输出的静态文件；跳过旧构建残留的 hash 资产。
+  # 目录 URL 服务器会做尾斜杠重定向，这是预期行为，直接用 -L 验证终态。
+  find "$BUILD_DIR" -type f | while IFS= read -r file; do
+    relative=${file#"$BUILD_DIR/"}
+    if [ "$relative" = "index.html" ]; then
+      printf '/\n'
+    else
+      relative=${relative%/index.html}
+      relative=${relative// /%20}
+      printf '/%s\n' "$relative"
+    fi
+  done | sort > "$VERIFY_LIST"
+
+  # BSD/GNU xargs 参数不同，这里直接用 while + 后台任务做并行探活。
+  # HEAD 请求足够检查可访问性，不重复下载 70MB 产物。
+  VERIFY_JOBS=0
+  while IFS= read -r url; do
+    (
+      code=$(curl -I -sL -g -o /dev/null -m 10 -w '%{http_code}' "$BASE_URL$url" 2>/dev/null || true)
+      [ "$code" = 200 ] || printf '%s\t%s\n' "$code" "$url"
+    ) >> "$VERIFY_FAILED" &
+    VERIFY_JOBS=$((VERIFY_JOBS + 1))
+    if [ "$VERIFY_JOBS" -ge 8 ]; then
+      wait
+      VERIFY_JOBS=0
+    fi
+  done < "$VERIFY_LIST"
+  wait
+
+  if [ -s "$VERIFY_FAILED" ]; then
+    die "线上静态文件探活失败：$(wc -l < "$VERIFY_FAILED" | tr -d ' ') 个。示例：
+$(head -10 "$VERIFY_FAILED")"
   fi
+  ok "$(wc -l < "$VERIFY_LIST" | tr -d ' ') 个静态文件全部 200"
 fi
 
 printf '\n\033[0;32m部署完成\033[0m  用时 %ss\n' "$SECONDS"
