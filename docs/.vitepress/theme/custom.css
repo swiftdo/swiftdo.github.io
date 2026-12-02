@@ -766,7 +766,7 @@ body .VPSwitch::before {
 /* ── 文章元信息 ─────────────────────────────────────────────
    通过 VitePress 的 doc-before 插槽渲染（见 ArticleMeta.vue）。
    日期与标签用 text-2，避免小字号元信息掉到 3:1。 */
-body .VPDoc .vp-doc .article-meta {
+body .VPDoc .article-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -777,15 +777,15 @@ body .VPDoc .vp-doc .article-meta {
   color: var(--vp-c-text-2);
 }
 
-body .VPDoc .vp-doc .article-meta time {
+body .VPDoc .article-meta time {
   font-variant-numeric: tabular-nums;
 }
 
-body .VPDoc .vp-doc .article-meta__sep {
+body .VPDoc .article-meta__sep {
   color: var(--vp-c-text-3);
 }
 
-body .VPDoc .vp-doc .article-meta__tags {
+body .VPDoc .article-meta__tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -794,8 +794,8 @@ body .VPDoc .vp-doc .article-meta__tags {
   list-style: none;
 }
 
-body .VPDoc .vp-doc .article-meta__tags li,
-body .VPDoc .vp-doc .article-meta__tags li + li {
+body .VPDoc .article-meta__tags li,
+body .VPDoc .article-meta__tags li + li {
   margin: 0;
   padding: 0;
   border: 0;
@@ -804,7 +804,7 @@ body .VPDoc .vp-doc .article-meta__tags li + li {
 }
 
 /* 标签是链接：pill 挂在 a 上，整块都是点击区域（见 ArticleMeta.vue） */
-body .VPDoc .vp-doc .article-meta__tags .article-meta__tag {
+body .VPDoc .article-meta__tags .article-meta__tag {
   display: inline-block;
   padding: 2px 8px;
   border: 1px solid var(--vp-c-divider);
@@ -814,14 +814,14 @@ body .VPDoc .vp-doc .article-meta__tags .article-meta__tag {
   transition: color 0.2s, border-color 0.2s, background-color 0.2s;
 }
 
-body .VPDoc .vp-doc .article-meta__tags .article-meta__tag:hover,
-body .VPDoc .vp-doc .article-meta__tags .article-meta__tag:focus-visible {
+body .VPDoc .article-meta__tags .article-meta__tag:hover,
+body .VPDoc .article-meta__tags .article-meta__tag:focus-visible {
   color: var(--vp-c-brand-1);
   border-color: var(--vp-c-brand-1);
   background-color: var(--vp-c-bg-soft);
 }
 
-body .VPDoc .vp-doc .article-meta__tags .article-meta__tag:focus-visible {
+body .VPDoc .article-meta__tags .article-meta__tag:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 2px;
 }
