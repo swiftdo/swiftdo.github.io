@@ -9,8 +9,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 案例
 
-![](http://blog.oldbird.run/mweb/16169310879998.jpg)
-
 ```swift
 /// 租房接口
 protocol IRentHouse {

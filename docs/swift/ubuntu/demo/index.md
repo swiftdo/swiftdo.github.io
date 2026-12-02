@@ -119,5 +119,3 @@ let package = Package(
 ```
 
 然后点击运行：
-
-![](http://blog.oldbird.run/mweb/16419589840566.jpg)

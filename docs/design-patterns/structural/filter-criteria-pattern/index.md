@@ -9,8 +9,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 案例
 
-![](http://blog.oldbird.run/mweb/16169039283713.jpg)
-
 ```swift
 import Foundation
 

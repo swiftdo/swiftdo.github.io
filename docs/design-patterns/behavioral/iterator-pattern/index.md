@@ -11,8 +11,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16171939142879.jpg)
-
 ```swift
 struct Book {
     let name: String

@@ -10,15 +10,9 @@ createTime: 2024/08/02 09:19:27
 
 当我们安装好了 stack 后，我们还需要配置 vscode。
 
-![haskell项目](http://blog.oldbird.run/mweb/Screen%20Shot%202021-04-01%20at%208.17.04%20PM.png)
-
 现在我们的工程代码没有高亮，我们需要安装插件，搜索 heskell：
 
-![haskell 插件](http://blog.oldbird.run/mweb/WechatIMG161.jpeg)
-
 安装完成后，代码高亮了：
-
-![Screen Shot 2021-04-01 at 8.24.55 P](http://blog.oldbird.run/mweb/Screen%20Shot%202021-04-01%20at%208.24.55%20PM.png)
 
 但是会有警告出现，怎么解决？
 
@@ -55,11 +49,7 @@ $ gen-hie > hie.yaml
 
 完成后，我们需要重启 VSCode，可以看到项目有 hie.yaml 文件：
 
-![hei.yaml](http://blog.oldbird.run/mweb/WechatIMG164.jpeg)
-
 当我们将鼠标移入方法上面，会有相关方法说明弹出且没有导入失败问题，说明完成安装：
-
-![方法注解](http://blog.oldbird.run/mweb/Screen%20Shot%202021-04-01%20at%209.11.10%20PM.png)
 
 如果项目还有报红，运行下项目即可：
 

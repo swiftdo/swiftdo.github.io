@@ -61,8 +61,6 @@ null
 
 整个解析流程：
 
-![](http://blog.oldbird.run/mweb/16183222059726.jpg)
-
 ## null、false、true
 
 这 3 个解析的方式是一样的：判断首字符，然后匹配后续字符即可。

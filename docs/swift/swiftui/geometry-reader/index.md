@@ -33,8 +33,6 @@ struct MyRectangle: View {
 }
 ```
 
-![](http://blog.oldbird.run/mweb/16032475574382.jpg)
-
 正如你所看到的，`MyRectangle()`，不用去设置 size，它只有一个任务，就是画矩形。让 SwiftUI 自己去管理好父级期望的子视图的大小和位置。 这个例子里 Vstack 就是父级视图。
 
 > 如果你想要知道更多关于父级视图如何确定子视图的位置和大小：[Building Custom Views With SwiftUI](https://developer.apple.com/videos/play/wwdc2019/237/)
@@ -47,8 +45,6 @@ struct MyRectangle: View {
 > 一个容器视图，根据其自身大小和坐标空间定义其内容。
 
 `GeometryReader`让你定义了它的`content`。 但是与其他`View`不同。你可以拿到一些你在其他`View`中拿不到的信息。
-
-![](http://blog.oldbird.run/mweb/16032478700155.jpg)
 
 ```swift
 struct ContentView : View {
@@ -108,11 +104,9 @@ public subscript<T>(anchor: Anchor<T>) -> T where T : Equatable { get }
   - `global`的意思是获取基于整块屏幕的坐标位置
   - `local`指的是容器视图，也就是`GeometryReader`的内部的相对位置。对于 `local` 怎么使用，这里有一张图，它比较清楚地解释了`local`中的位置参数。
 
-    ![](http://blog.oldbird.run/mweb/16033300134485.jpg)
 
   - `.name(AnyHashable)` 是获取相对坐标，比方下面的例子相对于蓝色 stack view 的坐标。
 
-    ![](http://blog.oldbird.run/mweb/16033307451728.jpg)
 
     ```swift
     struct ContentView: View {
@@ -157,8 +151,6 @@ Text("hello").background(Color.red)
 `.overlay` 修改器也是同样的道理，只是它并不是绘制背景，而是绘制前景而已。
 
 我们可以给任意一个`view`使用`.overlay()`方法还有`.background()`方法。下面我们将结合`GeometryReader`，画一个每个角指定不同的半径的矩形的例子来演示如何利用它们
-
-![](http://blog.oldbird.run/mweb/16032495562741.jpg)
 
 ```swift
 struct ContentView : View {

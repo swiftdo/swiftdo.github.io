@@ -9,8 +9,6 @@ createTime: 2024/08/02 09:19:27
 
 在上篇文章中，我们已经实现了 Widget 的截图功能。但是有一个问题，我将图片放到 `Figma` 中，会发现如下：
 
-![](http://blog.oldbird.run/mweb/16548308539593.jpg)
-
 本来期望的截图是带有圆角的，但是结果是有个背景色。
 
 因 API 方面没有设置圆角的接口。现提供一个可行的解决方案，就是手动对图片进行裁剪。
@@ -76,5 +74,3 @@ Future<Uint8List?> _capturePngToByteData() async {
 ```
 
 图片效果如下：
-
-![](http://blog.oldbird.run/mweb/16548333391805.jpg)

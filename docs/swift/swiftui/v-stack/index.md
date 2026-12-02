@@ -25,8 +25,6 @@ VStack (alignment: .center, spacing: 20){
 }
 ```
 
-![](http://blog.oldbird.run/mweb/16255374287716.jpg)
-
 VStack 的定义：
 
 ```swift
@@ -140,8 +138,6 @@ struct ContentView: View {
 
 显示效果：
 
-![](http://blog.oldbird.run/mweb/16256254805070.jpg)
-
 标签/文本组件不需要全宽，如何让 VStack 填充屏幕的宽度？
 
 ### 方案一：设置 frame
@@ -168,8 +164,6 @@ struct ContentView: View {
     }
 }
 ```
-
-![](http://blog.oldbird.run/mweb/16256261587910.jpg)
 
 除了通过设置尺寸为 `.infinity`, 还可以通过 `GeometryReader` 设置尺寸：
 
@@ -198,8 +192,6 @@ struct ContentView: View {
 }
 ```
 
-![](http://blog.oldbird.run/mweb/16256264169659.jpg)
-
 ### 方案二：结合 HStack 和 Spacer
 
 ```swift
@@ -225,5 +217,3 @@ struct ContentView: View {
     }
 }
 ```
-
-![](http://blog.oldbird.run/mweb/16256266738969.jpg)

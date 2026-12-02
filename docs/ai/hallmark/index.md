@@ -14,7 +14,7 @@ AI 写页面的速度已经足够快，现在真正拉开差距的是设计判�
 
 Hallmark 就是冲着这个问题来的。它不是 UI 组件库，也不是又一个低代码建站工具，而是一个给 AI 编程助手使用的**设计 Skill**。安装之后，Claude Code、Codex、Cursor 或 OpenCode 会在生成页面前先询问素材、确定页面任务、选择主题，再按一套硬规则构建和检查结果。
 
-如果你还不熟悉 Agent Skills，可以先看本站的 [Skills 入门](/ai/agent-skills/)。
+如果你还不熟悉 Agent Skills，可以先看本站的 [Skills 入门](/ai-toolbox/agent/agent-skills/)。
 
 ## 它解决的不是“好不好看”
 
@@ -222,6 +222,6 @@ Hallmark 最适合那些**需要建立第一印象、且有明确行动目标**�
 - [Hallmark GitHub 仓库](https://github.com/Nutlope/hallmark)
 - [Hallmark 官网](https://www.usehallmark.com/)
 - [50 套主题预览](https://www.usehallmark.com/#themes)
-- [Agent Skills 入门](/ai/agent-skills/)
+- [Agent Skills 入门](/ai-toolbox/agent/agent-skills/)
 
 文中页面截图来自 Hallmark 官方仓库。

@@ -20,8 +20,6 @@ if let cmd = cmd {
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16172006654866.jpg)
-
 ```swift
 protocol ICustomer {
     var name: String {get}

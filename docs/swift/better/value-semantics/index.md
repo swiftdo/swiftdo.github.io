@@ -52,8 +52,6 @@ a.value = 2
 
 因为`Foo`是一个**值类型**，所以改变`a.value`不会改变`b.value`。
 
-![](http://blog.oldbird.run/mweb/Group%2067-1.png)
-
 在这种情况下，`a`和`b`是独立于变化的（对`a`或`b`的变化不会影响另一个），所以我们可以说`Foo`有`值语义`。
 
 ## 没有`值语意`的例子
@@ -71,8 +69,6 @@ a.value = 2
 ```
 
 在这种情况下，`Foo`是一个类，因此是一个`引用类型`。因此，改变`a.value`也将改变`b.value`。
-
-![](http://blog.oldbird.run/mweb/Group%2068.png)
 
 在这个例子中，`Foo`不具有**值语义**，因为它的变化不具有独立性。
 
@@ -118,8 +114,6 @@ a.bar.value = 3 // 👈
 在这种情况下，`Foo`是一个`值类型`，所以变量`a`和`b`包含`Foo`的独立实例。然而，`Bar`是一个`引用类型`，所以`a`和`b`的`bar`属性将包含同一个`Bar`实例的地址，并将通过该地址引用同一个实例。
 
 在这种情况下，改变`a.value`不会影响`b.value`，因为`a`和`b`包含不同的`Foo`实例。然而，`a.bar`和`b.bar`指的是同一个`Bar`实例，所以对`a.bar.value`的任何改变也会改变`b.bar.value`。
-
-![](http://blog.oldbird.run/mweb/Group%2068-1.png)
 
 因此，虽然`Foo`是一个`值类型`，但变化不具备独立性，即它没有`值语义`。注意，`a.value`和`b.value`可以独立改变，所以这个`Foo`也没有`引用语义`。
 

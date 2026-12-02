@@ -11,8 +11,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16171987137559.jpg)
-
 ```swift
 protocol Strategy {
     func operation(a: Int, b: Int) -> Int

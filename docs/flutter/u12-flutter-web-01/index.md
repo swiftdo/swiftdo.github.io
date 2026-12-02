@@ -53,8 +53,6 @@ $ fvm flutter run -d Chrome # 运行到 Chrome 上
 
 那么接下来，我们一起搭建项目的基本骨架：
 
-![](http://blog.oldbird.run/mweb/16159034356181.png)
-
 - assets：images、files、fonts 等资源文件
 - components：存放的是公共组件，重业务型
 - config：项目的环境配置，比如 debug，product，preview 各环境的配置

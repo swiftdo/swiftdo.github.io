@@ -9,8 +9,6 @@ createTime: 2024/08/02 09:19:27
 
 上篇 [Flutter2 for Web，写了个博客站点，已上线](https://juejin.cn/post/6940962419355156494)，我们简单的封装了下网络请求。我们很愉快的将项目运行到 Chrome 上，但是迟迟未见数据，通过开发者工具，报如下错误：
 
-![-w852](http://blog.oldbird.run/mweb/16161411424428.png)
-
 这是一个跨域报错。
 
 我们的网页地址是 `http://localhost:62924`，然后页面有发送个请求，请求的接口域名是
@@ -96,7 +94,6 @@ CORS 需要浏览器和服务器同时支持。目前，所有浏览器都支持
 
   使用 dart create 命令，以 console-full 模板创建 cli 项目
 
-  ![-w299](http://blog.oldbird.run/mweb/16162289250798.png)
 
   - `bin/cli.dart`，该文件包含一个顶层 main() 函数。该函数是你应用的入口
   - `lib/cli.dart`，包含一些功能性的函数方法，这些函数方法将会导入到 bin/cli.dart 文件中。
@@ -174,8 +171,6 @@ class ConfigDebug extends Config {
 ```
 
 重新运行我们的项目：
-
-![-w1856](http://blog.oldbird.run/mweb/16162322038723.png)
 
 数据请求成功了！
 

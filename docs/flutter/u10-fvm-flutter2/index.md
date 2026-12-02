@@ -9,12 +9,10 @@ createTime: 2024/08/02 09:19:27
 
 Flutter 2.0 今早发布，web 开发现已在 stable channel 支持了，非常激动！
 
-> 
 > Flutter 2.0 的更新说明
 > * [release-notes-2.0.0](https://flutter.dev/docs/development/tools/sdk/release-notes/release-notes-2.0.0)
 > * [What’s New in Flutter 2](https://medium.com/flutter/whats-new-in-flutter-2-0-fe8e95ecc65)
 > * [Flutter 2.0 发布 | 针对 Web，移动端和桌面端构建的下一代 Flutter](https://juejin.cn/post/6935520179262586917)
-> 
 
 因本人的特殊性，对 Flutter 有多个版本的需求。比如：
 * 混合开发，需要在 1.17.5 的 Flutter 版本

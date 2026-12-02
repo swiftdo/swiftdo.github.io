@@ -131,11 +131,7 @@ MovieClient 和 MovieServer 将生成的 `movies.pb.swift` 分别引入各自项
 
 MoviewClient 的工程目录：
 
-![-w269](http://blog.oldbird.run/2020-12-10-16075304217750.png)
-
 MovieServer 的工程目录：
-
-![-w269](http://blog.oldbird.run/2020-12-10-Screen%20Shot%202020-12-10%20at%2012.13.27%20AM.png)
 
 两端代码的 Handler 是各自业务的核心。其它代码是 SwiftNIO 使用比较常见的使用方式。
 

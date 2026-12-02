@@ -26,8 +26,6 @@ Text("Tap me !")
 
 效果：
 
-![效果](http://blog.oldbird.run/tuc/20210616195437.png ":size=240")
-
 ## 用法：
 
 ### 设置文本
@@ -94,8 +92,6 @@ Text("Hello, World!")
     .shadow(color: .black, radius: 2, x: 0, y: 15)
 ```
 
-![](http://blog.oldbird.run/tuc/20210616203147.png ":size=240")
-
 ### 设置文本对齐方式
 
 通过 `multilineTextAlignment` 指定文本的对齐方式。
@@ -121,8 +117,6 @@ Text("Hello, World! welcome to OldBirds ,nice to miss you! see you again ~~ ")
     .lineLimit(3)
 ```
 
-![](http://blog.oldbird.run/tuc/20210616204427.png ":size=240")
-
 ### 设置行间距
 
 通过 `lineSpacing` 设置行间距
@@ -135,8 +129,6 @@ Text("Hello, World! welcome to OldBirds ,nice to miss you! see you again ~~ ")
     .lineSpacing(20)
 ```
 
-![](http://blog.oldbird.run/tuc/20210616204807.png ":size=240")
-
 ### 旋转文字
 
 - 2D 旋转
@@ -148,7 +140,6 @@ Text("Hello, World! welcome to OldBirds ,nice to miss you! see you again ~~ ")
       .rotationEffect(.degrees(20), anchor: UnitPoint(x: 0, y: 0))
   ```
 
-  ![](http://blog.oldbird.run/tuc/Screen%20Shot%202021-06-16%20at%209.05.02%20PM.png ":size=240")
 
 - 3D 旋转
 
@@ -158,5 +149,3 @@ Text("Hello, World! welcome to OldBirds ,nice to miss you! see you again ~~ ")
       .font(.system(size: 25))
       .rotation3DEffect(.degrees(60), axis: (x: 1, y: 0, z: 0))
   ```
-
-  ![](http://blog.oldbird.run/tuc/20210616210549.png ":size=240")

@@ -75,8 +75,6 @@ showDialog(
 
 效果如下：
 
-![](http://blog.oldbird.run/mweb/16505854425991.jpg)
-
 点击 `确定` 按钮后，调用 `Navigator.pop()` 来关闭这个 Dialog。
 
 本质上 Dialog 也是一个页面，在 `showDialog()` 的实现中：
@@ -100,8 +98,6 @@ return Navigator.of(context, rootNavigator: useRootNavigator).push<T>(DialogRout
 
 ### AlertDialog
 
-![](http://blog.oldbird.run/mweb/16505861509394.jpg)
-
 ```dart
 showDialog(
     context: context,
@@ -119,8 +115,6 @@ showDialog(
 ```
 
 ### AlertDialog 自定义样式
-
-![](http://blog.oldbird.run/mweb/16505865312773.jpg)
 
 ```dart
 showDialog(
@@ -158,8 +152,6 @@ showDialog(
 
 ### CupertinoAlertDialog IOS 风格
 
-![](http://blog.oldbird.run/mweb/16505865740868.jpg)
-
 ```dart
 showCupertinoDialog(
     //点击空白处取消
@@ -187,8 +179,6 @@ showCupertinoDialog(
 ```
 
 ### SimpleDialog
-
-![](http://blog.oldbird.run/mweb/16505866058310.jpg)
 
 ```dart
 showDialog(
@@ -221,8 +211,6 @@ showDialog(
 ```
 
 ## 自定义 Dialog
-
-![](http://blog.oldbird.run/mweb/16505866401719.jpg)
 
 ```dart
 showDialog(

@@ -28,8 +28,6 @@ createTime: 2024/08/02 09:19:27
 - 可以苹果打包**证书**（`.p12`），以及导出证书的密码
 - 证书对应的**描述文件**（`.mobileprovision`）
 
-![](http://blog.oldbird.run/mweb/16446564927836.jpg)
-
 > 如果您不知道如何获取证书和描述文件，可以参考这篇文章：[《iOS 打包证书制作》](https://oldbird.run/swift/ios/ios-build-cers.html)
 
 准备就绪，那我们开始吧！
@@ -61,8 +59,6 @@ createTime: 2024/08/02 09:19:27
 ## 配置 GitHub Actions
 
 让我们创建我们的第一个**工作流程（workflow）**！在您的项目中，您需要在`.github` 文件夹中创建一个`workflows`文件夹，然后创建一个名为：` ios-release.yml`的新文件。
-
-![](http://blog.oldbird.run/mweb/16446533386555.jpg)
 
 `ios-release.yml`文件将包含我们的第一个作业(job)`build_ios`：
 
@@ -162,8 +158,6 @@ jobs:
 
 首先，使用 XCode 打开您的 iOS 项目并选择目标，并在`Signing & Capabilities` 中确保未选中`Automatically manage signing`，这样我们就可以使用所需的证书对其进行签名，而无需编辑 XCode 项目。
 
-![](http://blog.oldbird.run/mweb/16446565628123.jpg)
-
 接下来，当您签署 iOS 应用程序时，您不会签署与其关联的 pod，因此您需要在 `Podfile`中指定它，如下所示：
 
 ```rb
@@ -245,8 +239,6 @@ end
 ```
 
 这将发布包含我们 ipa 的 ios 文件夹。然后，您可以将其安装在您的设备上。
-
-![](http://blog.oldbird.run/mweb/16447391441739.jpg)
 
 ## 最后
 

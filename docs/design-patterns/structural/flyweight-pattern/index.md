@@ -9,8 +9,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16169265040529.jpg)
-
 ```swift
 import Foundation
 

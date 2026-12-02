@@ -72,5 +72,3 @@ createTime: 2024/08/02 09:19:27
 ## 关于
 
 官方公众号 **OldBirds**
-
-<img src="http://blog.oldbird.run/mweb/wechat-logo.png" width="420" />

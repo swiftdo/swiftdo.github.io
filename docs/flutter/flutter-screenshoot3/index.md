@@ -112,13 +112,8 @@ class _CaptureLongImagePageState extends State<CaptureLongImagePage> {
 为了减少代码文字占用，将 `_capturePngToByteData`、`_shareUiImage`、`_roundImage` 都进行了隐藏，它们的实现跟系列篇第二篇是一样的。
 运行效果如下：
 
-![](http://blog.oldbird.run/mweb/video1.gif)
-
 生成了十张卡片，然后分别在 2 个位置进行截屏。
 
-| 截图 1                                             | 截图 2                                             |
-| -------------------------------------------------- | -------------------------------------------------- |
-| ![](http://blog.oldbird.run/mweb/WechatIMG934.png) | ![](http://blog.oldbird.run/mweb/WechatIMG935.png) |
 
 从中我们发现，2 次截屏的图片，都只是当前屏幕可见的内容，而不是我们期望的整个列表的内容。超出屏幕的部分如何截取到？
 
@@ -140,7 +135,5 @@ RepaintBoundary 会测量直接子 widget 的宽高，而此时它的直接子 w
 ```
 
 这样`RepaintBoundary` 与 `SingleChildScrollView` 位置交换后，再次点击截图按钮，生成的图片如下：
-
-![](http://blog.oldbird.run/mweb/16549266412689.jpg)
 
 当然还有一种方案就是给每个卡片都进行截图，然后对卡片进行拼接。此过程读者可自行验证。

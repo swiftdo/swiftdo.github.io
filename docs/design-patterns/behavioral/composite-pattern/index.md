@@ -11,8 +11,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 案例
 
-![](http://blog.oldbird.run/mweb/16168350543656.png)
-
 ```swift
 import Foundation
 

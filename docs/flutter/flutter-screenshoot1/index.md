@@ -51,8 +51,6 @@ Container(
 
 这是上面的 Widget 在视觉上的样子
 
-![](http://blog.oldbird.run/mweb/16548301392441.jpg)
-
 ### 用 RepaintBoundary 包裹它
 
 要将此 Widget 转换为图像文件（或捕获/截屏），您需要将小部件包装在`RepaintBoundary` 中，然后需要创建一个 GlobalKey 并将其传递给 RepaintBoundary。

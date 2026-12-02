@@ -24,18 +24,12 @@ Started Hold until boot procss finishes up
 
 启动 Ubuntu 的时候，选择 `Advanced options for Ubuntu`
 
-![](http://blog.oldbird.run/mweb/16502539034334.jpg)
-
 > 怎么进入到 Advanced options for Ubuntu？
 > 在启动的刚开始的时候，一直**按 shift 键**直到进入 GNU GRUB 菜单即可。
 
 通过上下键选择到`Ubuntu 高级选项`（英文版：Advanced options for Ubuntu），按 enter 键进入到下一级菜单，然后选择 recovery，选最新的版本的 recovery：
 
-![](http://blog.oldbird.run/mweb/16502540484712.jpg)
-
 选中 recovery mode 之后，按 enter 键进入下一级菜单。然后选择 clean：
-
-![](http://blog.oldbird.run/mweb/16502541029388.jpg)
 
 按 enter 键之后开始清理碎片空间，清理之后，重启就可以打开了。
 
@@ -46,8 +40,6 @@ Started Hold until boot procss finishes up
 先给虚拟机分配足够的磁盘空间。
 
 **步骤 1：复制虚拟机磁盘驱动器的路径**
-
-![](http://blog.oldbird.run/mweb/16502546155907.jpg)
 
 复制路径后，在某处记下它，然后关闭 VM 并退出 VirtualBox。
 
@@ -82,8 +74,6 @@ VBoxManage modifymedium "/Users/mimi/VirtualBox VMs/ubantu/ubantu.vdi" --resize 
 
 当你在 MACOS 上打开 VirtualBox 时，你会看到 VM 磁盘驱动器的大小增加了。
 
-![](http://blog.oldbird.run/mweb/16502551698544.jpg)
-
 > 35000MB / 1024 ~= 34.18G
 
 请记住，虽然你增加了虚拟磁盘的大小，但**如果你的空间是动态分配的，那么实际的分区大小仍然不变。**
@@ -104,12 +94,6 @@ sudo apt-get install gparted
 sudo gparted
 ```
 
-![](http://blog.oldbird.run/mweb/16502602095545.jpg)
-
 然后可以看到有你自己的分区和未分配分区，选择自己的分区然后鼠标右键选择“Resize/Move”，将未分配空间全部添加给你的分区。
 
-![](http://blog.oldbird.run/mweb/16502603166680.jpg)
-
 点击编辑，选择“应用全部操作”，等待操作完成即可
-
-![](http://blog.oldbird.run/mweb/16502603838579.jpg)

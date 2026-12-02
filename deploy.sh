@@ -10,7 +10,7 @@
 #   ./deploy.sh                 完整流程
 #   ./deploy.sh --dry-run       构建 + 预览 rsync 会做什么（不上传、不提交）
 #   ./deploy.sh --no-git        只部署，不碰 git
-#   ./deploy.sh --skip-build    复用已有 dist，跳过构建
+#   ./deploy.sh --skip-build    复用已有 dist，跳过构建（不能提交源码）
 #   ./deploy.sh -m "说明"       自定义提交信息（默认 update）
 #
 # 环境变量：
@@ -40,6 +40,7 @@ VERIFY_URL="${VERIFY_URL-https://oldbird.run/}"
 DRY_RUN=0
 DO_GIT=1
 DO_BUILD=1
+SKIP_BUILD_WARNING_SHOWN=0
 COMMIT_MSG="${COMMIT_MSG:-update}"
 
 step() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
@@ -55,7 +56,13 @@ while [ $# -gt 0 ]; do
   case "$1" in
     -n|--dry-run)   DRY_RUN=1 ;;
     --no-git)       DO_GIT=0 ;;
-    --skip-build)   DO_BUILD=0 ;;
+    --skip-build)
+      DO_BUILD=0
+      if [ "$DO_GIT" = 1 ]; then
+        DO_GIT=0
+        SKIP_BUILD_WARNING_SHOWN=1
+      fi
+      ;;
     -m|--message)   COMMIT_MSG="${2:-update}"; shift ;;
     -h|--help)      usage; exit 0 ;;
     *)              printf '未知参数：%s\n\n' "$1"; usage; exit 2 ;;
@@ -77,6 +84,10 @@ SSH_OPTS=(-p "$SSH_PORT" -o ConnectTimeout=10 -o ControlMaster=auto
           -o "ControlPath=$SSH_CTL" -o ControlPersist=60)
 cleanup() { ssh -O exit -o ConnectTimeout=2 -o "ControlPath=$SSH_CTL" "$SERVER" >/dev/null 2>&1 || true; }
 trap cleanup EXIT
+
+if [ "$SKIP_BUILD_WARNING_SHOWN" = 1 ]; then
+  warn "--skip-build 不执行 Git 提交/推送：复用产物必须对应已提交源码"
+fi
 
 # ---------- 1. 提交源码（只落到本地，推送放在构建之后） ----------
 if [ "$DO_GIT" = 1 ] && [ "$DRY_RUN" = 0 ]; then

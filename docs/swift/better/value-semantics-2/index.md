@@ -10,8 +10,6 @@ createTime: 2024/08/02 09:19:27
 
 在上篇的介绍中，我相信你已经知道值语义是什么了，接下来我们来看看值语义被破坏的案例，以及相应的解决方案。
 
-![1_N4CTsUuCT8mu7k2YlADqxQ](http://blog.oldbird.run/mweb/1_N4CTsUuCT8mu7k2YlADqxQ.gif)
-
 ## 没有值语义的问题
 
 要了解值语义的好处，让我们看看没有值语义的类型会导致什么问题。

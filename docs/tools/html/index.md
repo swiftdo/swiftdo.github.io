@@ -10,8 +10,6 @@ createTime: 2025/07/25 14:19:45
 
 ## 概览
 
-![flex布局](http://blog.oldbird.run/mweb/flex%E5%B8%83%E5%B1%80.png)
-
 ## 类型
 
 - display: flex; (本文章为此为主)
@@ -63,8 +61,6 @@ html,body{
 }
 ```
 
-![](http://blog.oldbird.run/mweb/15982325892669.jpg)
-
 ### flex-direction
 
 决定主轴(一般是 x 轴)的方向，即项目排列的方向，有四个可能的值：row(默认) | row-reverse | column | column-reverse
@@ -89,12 +85,6 @@ html,body{
 }
 ```
 
-| Css            | 样式                                                 |
-| -------------- | ---------------------------------------------------- |
-| row            | ![](http://blog.oldbird.run/mweb/15982326751549.jpg) |
-| row-reverse    | ![](http://blog.oldbird.run/mweb/15982326820811.jpg) |
-| column         | ![](http://blog.oldbird.run/mweb/15982329129423.jpg) |
-| column-reverse | ![](http://blog.oldbird.run/mweb/15982329203547.jpg) |
 
 ### flex-warp
 
@@ -120,12 +110,6 @@ html,body{
   width: 300px;
 }
 ```
-
-| Css          | 样式                                                 |
-| ------------ | ---------------------------------------------------- |
-| nowrap       | ![](http://blog.oldbird.run/mweb/15983153641314.jpg) |
-| wrap         | ![](http://blog.oldbird.run/mweb/15983153721998.jpg) |
-| wrap-reverse | ![](http://blog.oldbird.run/mweb/15983153849881.jpg) |
 
 ### flex-flow
 
@@ -163,15 +147,6 @@ html,body{
 }
 ```
 
-| Css           | 样式                                                 |
-| ------------- | ---------------------------------------------------- |
-| flex-start    | ![](http://blog.oldbird.run/mweb/15983160606122.jpg) |
-| flex-end      | ![](http://blog.oldbird.run/mweb/15983160715998.jpg) |
-| center        | ![](http://blog.oldbird.run/mweb/15983160807645.jpg) |
-| space-between | ![](http://blog.oldbird.run/mweb/15983160872355.jpg) |
-| space-around  | ![](http://blog.oldbird.run/mweb/15983160936471.jpg) |
-
-### align-items
 
 决定了 item 在交叉轴上(Y 轴)的对齐方式，可能的值有 flex-start | flex-end | center | baseline | stretch
 
@@ -201,16 +176,6 @@ html,body{
 }
 ```
 
-| Css        | 样式                                                 |
-| ---------- | ---------------------------------------------------- |
-| flex-start | ![](http://blog.oldbird.run/mweb/15983162613793.jpg) |
-| flex-end   | ![](http://blog.oldbird.run/mweb/15983162714821.jpg) |
-| center     | ![](http://blog.oldbird.run/mweb/15983162794504.jpg) |
-| baseline   | ![](http://blog.oldbird.run/mweb/15983162873501.jpg) |
-| stretch    | ![](http://blog.oldbird.run/mweb/15983162952586.jpg) |
-
-### align-content
-
 该属性定义了当有多根主轴时，即 item 不止一行时，多行在交叉轴轴上的对齐方式。注意当有多行时，定义了 align-content 后，align-items 属性将失效。
 
 align-content 可能值含义如下（假设主轴为水平方向）：
@@ -239,18 +204,6 @@ align-content 可能值含义如下（假设主轴为水平方向）：
 }
 ```
 
-| Css           | 样式                                                 |
-| ------------- | ---------------------------------------------------- |
-| flex-start    | ![](http://blog.oldbird.run/mweb/15983166275047.jpg) |
-| flex-end      | ![](http://blog.oldbird.run/mweb/15983166371707.jpg) |
-| center        | ![](http://blog.oldbird.run/mweb/15983166470101.jpg) |
-| space-between | ![](http://blog.oldbird.run/mweb/15983168333538.jpg) |
-| space-around  | ![](http://blog.oldbird.run/mweb/15983168422253.jpg) |
-| stretch       | ![](http://blog.oldbird.run/mweb/15983168507008.jpg) |
-
-## 子节点项目
-
-1. order 值是整数，默认为 0，整数越小，item 排列越靠前
 2. flex-grow 是其他 item 的放大倍数
 3. flex-shrink 但空间不足，按照比例被消化, 需在父节点容器中设置 flex-basis 宽度
 4. flex-basis 规定 item 项目的宽度
@@ -278,16 +231,12 @@ order 的值是整数，默认为 0，整数越小，item 排列越靠前。
 如果所有项目的 flex-grow 属性都为 1，则它们将等分剩余空间（如果有的话）。
 如果一个项目的 flex-grow 属性为 2，其他项目都为 1，则前者占据的剩余空间将比其他项多一倍。
 
-![](http://blog.oldbird.run/2020-08-26-15984468078894.jpg)
-
 ### flex-shrink
 
 定义了当容器空间不足时，item 是否缩小。默认值为 1，表示当空间不足时，item 自动缩小，其可能的值为整数，表示不同 item 的缩小比例。
 
 如果所有项目的 flex-shrink 属性都为 1，当空间不足时，都将等比例缩小。
 如果一个项目的 flex-shrink 属性为 0，其他项目都为 1，则空间不足时，前者不缩小。
-
-![](http://blog.oldbird.run/2020-08-26-15984469356935.jpg)
 
 ### flex-basis
 

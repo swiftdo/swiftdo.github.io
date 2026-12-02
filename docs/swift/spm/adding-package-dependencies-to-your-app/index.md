@@ -27,11 +27,7 @@ Package 作者可以将他们的 Swift Package 发布到公共或私人仓库。
 
 要在你的 Xcode 项目中添加一个 Package，选择`File> Add Packages`，并输入其存储库的 URL。你也可以导航到你的目标的常规窗格，在 "Frameworks, Libraries, and Embedded Content"部分，点击 + 按钮，选择`Add Other`，并选择`Add Package Dependency`。
 
-![](http://blog.oldbird.run/mweb/16489060301766.jpg)
-
 你可以在 GitHub 或 GitHub Enterprise 上搜索一个软件包，而不是添加一个仓库的 URL。在 Xcode 的 preferences 添加你的 GitHub 或 GitHub Enterprise 账户，当你输入时，就会出现一个软件包库的列表。下面的截图显示了一个用户在 Xcode 的 preferences 中添加了他们的 Git 提供者的搜索词 ExamplePackage 的存储库列表。
-
-![](http://blog.oldbird.run/mweb/16489061783290.jpg)
 
 如果你在 Xcode 的 preferences 中添加了一个源控制帐户，并且你还没有输入一个搜索词，该列表中的内容来自的：
 

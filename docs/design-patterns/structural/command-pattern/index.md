@@ -11,8 +11,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16171111898819.jpg)
-
 ```swift
 protocol Command {
     func execute()

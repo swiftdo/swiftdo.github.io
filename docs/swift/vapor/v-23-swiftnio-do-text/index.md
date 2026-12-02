@@ -64,8 +64,6 @@ let package = Package(
 
 然后将 `niots` 拖入到 XCode 中
 
-![-w268](http://blog.oldbird.run/2020-11-29-16065769435401.png)
-
 打开 `Sources/niots/main.swift`，开始工程的初始设置，大体有如下流程：
 
 1. 创建一个 `EventLoopGroup`
@@ -342,8 +340,6 @@ $ nc ::1 8888
 ```
 
 输入消息，然后按 Enter。您应该看到回显后的文本已修改。
-
-![-w367](http://blog.oldbird.run/2020-11-29-16066221925549.png)
 
 ## 源码
 

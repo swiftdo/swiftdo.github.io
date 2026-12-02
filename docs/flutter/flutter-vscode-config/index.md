@@ -15,8 +15,6 @@ flutter run -d Chrome --web-port=53794
 
 这里是指定运行的端口号。
 
-![](http://blog.oldbird.run/mweb/16551695787536.jpg)
-
 对于这 `-d Chrome --web-port=53794` 这串参数，在 vscode 中如何配置？
 
 在 `.vscode/launch.json` 文件中：

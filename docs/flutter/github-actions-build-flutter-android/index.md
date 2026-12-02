@@ -31,8 +31,6 @@ Android 的打包相对 iOS 来说，容易很多，所以本文不会过多阐�
 
 本文将 `key.properties` 放在 `<app dir>/android/` 目录下，将 `key.jks` 放在 `<app dir>/android/app/` 目录下。
 
-![](http://blog.oldbird.run/mweb/16451653664048.jpg)
-
 ## 配置 secrets
 
 我们规划将`key.properties`的 base64 字符串在 secrets 的 key 为 `KEY_PROPERTIES`。

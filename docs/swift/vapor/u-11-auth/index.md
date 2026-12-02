@@ -35,8 +35,6 @@ scheme  auth-token
 
 从 Postman 也可以看出，如下图
 
-![](http://blog.oldbird.run/mweb/16051458260928.png)
-
 ## Basic
 
 请求时提供以用户名和密码(口令)形式的凭证来验证用户身份。

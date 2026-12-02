@@ -9,8 +9,6 @@ createTime: 2024/08/02 09:19:27
 
 SliverAppBar 控件可以实现页面头部区域展开、折叠的效果。
 
-![](http://blog.oldbird.run/mweb/467322-20200118181534530-1611648292.gif)
-
 想更具体了解 SliverAppBar 使用，可参考 [yechaoa/flutter_sliverappbar](https://codechina.csdn.net/mirrors/yechaoa/flutter_sliverappbar)
 
 SliverAppBar 联动效果的控制的还是比较薄弱的。在真正产品开发中，联动需求是非常奇葩的。
@@ -21,7 +19,6 @@ SliverAppBar 联动效果的控制的还是比较薄弱的。在真正产品开�
 
 - 滚动的时候，实现背景色渐变：
 
-  ![](http://blog.oldbird.run/mweb/gradient_background.gif)
 
 - 某个元素的位置移动等等
 

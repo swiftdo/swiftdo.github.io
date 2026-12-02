@@ -11,8 +11,6 @@ createTime: 2024/08/02 09:19:27
 
 我们可以键入 `stless` 和 `stful`，会出现代码补全提示。
 
-![01stlesstfu](http://blog.oldbird.run/2020-06-19-01stlesstful.gif)
-
 ## Tip2 `If Null` 运算符(`??`)
 
 dart 有两个运算符，可让您简明地评估可能需要 `if-else` 语句的表达式:
@@ -127,8 +125,6 @@ Row(
 
 效果如下：
 
-![](http://blog.oldbird.run/2020-06-19-15925765686019.jpg)
-
 **总结：**
 
 - Spacer 是通过 Expanded 来实现的，Expanded 继承自 Flexible。
@@ -185,8 +181,6 @@ InkWell(
 )
 ```
 
-![InkWell](http://blog.oldbird.run/2020-06-30-20200225174825258.gif)
-
 `Ink`隆重登场。让控件区域背景变成圆角矩形。`Ink`控件用于在`Material`控件上绘制图像或者其他装饰，以便`InkWell`、`InkResponse`控件的 “水波纹” 效果在其上面显示。
 
 ```dart
@@ -210,8 +204,6 @@ Ink(
   ),
 )
 ```
-
-![Ink&InkWell](http://blog.oldbird.run/2020-06-30-202002251758102.gif)
 
 ## Tip7 assert 条件为返回 false，中断程序执行且抛出错误信息
 
@@ -415,5 +407,3 @@ class MyApp extends StatelessWidget {
   }
 }
 ```
-
-![emojis](http://blog.oldbird.run/2020-06-30-15935295814964.jpg)

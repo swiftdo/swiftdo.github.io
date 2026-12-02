@@ -12,8 +12,6 @@ createTime: 2024/08/02 09:19:27
 
 say-oldbirds 是一个类似于留言板的程序，用来让用户发表问候。say-oldbirds 的使用流程非常简单，用户输入问候信息和姓名，按下提交按钮，就可以将问候加入到页面的消息队列中。
 
-![say-oldbirds](http://blog.oldbird.run/2020-08-26-landscape22.png)
-
 在线体验：
 
 - leaf 版: [https://say-oldbirds.herokuapp.com/](https://say-oldbirds.herokuapp.com/)

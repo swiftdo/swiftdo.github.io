@@ -9,8 +9,6 @@ createTime: 2024/08/02 09:19:27
 
 打开站点，首先会出现空白页面，且顶部进度条不断再走。
 
-![111ee07159999fffff3](http://blog.oldbird.run/mweb/111ee07159999fffff3.gif)
-
 出现的原因：首屏渲染时间长，单一文件加载、解析时间过长，且静态资源缺少 CDN 化的支持，影响首屏的渲染时间。
 
 而一个站点，如果首屏加载太长，很容易引起使用者放弃打开，空白页面尤为乏味，如果不是上面有个进度条，还真让人觉得站点挂了。
@@ -24,8 +22,6 @@ createTime: 2024/08/02 09:19:27
 在移动原生端，各自平台提供了自定义该白屏界面的操作，修改也较为简单，不在本文讲解范围。但是在 Web 端，官方没有相关教程，那如何在启动时向用户展示一些不同的东西？
 
 下面是本文的最终实现：
-
-![111ee07159999fffff4](http://blog.oldbird.run/mweb/111ee07159999fffff4.gif)
 
 启动页变样了，那这个效果是如何实现的呢？且看我一一写来。
 
@@ -110,8 +106,6 @@ document.getElementById("app_splash")?.remove();
 目的是在flutter 载入第一帧的时候，就移除启动页。
 
 我们重新运行代码：
-
-![111ee07159999fffff5](http://blog.oldbird.run/mweb/111ee07159999fffff5.gif)
 
 我们会看到右上角，在进度条下出现了6个黑点。为了实现目标效果中的动效，我们需要给它添加一些样式(css)：
 
@@ -243,8 +237,6 @@ document.getElementById("app_splash")?.remove();
 ```
 重新运行代码：
 
-![111ee07159999fffff6](http://blog.oldbird.run/mweb/111ee07159999fffff6.gif)
-
 页面顶部没有默认的加载进度条，且六个原点在页面中间，重点是有动画了。
 
 ## 启动页的其他效果
@@ -263,5 +255,3 @@ document.getElementById("app_splash")?.remove();
 
 * 在线预览：[https://webdemo.oldbird.run/](https://webdemo.oldbird.run/)
 * 开源仓库：[https://github.com/swiftdo/web-demo](https://github.com/swiftdo/web-demo)
-
-![111ee07159999fffff9](http://blog.oldbird.run/mweb/111ee07159999fffff9.gif)

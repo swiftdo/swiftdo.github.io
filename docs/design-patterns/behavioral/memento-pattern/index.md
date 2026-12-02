@@ -15,8 +15,6 @@ createTime: 2024/09/25 17:05:01
 
 ## 样例
 
-![](http://blog.oldbird.run/mweb/16176017312597.jpg)
-
 ```swift
 /// 文章类
 struct Article : CustomDebugStringConvertible{

@@ -29,15 +29,11 @@ $ cd flutter_web
 $ flutter run -d chrome
 ```
 
-![-w759](http://blog.oldbird.run/2019-12-23-15770764808850.png)
-
 项目这边完工，那么如何用 github page 托管呢？
 
 ## Github
 
 ### 创建一个 repository
-
-![-w162](http://blog.oldbird.run/2019-12-23-15770767088539.png)
 
 创建好后，将本地项目提交上去。
 
@@ -65,23 +61,15 @@ username.github.io/repository_name
 
 我们将创建一个 Action 来构建和发布 Flutter Web 项目，但是我们需要一个 access token，这样运行 Action 的那台机器可以进行提交。
 
-![](http://blog.oldbird.run/2019-12-23-13_08_13__12_23_2019.jpg)
-
 拷贝这个生成的 token。你切换到其他页面就看不到了
 
 **Secrets**
 
 然后需要在项目的设置里设置好 Secrets
 
-![-w864](http://blog.oldbird.run/2019-12-23-15770780677496.png)
-
 添加一个 name 为 `commit_secret`, value 是刚才我们创建的 token。
 
-![Screen Shot 2019-12-23 at 1.17.32 P](http://blog.oldbird.run/2019-12-23-Screen%20Shot%202019-12-23%20at%201.17.32%20PM.png)
-
 **flutter_build_publish_web.yml**
-
-![Screen Shot 2019-12-23 at 1.22.05 P](http://blog.oldbird.run/2019-12-23-Screen%20Shot%202019-12-23%20at%201.22.05%20PM.png)
 
 ```yml
 name: Flutter Web
@@ -133,11 +121,7 @@ git remote add origin https://${{secrets.commit_secret}}@github.com/oheroj/flutt
 
 完成这些更改后，我们就可以开始了！点击提交到到主分支上即可。这会自动触发这个 Action。
 
-![Screen Shot 2019-12-23 at 1.36.25 P](http://blog.oldbird.run/2019-12-23-Screen%20Shot%202019-12-23%20at%201.36.25%20PM.png)
-
 构建完成后，我们看看效果，直接在浏览器输入 'https://oheroj.github.io/flutter_web'
-
-![Screen Shot 2019-12-23 at 1.40.03 P](http://blog.oldbird.run/2019-12-23-Screen%20Shot%202019-12-23%20at%201.40.03%20PM.png)
 
 > 为什么会是 liveli.site， 因为我做了 cname。
 

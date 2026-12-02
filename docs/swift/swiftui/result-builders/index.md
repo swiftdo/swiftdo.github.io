@@ -42,8 +42,6 @@ greet(name: "读者们", title: "欢迎👏🏻")
 
 运行的结果：
 
-![](http://blog.oldbird.run/mweb/16513897424154.jpg)
-
 那么如何通过 `Result builders` 将代码改造成类似下面：
 
 ```swift
@@ -200,8 +198,6 @@ if !title.isEmpty {
 }
 ```
 
-![](http://blog.oldbird.run/mweb/16513921938024.jpg)
-
 为了让 Result builder 支持条件逻辑，我们需要在`AttributedStringBuilder`添加新的方法。
 
 ```swift
@@ -223,8 +219,6 @@ if !title.isEmpty {
   Text(string: "，谢谢来访")
 }
 ```
-
-![](http://blog.oldbird.run/mweb/16513928302062.jpg)
 
 buildOptional 只适用于 if 且没有 else 语句的情况。通过报错提示可知，`AttributedStringBuilder`需要实现 `buildEither(first:)` 和 `buildEither(second:)` 方法。
 
@@ -266,8 +260,6 @@ func greetBuilder(names: [String], title: String) -> Text {
 greetBuilder(names: ["小华", "小明", "张三", "李四"], title: "欢迎来访👏🏻")
 ```
 
-![](http://blog.oldbird.run/mweb/16513940187917.jpg)
-
 同理，根据报错提示，如果要实现循环，那么`AttributedStringBuilder`需要实现`buildArr(_:)`方法。
 
 ```swift
@@ -281,8 +273,6 @@ static func buildArray(_ components: [Text]) -> Text {
 ```
 
 这块代码跟 `buildBlock` 的实现相似。添加后，报错消失，可以看到如下结果：
-
-![](http://blog.oldbird.run/mweb/16513945140098.jpg)
 
 ## 支持多种类型
 
@@ -320,8 +310,6 @@ func greetBuilder(names: [String], title: String) -> Text {
 
 greetBuilder(names: ["小华", "小明", "张三", "李四"], title: "欢迎来访👏🏻")
 ```
-
-![](http://blog.oldbird.run/mweb/16513966586251.jpg)
 
 为了支持自定义类型，我们需要实现 `buildExpression(_:)`:
 

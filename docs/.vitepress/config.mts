@@ -470,6 +470,10 @@ function collectSitemapExcluded(): Set<string> {
  * 生成一个最小化的跳转页：noindex 防止与目标页重复收录
  */
 function redirectPage(target: string): string {
+  if (!/^\/[^"'<>\\]*$/.test(target) || target.includes('..')) {
+    throw new Error(`Invalid redirect target: ${target}`)
+  }
+
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -767,16 +771,16 @@ export default defineConfig({
       /**
        * 默认 500KB 的告警在这个站点上恒为真且没有行动价值：
        * 唯一超过它的是本地搜索索引（assets/chunks/@localSearchIndexroot.*.js，
-       * 1.8MB 未压缩 / 约 550KB gzip），而它是 VPLocalSearchBox 的异步依赖——
+       * 2.8MB 未压缩，而它是 VPLocalSearchBox 的异步依赖——
        * 只有用户真的点开搜索框才会下载，不参与首屏。
-       * 框架与主题 chunk 都在 120KB 上下，阈值放到 2MB 仍拦得住真正的大块回归。
+       * 框架与主题 chunk 都在 120KB 上下，阈值放到 3MB 仍拦得住真正的大块回归。
        */
-      chunkSizeWarningLimit: 2048,
+      chunkSizeWarningLimit: 3072,
     },
   },
 
 /**
- * 旧站 614 条 URL 重定向：构建后为每个来源路径生成一个静态跳转页。
+ * 旧站 807 条 URL 重定向：构建后为每个来源路径生成一个静态跳转页。
  * VitePress 没有内置 redirect 插件，用 meta refresh + noindex 实现，
  * noindex 可避免跳转页与目标页产生重复收录。
  */
@@ -834,6 +838,21 @@ buildEnd(siteConfig) {
   console.log(`[llms] 生成 llms.txt`)
   fs.writeFileSync(path.join(siteConfig.outDir, 'llms-full.txt'), buildLlmsFullTxt(), 'utf8')
   console.log(`[llms] 生成 llms-full.txt`)
+  const removed: string[] = []
+  const removeMetadata = (dir: string): void => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const current = path.join(dir, entry.name)
+      if (entry.isDirectory()) {
+        removeMetadata(current)
+      } else if (entry.name === '.DS_Store') {
+        fs.unlinkSync(current)
+        removed.push(path.relative(siteConfig.outDir, current))
+      }
+    }
+  }
+  removeMetadata(siteConfig.outDir)
+  if (removed.length)
+    console.log(`[build] 清理 ${removed.length} 个 .DS_Store`)
 },
   themeConfig: {
     logo: '/logo.png',
