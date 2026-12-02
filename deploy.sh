@@ -82,10 +82,9 @@ done
 SSH_CTL="/tmp/deploy-ssh-%C"
 SSH_OPTS=(-p "$SSH_PORT" -o ConnectTimeout=10 -o ControlMaster=auto
           -o "ControlPath=$SSH_CTL" -o ControlPersist=60)
-VERIFY_LIST=""
 VERIFY_FAILED=""
 cleanup() {
-  [ -n "$VERIFY_LIST" ] && rm -f "$VERIFY_LIST" "$VERIFY_FAILED"
+  [ -n "$VERIFY_FAILED" ] && rm -f "$VERIFY_FAILED"
   ssh -O exit -o ConnectTimeout=2 -o "ControlPath=$SSH_CTL" "$SERVER" >/dev/null 2>&1 || true
 }
 trap cleanup EXIT
@@ -186,31 +185,31 @@ fi
 ok "上传完成"
 
 # ---------- 7. 线上探活 ----------
-# 只探首页会漏掉路径错误、rsync 漏传和服务器规则误删；部署后的静态文件
-# 都要逐个确认 200。URL 清单来自本地产物，能覆盖重定向页和 public 资源。
+# 探核心静态文件，避免上千个文件拖慢部署。抽样覆盖首页、站点级元数据、
+# 一篇文章和一个 hash 资产，分别验证页面路由、重定向、public 文件和构建产物。
 if [ -n "$VERIFY_URL" ]; then
   step "线上探活"
   BASE_URL=${VERIFY_URL%/}
-  VERIFY_LIST=$(mktemp)
+  SAMPLE_FILE=$(find "$BUILD_DIR/article" -name index.html -type f | sort | head -1)
+  SAMPLE_ASSET=$(find "$BUILD_DIR/assets" -maxdepth 1 -name '*.js' -type f | sort | head -1)
+  [ -f "$SAMPLE_FILE" ] || die "产物缺少文章页面，无法抽样探活"
+  [ -f "$SAMPLE_ASSET" ] || die "产物缺少主题资产，无法抽样探活"
+
+  SAMPLE_URLS=(
+    /
+    /robots.txt
+    /sitemap.xml
+    /rss.xml
+    /404.html
+    "/article/${SAMPLE_FILE#"${BUILD_DIR}/article/"}"
+    "/assets/${SAMPLE_ASSET#"${BUILD_DIR}/assets/"}"
+  )
+  SAMPLE_URLS=("${SAMPLE_URLS[@]// /%20}")
   VERIFY_FAILED=$(mktemp)
 
-  # 只验证当前构建确实会输出的静态文件；跳过旧构建残留的 hash 资产。
-  # 目录 URL 服务器会做尾斜杠重定向，这是预期行为，直接用 -L 验证终态。
-  find "$BUILD_DIR" -type f | while IFS= read -r file; do
-    relative=${file#"$BUILD_DIR/"}
-    if [ "$relative" = "index.html" ]; then
-      printf '/\n'
-    else
-      relative=${relative%/index.html}
-      relative=${relative// /%20}
-      printf '/%s\n' "$relative"
-    fi
-  done | sort > "$VERIFY_LIST"
-
-  # BSD/GNU xargs 参数不同，这里直接用 while + 后台任务做并行探活。
   # HEAD 请求足够检查可访问性，不重复下载 70MB 产物。
   VERIFY_JOBS=0
-  while IFS= read -r url; do
+  for url in "${SAMPLE_URLS[@]}"; do
     (
       code=$(curl -I -sL -g -o /dev/null -m 10 -w '%{http_code}' "$BASE_URL$url" 2>/dev/null || true)
       [ "$code" = 200 ] || printf '%s\t%s\n' "$code" "$url"
@@ -220,14 +219,14 @@ if [ -n "$VERIFY_URL" ]; then
       wait
       VERIFY_JOBS=0
     fi
-  done < "$VERIFY_LIST"
+  done
   wait
 
   if [ -s "$VERIFY_FAILED" ]; then
     die "线上静态文件探活失败：$(wc -l < "$VERIFY_FAILED" | tr -d ' ') 个。示例：
 $(head -10 "$VERIFY_FAILED")"
   fi
-  ok "$(wc -l < "$VERIFY_LIST" | tr -d ' ') 个静态文件全部 200"
+  ok "${#SAMPLE_URLS[@]} 个核心静态文件全部 200"
 fi
 
 printf '\n\033[0;32m部署完成\033[0m  用时 %ss\n' "$SECONDS"
