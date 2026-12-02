@@ -219,7 +219,7 @@ if [ -n "$VERIFY_URL" ]; then
       wait
       VERIFY_JOBS=0
     fi
-  done < "$VERIFY_LIST"
+  done
   wait
 
   if [ -s "$VERIFY_FAILED" ]; then
