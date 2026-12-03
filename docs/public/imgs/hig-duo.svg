@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" width="680" height="428" role="img" aria-labelledby="adDuoT adDuoD">
+  <title id="adDuoT">iPhone Duo 的三种姿态与写死宽度的后果</title>
+  <desc id="adDuoD">三种姿态示意：外屏竖持时控件移到侧边、内容留出内边距；内屏展开后同一套组件变成分栏；半折时按钮必须离开中间铰链。下方对比两种代码写法：写死 390 宽度、按屏幕取尺寸会崩，改用尺寸类、LayoutBuilder 与安全区内边距才能活。</desc>
+  <defs>
+    <pattern id="adHatch" width="5" height="5" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#c9ccd4" stroke-width="1.6"/>
+    </pattern>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #6f7480; font-size: 11px; font-weight: 700; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+      .body { fill: #52565f; font-size: 11px; }
+      .code { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 9.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="428" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">折叠屏把「宽度」变成了一个假设</text>
+  <text class="t sub" x="32" y="68">iPhone Duo 上台一个月，这个 skill 已经带了一页专门讲它</text>
+
+  <rect x="46" y="92" width="96" height="176" rx="16" fill="#ffffff" stroke="#b9bcc4" stroke-width="1.4"/>
+  <rect x="46" y="92" width="78" height="176" rx="16" fill="#fbfbfa"/>
+  <rect x="124" y="92" width="18" height="176" rx="9" fill="url(#adHatch)"/>
+  <rect x="128" y="112" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="128" y="130" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="128" y="148" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="128" y="166" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="58" y="118" width="52" height="6" rx="2" fill="#dcdde2"/>
+  <rect x="58" y="132" width="40" height="6" rx="2" fill="#e8e8ea"/>
+  <rect x="58" y="156" width="56" height="26" rx="4" fill="#eef0f3"/>
+
+  <rect x="180" y="118" width="200" height="124" rx="14" fill="#ffffff" stroke="#b9bcc4" stroke-width="1.4"/>
+  <rect x="180" y="118" width="182" height="124" rx="14" fill="#fbfbfa"/>
+  <rect x="362" y="118" width="18" height="124" rx="9" fill="url(#adHatch)"/>
+  <rect x="366" y="138" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="366" y="156" width="10" height="10" rx="2" fill="#43617f"/>
+  <rect x="366" y="174" width="10" height="10" rx="2" fill="#43617f"/>
+  <line x1="268" y1="126" x2="268" y2="234" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="192" y="132" width="60" height="6" rx="2" fill="#dcdde2"/>
+  <rect x="192" y="146" width="44" height="6" rx="2" fill="#e8e8ea"/>
+  <rect x="192" y="166" width="62" height="46" rx="4" fill="#eef0f3"/>
+  <rect x="282" y="132" width="70" height="6" rx="2" fill="#dcdde2"/>
+  <rect x="282" y="146" width="52" height="6" rx="2" fill="#e8e8ea"/>
+  <rect x="282" y="166" width="70" height="20" rx="4" fill="#eef0f3"/>
+  <rect x="282" y="192" width="70" height="20" rx="4" fill="#eef0f3"/>
+
+  <rect x="446" y="118" width="88" height="124" rx="12" fill="#ffffff" stroke="#b9bcc4" stroke-width="1.4"/>
+  <rect x="446" y="118" width="78" height="124" rx="12" fill="#fbfbfa"/>
+  <rect x="548" y="118" width="88" height="124" rx="12" fill="#ffffff" stroke="#b9bcc4" stroke-width="1.4"/>
+  <rect x="558" y="118" width="78" height="124" rx="12" fill="#fbfbfa"/>
+  <rect x="526" y="118" width="18" height="124" fill="url(#adHatch)"/>
+  <line x1="535" y1="112" x2="535" y2="248" stroke="#8b8f9a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="454" y="136" width="52" height="6" rx="2" fill="#dcdde2"/>
+  <rect x="454" y="150" width="40" height="6" rx="2" fill="#e8e8ea"/>
+  <rect x="454" y="170" width="54" height="30" rx="4" fill="#eef0f3"/>
+  <rect x="562" y="136" width="56" height="6" rx="2" fill="#dcdde2"/>
+  <rect x="562" y="150" width="44" height="6" rx="2" fill="#e8e8ea"/>
+  <rect x="562" y="170" width="58" height="30" rx="4" fill="#eef0f3"/>
+  <text class="t tiny" x="535" y="268" text-anchor="middle" fill="#8c3327">铰链</text>
+
+  <text class="t lab" x="46" y="292">外屏 · 竖</text>
+  <text class="t tiny" x="46" y="308">控件贴到侧边，</text>
+  <text class="t tiny" x="46" y="322">内容靠内边距让开</text>
+
+  <text class="t lab" x="180" y="292">内屏 · 横</text>
+  <text class="t tiny" x="180" y="308">同一套组件，展开成分栏；</text>
+  <text class="t tiny" x="180" y="322">控件仍在同一条侧边</text>
+
+  <text class="t lab" x="446" y="292">半折</text>
+  <text class="t tiny" x="446" y="308">按钮必须离开铰链，</text>
+  <text class="t tiny" x="446" y="322">横向滚动的内容除外</text>
+
+  <rect x="32" y="344" width="298" height="62" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="46" y="364" fill="#8c3327">写死宽度 → 崩</text>
+  <text class="t code" x="46" y="380" fill="#52565f">.frame(width: 390)</text>
+  <text class="t code" x="46" y="394" fill="#52565f">MediaQuery.of(context).size</text>
+
+  <rect x="350" y="344" width="298" height="62" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="364" y="364" fill="#43617f">交给尺寸类 → 活</text>
+  <text class="t code" x="364" y="380" fill="#52565f">horizontalSizeClass</text>
+  <text class="t code" x="364" y="394" fill="#52565f">LayoutBuilder · safeAreaInsets</text>
+
+  <text class="t tiny" x="32" y="422">图据 HIG 的 designing-for-iphone-duo 与 code-audit 两页；姿态比例仅为示意</text>
+</svg>

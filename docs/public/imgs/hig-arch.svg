@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 528" width="680" height="528" role="img" aria-labelledby="adArchT adArchD">
+  <title id="adArchT">Apple Design Skill 的两层结构</title>
+  <desc id="adArchD">三个 agent 入口文件把请求导向同一份 SKILL.md；SKILL.md 向下分叉成两层：左边是 references/hig 下 124 篇由脚本从 developer.apple.com 抓下来的规范页，可被整篇覆盖；右边是三份手写参考，分别是跨平台词汇表、代码审计模式和 1980 到 2014 年的历史原则。最下方是 pull-hig.mjs，约 170 次请求重新抓取，验收标准是连跑两次后 git status 干净。</desc>
+  <defs>
+    <marker id="adArchArw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8b8f9a"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .name { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 11px; }
+      .code { font-family: "SF Mono", Menlo, Consolas, monospace; fill: #33363e; font-size: 10.5px; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+      .link { fill: #43617f; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="528" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">两层：可被覆盖的规范，和覆盖不了的判断</text>
+  <text class="t sub" x="32" y="68">123 篇规范由脚本生成，3 份参考靠人写；SKILL.md 把两者编成一条流程</text>
+
+  <text class="t lab" x="32" y="107">入口</text>
+  <rect x="88" y="88" width="150" height="30" rx="4" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t code" x="100" y="107">.cursorrules</text>
+  <text class="t tiny" x="188" y="107">Cursor</text>
+  <rect x="250" y="88" width="150" height="30" rx="4" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t code" x="262" y="107">GEMINI.md</text>
+  <text class="t tiny" x="348" y="107">Antigravity</text>
+  <rect x="412" y="88" width="150" height="30" rx="4" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t code" x="424" y="107">AGENTS.md</text>
+  <text class="t tiny" x="512" y="107">Codex</text>
+
+  <line x1="340" y1="118" x2="340" y2="140" stroke="#8b8f9a" stroke-width="1" marker-end="url(#adArchArw)"/>
+
+  <rect x="32" y="146" width="616" height="86" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="146" width="4" height="86" rx="2" fill="#43617f"/>
+  <text class="t name" x="52" y="170">SKILL.md</text>
+  <text class="t tiny" x="128" y="170">12,478 字节 · 426 行 · 没有一行可执行代码</text>
+  <text class="t body" x="52" y="192">开场先定身份：一个熟记 HIG 的审稿人 + 一个按稿付费的设计主理人</text>
+  <text class="t body" x="52" y="210">然后才是索引表、八条原则、五道镜头、严重度、报告格式、改进模式</text>
+  <text class="t link" x="470" y="192">→ references/hig/</text>
+  <text class="t tiny" x="470" y="210">每一页都在表里点名，一跳直达</text>
+
+  <line x1="220" y1="232" x2="170" y2="262" stroke="#8b8f9a" stroke-width="1" marker-end="url(#adArchArw)"/>
+  <line x1="460" y1="232" x2="512" y2="262" stroke="#8b8f9a" stroke-width="1" marker-end="url(#adArchArw)"/>
+
+  <rect x="32" y="268" width="300" height="120" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="48" y="290">01 · 生成的规范</text>
+  <text class="t name" x="48" y="312">references/hig/ · 124 篇</text>
+  <text class="t body" x="48" y="334">Apple 原文：标题、表格、注释、修改记录</text>
+  <text class="t body" x="48" y="352">只删 tvOS / visionOS / watchOS 专属段</text>
+  <text class="t body" x="48" y="370">123 篇抓取 + 1 篇手写的 Liquid Glass</text>
+
+  <rect x="348" y="268" width="300" height="120" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="364" y="290">02 · 手写的判断</text>
+  <text class="t name" x="364" y="312">3 份参考，Apple 不提供</text>
+  <text class="t code" x="364" y="334">cross-platform.md</text>
+  <text class="t tiny" x="480" y="334">Flutter / RN / Tauri 的说法</text>
+  <text class="t code" x="364" y="352">code-audit.md</text>
+  <text class="t tiny" x="456" y="352">grep 什么、换成什么</text>
+  <text class="t code" x="364" y="370">heritage.md</text>
+  <text class="t tiny" x="444" y="370">旧版原则与它的理由</text>
+
+  <text class="t tiny" x="364" y="404">同一棵树上，左边脚本一跑全变，右边改一个字就是一次判断</text>
+
+  <rect x="32" y="420" width="616" height="56" rx="6" fill="#fbfbfa" stroke="#dcdde2" stroke-width="1" stroke-dasharray="4 3"/>
+  <text class="t code" x="48" y="443">node scripts/pull-hig.mjs</text>
+  <text class="t body" x="48" y="462">约 170 次请求，把 Apple 的页面 JSON 重写成 markdown，顺手删掉已下线的页</text>
+  <text class="t tiny" x="486" y="443">验收：连跑两次</text>
+  <text class="t tiny" x="486" y="462">git status 必须干净</text>
+
+
+  <text class="t tiny" x="32" y="510">数据截至 2026-12-03：5,147 star / 392 fork / 1 个未关闭 issue / 7 位贡献者，其中一位叫 claude</text>
+</svg>

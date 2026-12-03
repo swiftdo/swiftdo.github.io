@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 528" width="680" height="528" role="img" aria-labelledby="adFlowT adFlowD">
+  <title id="adFlowT">一次设计审查的流程、加载预算与评级推导</title>
+  <desc id="adFlowD">流程四步：定语境、读参考、过五道镜头、出报告。加载预算为常驻五份加屏上三到六份，合计八到十二份，从不整目录灌入。五道镜头顺序固定：无障碍、平台惯例、视觉与工艺、交互、内容与文案，各自对应不同的严重度。报告只有六节，总评由最严重的标签推出。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 11px; }
+      .s { fill: #52565f; font-size: 9.5px; }
+      .code { font-family: "SF Mono", Menlo, Consolas, monospace; fill: #33363e; font-size: 9.5px; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+      .num { font-family: Georgia, serif; fill: #43617f; font-size: 11px; }
+      .tag { font-family: system-ui, sans-serif; font-size: 9px; letter-spacing: .5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="528" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">四步，五道镜头，六节报告</text>
+  <text class="t sub" x="32" y="68">顺序是硬约束：先无障碍，再平台惯例，最后才轮到审美</text>
+
+  <rect x="32" y="86" width="140" height="58" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="46" y="106">01</text>
+  <text class="t name" x="70" y="106">定语境</text>
+  <text class="t s" x="46" y="124">平台 · 框架 · 产物类型</text>
+  <text class="t s" x="46" y="137">一句话说清这屏的任务</text>
+
+  <rect x="188" y="86" width="140" height="58" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="202" y="106">02</text>
+  <text class="t name" x="226" y="106">读参考</text>
+  <text class="t s" x="202" y="124">先打开文件，再引用</text>
+  <text class="t s" x="202" y="137">不凭记忆，不编条文</text>
+
+  <rect x="344" y="86" width="140" height="58" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="358" y="106">03</text>
+  <text class="t name" x="382" y="106">过五镜</text>
+  <text class="t s" x="358" y="124">顺序固定，不跳步</text>
+  <text class="t s" x="358" y="137">每镜只说自己那层</text>
+
+  <rect x="500" y="86" width="140" height="58" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="514" y="106">04</text>
+  <text class="t name" x="538" y="106">出报告</text>
+  <text class="t s" x="514" y="124">What · Why · Fix</text>
+  <text class="t s" x="514" y="137">Fix 用你的框架写</text>
+
+  <path d="M176,112 l6,3 l-6,3 z" fill="#c9ccd4"/>
+  <path d="M332,112 l6,3 l-6,3 z" fill="#c9ccd4"/>
+  <path d="M488,112 l6,3 l-6,3 z" fill="#c9ccd4"/>
+
+  <rect x="32" y="160" width="616" height="58" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="48" y="180">加载预算</text>
+  <text class="t body" x="48" y="200">常驻 5 份 + 屏上 3–6 份 = 8–12 份</text>
+  <rect x="300" y="172" width="70" height="12" rx="2" fill="#43617f"/>
+  <text class="t s" x="378" y="181">常驻</text>
+  <rect x="300" y="192" width="70" height="12" rx="2" fill="#ffffff" stroke="#43617f" stroke-width="1" stroke-dasharray="3 2"/>
+  <text class="t s" x="378" y="201">按屏上再点开</text>
+  <text class="t tiny" x="480" y="200">整目录灌进去，等于没读</text>
+
+  <rect x="32" y="232" width="616" height="172" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="48" y="254">五道镜头 · 顺序即优先级</text>
+
+  <text class="t num" x="48" y="282">1</text>
+  <text class="t name" x="70" y="282">无障碍</text>
+  <text class="t code" x="150" y="282">accessibility · typography · color</text>
+  <text class="t tag" x="632" y="282" text-anchor="end" fill="#8c3327">失败即 CRITICAL</text>
+
+  <text class="t num" x="48" y="308">2</text>
+  <text class="t name" x="70" y="308">平台惯例</text>
+  <text class="t code" x="150" y="308">tab-bars · toolbars · sheets · gestures…</text>
+  <text class="t tag" x="632" y="308" text-anchor="end" fill="#8c3327">通常 HIGH</text>
+
+  <text class="t num" x="48" y="334">3</text>
+  <text class="t name" x="70" y="334">视觉与工艺</text>
+  <text class="t code" x="150" y="334">color · typography · layout · icons …</text>
+  <text class="t tag" x="632" y="334" text-anchor="end" fill="#8c3327">HIGH / MEDIUM</text>
+
+  <text class="t num" x="48" y="360">4</text>
+  <text class="t name" x="70" y="360">交互</text>
+  <text class="t code" x="150" y="360">feedback · loading · alerts · undo…</text>
+  <text class="t tag" x="632" y="360" text-anchor="end" fill="#6f7480">通常 MEDIUM</text>
+
+  <text class="t num" x="48" y="386">5</text>
+  <text class="t name" x="70" y="386">内容与文案</text>
+  <text class="t code" x="150" y="386">writing · 按钮写动词，不写 Submit</text>
+  <text class="t tag" x="632" y="386" text-anchor="end" fill="#6f7480">通常 MEDIUM</text>
+
+  <line x1="48" y1="296" x2="632" y2="296" stroke="#f0f0f3" stroke-width="1"/>
+  <line x1="48" y1="322" x2="632" y2="322" stroke="#f0f0f3" stroke-width="1"/>
+  <line x1="48" y1="348" x2="632" y2="348" stroke="#f0f0f3" stroke-width="1"/>
+  <line x1="48" y1="374" x2="632" y2="374" stroke="#f0f0f3" stroke-width="1"/>
+
+  <text class="t lab" x="32" y="428">报告六节 · 总评由最严重的标签推出</text>
+
+  <rect x="32" y="436" width="86" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="42" y="451">Summary</text>
+  <rect x="126" y="436" width="76" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="136" y="451">Critical</text>
+  <rect x="210" y="436" width="102" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="220" y="451">Improvements</text>
+  <rect x="320" y="436" width="98" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="330" y="451">Craft notes</text>
+  <rect x="426" y="436" width="86" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="436" y="451">What works</text>
+  <rect x="520" y="436" width="112" height="22" rx="3" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t s" x="530" y="451">Platform notes</text>
+
+  <text class="t s" x="32" y="480">任一 Critical → <tspan fill="#8c3327">Critical issues</tspan>　·　数个 High → Needs work　·　至多两个 High → Good</text>
+  <text class="t s" x="32" y="496">全在 Medium 以下、且工艺那关找得到一个观点 → Excellent；找不到观点，就写「缺一个」。</text>
+
+  <text class="t tiny" x="32" y="518">空节可以不写，Summary 永远要写；没有 Critical 的设计只配一段短评</text>
+</svg>
