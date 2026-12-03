@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="in-t in-d">
+  <title id="in-t">具身智能的四层产业结构，以及 DeepSeek 所处的位置</title>
+  <desc id="in-d">从上到下四层：场景层是工厂装配、仓储搬运、药房夜班与零售巡检；大脑层是视觉语言动作模型与多模态基座，DeepSeek 目前位于这一层；数据层是真机遥操作、无本体采集、仿真与人类视频，DeepSeek 通过宇树合作触达；本体层是执行器、灵巧手、触觉、整机与供应链，DeepSeek 通过招聘与投资触达。越往下越难被软件替代。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .nm { fill: #23262e; font-size: 12.6px; font-weight: 600; }
+      .en { fill: #a0a3ab; font-size: 8.6px; letter-spacing: 1px; }
+      .ds { fill: #52565f; font-size: 10.2px; }
+      .pl { fill: #8b8f9a; font-size: 9.4px; }
+      .pill { font-size: 9px; }
+      .ft { fill: #6f7480; font-size: 9.6px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="430" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="42">四层蛋糕，四道不同的门槛</text>
+  <text class="t sub" x="32" y="66">越往下，越难被「再训一个模型」替代</text>
+
+  <!-- 行 1：场景 -->
+  <rect x="32" y="94" width="616" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t nm" x="48" y="118">场景层</text>
+  <text class="t en" x="48" y="134">DEMAND</text>
+  <line x1="156" y1="102" x2="156" y2="142" stroke="#eceef1" stroke-width="1"/>
+  <text class="t ds" x="170" y="118">工厂装配 · 仓储搬运 · 药房夜班 · 零售巡检</text>
+  <text class="t pl" x="170" y="134">智元 × 富临精工　银河通用 × 宁德时代　蚂蚁灵波 × 国大药房</text>
+  <rect x="544" y="112" width="92" height="20" rx="10" fill="#f2f3f2" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t pill" x="590" y="126" text-anchor="middle" fill="#6f7480">谁付钱</text>
+
+  <!-- 行 2：大脑 -->
+  <rect x="32" y="156" width="616" height="56" fill="#ffffff" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t nm" x="48" y="180" fill="#2f7d5b">大脑层</text>
+  <text class="t en" x="48" y="196">COGNITION</text>
+  <line x1="156" y1="164" x2="156" y2="204" stroke="#dcece4" stroke-width="1"/>
+  <text class="t ds" x="170" y="180">VLA 与多模态基座：把看到、听懂，变成一串动作</text>
+  <text class="t pl" x="170" y="196">π0.5　GR00T N1.5　XR-1　GigaBrain　LingBot-VLA</text>
+  <rect x="544" y="174" width="92" height="20" rx="10" fill="#2f7d5b"/>
+  <text class="t pill" x="590" y="188" text-anchor="middle" fill="#ffffff">DeepSeek 在此</text>
+
+  <!-- 行 3：数据 -->
+  <rect x="32" y="218" width="616" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t nm" x="48" y="242">数据层</text>
+  <text class="t en" x="48" y="258">FUEL</text>
+  <line x1="156" y1="226" x2="156" y2="266" stroke="#eceef1" stroke-width="1"/>
+  <text class="t ds" x="170" y="242">真机遥操作 · 无本体采集 · 仿真 · 人类第一人称视频</text>
+  <text class="t pl" x="170" y="258">光轮智能　穹彻智能　觅蜂科技　宇树（相互优先合作）</text>
+  <rect x="544" y="236" width="92" height="20" rx="10" fill="#ffffff" stroke="#2f7d5b" stroke-width="1" stroke-dasharray="3 2"/>
+  <text class="t pill" x="590" y="250" text-anchor="middle" fill="#2f7d5b">经合作触达</text>
+
+  <!-- 行 4：本体 -->
+  <rect x="32" y="280" width="616" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t nm" x="48" y="304">本体层</text>
+  <text class="t en" x="48" y="320">BODY</text>
+  <line x1="156" y1="288" x2="156" y2="328" stroke="#eceef1" stroke-width="1"/>
+  <text class="t ds" x="170" y="304">执行器 · 灵巧手 · 触觉 · 整机与量产供应链</text>
+  <text class="t pl" x="170" y="320">宇树 R1 2.99 万元　智元累计 1.5 万台　灵巧手三条路线并行</text>
+  <rect x="544" y="298" width="92" height="20" rx="10" fill="#ffffff" stroke="#2f7d5b" stroke-width="1" stroke-dasharray="3 2"/>
+  <text class="t pill" x="590" y="312" text-anchor="middle" fill="#2f7d5b">经招聘触达</text>
+
+  <!-- 底部 -->
+  <line x1="32" y1="366" x2="648" y2="366" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t ft" x="32" y="388">四层里，只有大脑层可以被「换个模型」替换；数据层不能爬取，本体层不能靠算力补齐。</text>
+  <text class="t ft" x="32" y="408">这也是为什么从模型往下走，看起来顺理成章，做起来却是换一套手艺。</text>
+</svg>

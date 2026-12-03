@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="st-t st-d">
+  <title id="st-t">AGI 路线的六级台阶：每一级都在补上一级缺的能力</title>
+  <desc id="st-d">六级台阶依次升高：语言模型缺推理，思维链补上一步步展开；思维链缺行动，Agent 补上调用工具；Agent 缺记忆，持续学习补上把经验写回参数；持续学习缺自我改进，自我迭代补上让模型参与造模型；自我迭代缺物理世界，具身补上闭环。最后一级用虚线绘制，表示尚未发生。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .st { fill: #23262e; font-size: 12.5px; font-weight: 600; }
+      .gap { fill: #b4543c; font-size: 9.6px; }
+      .num { fill: #b9bbc2; font-size: 10px; }
+      .axis { fill: #8b8f9a; font-size: 9.6px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="400" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="42">六级台阶，五个缺口</text>
+  <text class="t sub" x="32" y="66">每一级不是「更强的模型」，而是「补上一个它做不到的动作」</text>
+
+  <!-- 台阶段 -->
+  <g>
+    <rect x="40" y="286" width="96" height="46" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <rect x="142" y="250" width="96" height="82" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <rect x="244" y="214" width="96" height="118" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <rect x="346" y="178" width="96" height="154" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <rect x="448" y="142" width="96" height="190" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <rect x="550" y="106" width="96" height="226" fill="#eef4f0" stroke="#2f7d5b" stroke-width="1" stroke-dasharray="4 3"/>
+  </g>
+
+  <text class="mono num" x="50" y="308">01</text>
+  <text class="mono num" x="152" y="272">02</text>
+  <text class="mono num" x="254" y="236">03</text>
+  <text class="mono num" x="356" y="200">04</text>
+  <text class="mono num" x="458" y="164">05</text>
+  <text class="mono num" x="560" y="128" fill="#2f7d5b">06</text>
+
+  <!-- 名称 -->
+  <text class="t st" x="40" y="278">语言模型</text>
+  <text class="t st" x="142" y="242">思维链</text>
+  <text class="t st" x="244" y="206">Agent</text>
+  <text class="t st" x="346" y="170">持续学习</text>
+  <text class="t st" x="448" y="134">自我迭代</text>
+  <text class="t st" x="550" y="98" fill="#2f7d5b">具身智能</text>
+
+  <!-- 缺口：写在基线下方 -->
+  <text class="t gap" x="40" y="352">缺：推理</text>
+  <text class="t gap" x="142" y="352">缺：行动</text>
+  <text class="t gap" x="244" y="352">缺：记忆</text>
+  <text class="t gap" x="346" y="352">缺：自改</text>
+  <text class="t gap" x="448" y="352">缺：身体</text>
+  <text class="t gap" x="550" y="352" fill="#b4543c">缺：闭环</text>
+  <line x1="40" y1="332" x2="646" y2="332" stroke="#e2e3e8" stroke-width="1"/>
+
+  <!-- 右侧终点标记 -->
+  <text class="t axis" x="32" y="378">虚线一级尚未发生。横轴是研究议程的顺序，不是产品时间表；六级之间的因果是判断，不是既成事实。</text>
+</svg>

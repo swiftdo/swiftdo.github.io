@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="s3-t s3-d">
+  <title id="s3-t">具身模型的三个系统：世界模型、语义规划、动作控制，频率依次升高</title>
+  <desc id="s3-d">自上而下三层：第三系统是世界模型，低频、秒级，负责预测做了之后会发生什么；第二系统是视觉语言模型，一到两赫兹，负责拆任务、选物体；第一系统是动作策略，二十到三十赫兹，负责输出关节与夹爪指令，驱动本体。本体运行结果作为反馈回流到世界模型。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .bt { fill: #23262e; font-size: 13px; font-weight: 600; }
+      .bd { fill: #6f7480; font-size: 10px; }
+      .lb { fill: #52565f; font-size: 10px; }
+      .fq { fill: #2f7d5b; font-size: 9.4px; font-weight: 600; }
+      .fn { fill: #6f7480; font-size: 9.4px; }
+      .ft { fill: #6f7480; font-size: 9.8px; }
+    </style>
+    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#b9bbc2"/>
+    </marker>
+    <marker id="ar2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#8fb9a4"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="430" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="42">三个系统，三个时钟</text>
+  <text class="t sub" x="32" y="66">越往上越慢、越抽象；越往下越快、越靠近物理</text>
+
+  <!-- 左列角色 -->
+  <text class="t lb" x="32" y="124">预演</text>
+  <text class="t lb" x="32" y="212">规划</text>
+  <text class="t lb" x="32" y="300">执行</text>
+
+  <!-- 反馈回路 -->
+  <path d="M150,362 L120,362 L120,119 L144,119" fill="none" stroke="#8fb9a4" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#ar2)"/>
+  <text class="t fn" x="112" y="240" fill="#5f8a72" transform="rotate(-90 112 240)" text-anchor="middle">观测回流</text>
+
+  <!-- S3 -->
+  <rect x="150" y="88" width="320" height="62" rx="3" fill="#eef4f0" stroke="#2f7d5b" stroke-width="1" stroke-dasharray="4 3"/>
+  <text class="mono" x="166" y="110" fill="#2f7d5b" font-size="9">SYSTEM 3</text>
+  <text class="t bt" x="166" y="132">世界模型</text>
+  <text class="t bd" x="262" y="132">不做动作，只预测后果</text>
+
+  <line x1="310" y1="150" x2="310" y2="170" stroke="#b9bbc2" stroke-width="1" marker-end="url(#ar)"/>
+
+  <!-- S2 -->
+  <rect x="150" y="176" width="320" height="62" rx="3" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="mono" x="166" y="198" fill="#8b8f9a" font-size="9">SYSTEM 2</text>
+  <text class="t bt" x="166" y="220">语义规划</text>
+  <text class="t bd" x="262" y="220">看懂场景，拆成子任务</text>
+
+  <line x1="310" y1="238" x2="310" y2="258" stroke="#b9bbc2" stroke-width="1" marker-end="url(#ar)"/>
+
+  <!-- S1 -->
+  <rect x="150" y="264" width="320" height="62" rx="3" fill="#ffffff" stroke="#23262e" stroke-width="1"/>
+  <text class="mono" x="166" y="286" fill="#8b8f9a" font-size="9">SYSTEM 1</text>
+  <text class="t bt" x="166" y="308">动作策略</text>
+  <text class="t bd" x="262" y="308">关节、夹爪、力矩指令</text>
+
+  <line x1="310" y1="326" x2="310" y2="344" stroke="#b9bbc2" stroke-width="1" marker-end="url(#ar)"/>
+
+  <!-- 本体 -->
+  <rect x="150" y="348" width="320" height="30" rx="3" fill="#f2f3f2" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bd" x="310" y="367" text-anchor="middle" fill="#52565f">本体：传感器 · 电机 · 灵巧手</text>
+
+  <!-- 右侧频率 -->
+  <text class="t fq" x="486" y="112">秒级 · 低频</text>
+  <text class="t fn" x="486" y="128">「做了会怎样」</text>
+
+  <text class="t fq" x="486" y="200">1–2 Hz</text>
+  <text class="t fn" x="486" y="216">「先做什么」</text>
+
+  <text class="t fq" x="486" y="288">20–30 Hz</text>
+  <text class="t fn" x="486" y="304">「这一毫秒怎么动」</text>
+
+  <line x1="32" y1="396" x2="648" y2="396" stroke="#e2e3e8" stroke-width="1"/>
+  <text class="t ft" x="32" y="416">只有 S1 是 VLA 的老本行；S2、S3 是 2026 年才被补上的两块。</text>
+</svg>

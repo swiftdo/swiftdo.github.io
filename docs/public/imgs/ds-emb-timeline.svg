@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="tl-t tl-d">
+  <title id="tl-t">2026 年 DeepSeek 具身线索的时间线，按证据强度分为三档</title>
+  <desc id="tl-d">六个月里出现六条线索：五月投资者交流会谈 AGI 路线与「终点都是具身」，八月出现在宇树 IPO 战略配售名单，十月官网岗位描述提到理解物理世界，同月被曝领投具身大脑公司，十一月猎头称在招模型与本体岗位，十二月官网正式挂出具身方向岗位。深色为官网或公告可核，绿色为媒体报道，灰色为未经证实的流传。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .dt { fill: #23262e; font-size: 10.5px; }
+      .mn { fill: #23262e; font-size: 12.5px; }
+      .nt { fill: #6f7480; font-size: 10.2px; }
+      .tg { font-size: 9.2px; letter-spacing: .6px; }
+      .lg { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="420" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="42">六个月，六条线索</text>
+  <text class="t sub" x="32" y="66">同一条故事里，证据的硬度并不一样</text>
+
+  <!-- 轴线 -->
+  <line x1="104" y1="100" x2="104" y2="352" stroke="#e2e3e8" stroke-width="1"/>
+
+  <!-- 1 -->
+  <text class="mono dt" x="92" y="115" text-anchor="end">2026.05</text>
+  <circle cx="104" cy="119" r="4" fill="#8b8f9a"/>
+  <line x1="108" y1="119" x2="124" y2="119" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="117">投资者交流会：语言→CoT→Agent→持续学习→自我迭代→具身</text>
+  <text class="t nt" x="130" y="133">「对我们来讲，可能终点都是具身」；报道对会议月份有 5 月、7 月两说</text>
+  <text class="t tg" x="648" y="117" text-anchor="end" fill="#8b8f9a">记录流传</text>
+
+  <!-- 2 -->
+  <text class="mono dt" x="92" y="159" text-anchor="end">2026.08</text>
+  <circle cx="104" cy="163" r="4" fill="#23262e"/>
+  <line x1="108" y1="163" x2="124" y2="163" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="161">现身宇树科技 IPO 战略配售：93.34 万股，1.41 亿元</text>
+  <text class="t nt" x="130" y="177">限售 36 个月；据称双方设了模型、方案、采购的相互优先条款</text>
+  <text class="t tg" x="648" y="161" text-anchor="end" fill="#23262e">配售公告</text>
+
+  <!-- 3 -->
+  <text class="mono dt" x="92" y="203" text-anchor="end">2026.10</text>
+  <circle cx="104" cy="207" r="4" fill="#23262e"/>
+  <line x1="108" y1="207" x2="124" y2="207" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="205">官网「多模态理解研究员」写下：AGI 不会止步于文本</text>
+  <text class="t nt" x="130" y="221">岗位描述提到让模型拥有理解物理世界的能力</text>
+  <text class="t tg" x="648" y="205" text-anchor="end" fill="#23262e">官网</text>
+
+  <!-- 4 -->
+  <text class="mono dt" x="92" y="247" text-anchor="end">2026.10</text>
+  <circle cx="104" cy="251" r="4" fill="#2f7d5b"/>
+  <line x1="108" y1="251" x2="124" y2="251" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="249">被曝领投 Winverse AI，并密集接触具身创业者</text>
+  <text class="t nt" x="130" y="265">未官宣；轮次金额无公开披露，另有俞涛项目的「投资方名单」传闻</text>
+  <text class="t tg" x="648" y="249" text-anchor="end" fill="#2f7d5b">媒体报道</text>
+
+  <!-- 5 -->
+  <text class="mono dt" x="92" y="291" text-anchor="end">2026.11</text>
+  <circle cx="104" cy="295" r="4" fill="#8b8f9a"/>
+  <line x1="108" y1="295" x2="124" y2="295" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="293">猎头：在招具身岗，「除了模型，也有本体层面」</text>
+  <text class="t nt" x="130" y="309">小范围推进，以实习、应届、校招为主；当时官网查不到岗位</text>
+  <text class="t tg" x="648" y="293" text-anchor="end" fill="#8b8f9a">单一信源</text>
+
+  <!-- 6 -->
+  <text class="mono dt" x="92" y="335" text-anchor="end">2026.12</text>
+  <circle cx="104" cy="339" r="4" fill="#23262e"/>
+  <line x1="108" y1="339" x2="124" y2="339" stroke="#c8cad0" stroke-width="1"/>
+  <text class="t mn" x="130" y="337">官网正式挂出具身方向岗位，并入多模态研究岗</text>
+  <text class="t nt" x="130" y="353">覆盖数据、算法、具身三块；要求懂真机与仿真里的闭环调试</text>
+  <text class="t tg" x="648" y="337" text-anchor="end" fill="#23262e">官网</text>
+
+  <!-- 图例 -->
+  <line x1="32" y1="384" x2="648" y2="384" stroke="#e2e3e8" stroke-width="1"/>
+  <circle cx="38" cy="399" r="4" fill="#23262e"/>
+  <text class="t lg" x="50" y="403">官网 / 公告：可直接核对</text>
+  <circle cx="236" cy="399" r="4" fill="#2f7d5b"/>
+  <text class="t lg" x="248" y="403">媒体报道：多家转载，仍待官宣</text>
+  <circle cx="452" cy="399" r="4" fill="#8b8f9a"/>
+  <text class="t lg" x="464" y="403">流传：单一信源或记录外泄</text>
+</svg>
