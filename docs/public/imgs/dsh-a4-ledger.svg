@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 452" width="680" height="452" role="img" aria-labelledby="a4l-t a4l-d">
+  <title id="a4l-t">0.2.3-alpha.4 的 62 条发布说明如何分布</title>
+  <desc id="a4l-d">左侧按章节列出条目数：新增功能 2 条、体验优化 12 条、问题修复 26 条、其他变更 22 条。右侧是一条压缩链：737 个提交、300 个文件（API 上限）压成 62 条说明，再压成 2 条新增功能。底部列出同期新增的 8 个包，包从 79 个涨到 87 个。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .cat { fill: #23262e; font-size: 11.5px; }
+      .num { fill: #23262e; font-size: 12px; font-weight: 700; }
+      .an { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+      .pk { fill: #52565f; font-size: 9.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="452" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">六十二条，两条是功能</text>
+  <text class="t sub" x="32" y="68">0.2.3-alpha.4 的发布说明，按章节拆开</text>
+
+  <text class="t lab" x="32" y="98">发布说明 · 62 条</text>
+  <text class="t lab" x="392" y="98">从提交到功能</text>
+
+  <!-- 左侧条形 -->
+  <g>
+    <rect x="150" y="110" width="16" height="18" fill="#2f7d5b"/>
+    <text class="t cat" x="32" y="124">新增功能</text>
+    <text class="t num" x="176" y="124">2</text>
+
+    <rect x="150" y="154" width="90" height="18" fill="#9aa89f"/>
+    <text class="t cat" x="32" y="168">体验优化</text>
+    <text class="t num" x="250" y="168">12</text>
+
+    <rect x="150" y="198" width="195" height="18" fill="#7c848f"/>
+    <text class="t cat" x="32" y="212">问题修复</text>
+    <text class="t num" x="355" y="212">26</text>
+
+    <rect x="150" y="242" width="165" height="18" fill="#a8adb8"/>
+    <text class="t cat" x="32" y="256">其他变更</text>
+    <text class="t num" x="325" y="256">22</text>
+
+    <text class="t an" x="32" y="284">一格约等于 7.5 条；灰色的是读者不一定看的那部分。</text>
+    <text class="t an" x="32" y="302">26 条修复里，多数是界面与交互的边界情况。</text>
+  </g>
+
+  <!-- 右侧压缩链 -->
+  <g>
+    <rect x="392" y="110" width="256" height="46" rx="4" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="serif" x="408" y="139" fill="#23262e" font-size="20" font-weight="700">737</text>
+    <text class="t an" x="452" y="131">个提交</text>
+    <text class="t an" x="452" y="146">300 个文件（API 上限）· +4,604 −740</text>
+
+    <line x1="520" y1="156" x2="520" y2="172" stroke="#b9bdc6" stroke-width="1"/>
+    <path d="M520 172 l-4 -5 h8 z" fill="#b9bdc6"/>
+
+    <rect x="392" y="176" width="256" height="38" rx="4" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="serif" x="408" y="201" fill="#23262e" font-size="20" font-weight="700">62</text>
+    <text class="t an" x="440" y="201">条发布说明 · 24 位贡献者</text>
+
+    <line x1="520" y1="214" x2="520" y2="230" stroke="#b9bdc6" stroke-width="1"/>
+    <path d="M520 230 l-4 -5 h8 z" fill="#b9bdc6"/>
+
+    <rect x="392" y="234" width="256" height="46" rx="4" fill="#ffffff" stroke="#2f7d5b" stroke-width="1.4"/>
+    <text class="serif" x="408" y="263" fill="#2f7d5b" font-size="20" font-weight="700">2</text>
+    <text class="t an" x="428" y="255">条真正的新功能</text>
+    <text class="t an" x="428" y="270">Environment · 会话续跑</text>
+  </g>
+
+  <line x1="32" y1="322" x2="648" y2="322" stroke="#e3e1db" stroke-width="1"/>
+
+  <!-- 包增量 -->
+  <text class="t lab" x="32" y="344">PACKAGES/EXPERIMENTAL · 79 → 87</text>
+  <text class="t note" x="32" y="364">同期新增 8 个包：两条功能，八份实现。</text>
+
+  <g class="t pk">
+    <text x="32" y="388">client-ui-environment</text>
+    <text x="32" y="406">tool-environment</text>
+    <text x="32" y="424">session-auto-resume</text>
+    <text x="32" y="442">im-connector</text>
+
+    <text x="232" y="388">im-connector-lark</text>
+    <text x="232" y="406">im-connector-qq</text>
+    <text x="232" y="424">im-telegram-store</text>
+    <text x="232" y="442">client-ui-im-connector</text>
+  </g>
+
+  <text class="t an" x="430" y="388">两个环境包：</text>
+  <text class="t an" x="430" y="404">接工具、接界面。</text>
+  <text class="t an" x="430" y="426">四个 IM 包：</text>
+  <text class="t an" x="430" y="442">扫码绑定机器人。</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" role="img" aria-labelledby="a4d-t a4d-d">
+  <title id="a4d-t">远端守护进程的安装流程与三种复用判定</title>
+  <desc id="a4d-d">安装分四步：通过 SSH stdin 送打包文件，远端在私有临时文件中校验摘要，取得目录锁后再检查目标，最后用排他硬链接创建或以原子替换发布，全程不需要 scp、SFTP、cat 或 mv。首行写明版本、协议、能力与 Node 范围，提供方不执行内容就校验整文件 SHA-256。复用判定有三种：协议 major 相同且能力覆盖就复用；版本相同字节不同则替换；alpha.3 留在 daemon.js 的协议 3 被拒绝，报 ENVIRONMENT_DAEMON_UPGRADE_REQUIRED。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .b { fill: #23262e; font-size: 10.5px; font-weight: 700; }
+      .bd { fill: #6f7480; font-size: 9.5px; }
+      .an { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+      .code { fill: #3d4149; font-size: 9.5px; }
+      .tag { fill: #3d4149; font-size: 10px; }
+      .warn { fill: #b4543c; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="500" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">一个文件，一条会咬人的升级规则</text>
+  <text class="t sub" x="32" y="68">远端不需要装插件；装的是这个单文件守护进程</text>
+
+  <text class="t lab" x="32" y="94">准备 · 全程不需要 SCP / SFTP / CAT / MV</text>
+
+  <!-- 四步 -->
+  <g>
+    <rect x="32" y="104" width="132" height="54" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+    <text class="t b" x="44" y="126">SSH stdin</text>
+    <text class="t bd" x="44" y="143">把打包文件送过去</text>
+
+    <rect x="188" y="104" width="132" height="54" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+    <text class="t b" x="200" y="126">校验摘要</text>
+    <text class="t bd" x="200" y="143">私有随机临时文件</text>
+
+    <rect x="344" y="104" width="132" height="54" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+    <text class="t b" x="356" y="126">目录锁</text>
+    <text class="t bd" x="356" y="143">锁内再检查目标</text>
+
+    <rect x="500" y="104" width="132" height="54" rx="4" fill="#ffffff" stroke="#2f7d5b" stroke-width="1.4"/>
+    <text class="t b" x="512" y="126">硬链接 / 原子替换</text>
+    <text class="t bd" x="512" y="143">发布，绝不露出半成品</text>
+  </g>
+
+  <g stroke="#b9bdc6" stroke-width="1" fill="none">
+    <line x1="164" y1="131" x2="182" y2="131"/><path d="M188 131 l-6 -4 v8 z" fill="#b9bdc6" stroke="none"/>
+    <line x1="320" y1="131" x2="338" y2="131"/><path d="M344 131 l-6 -4 v8 z" fill="#b9bdc6" stroke="none"/>
+    <line x1="476" y1="131" x2="494" y2="131"/><path d="M500 131 l-6 -4 v8 z" fill="#b9bdc6" stroke="none"/>
+  </g>
+
+  <text class="t an" x="32" y="180">强制终止可能留下 .upload-* 与 .install-lock —— 只在没有安装进程使用时手动清理。</text>
+
+  <!-- 首行 -->
+  <rect x="32" y="198" width="600" height="56" rx="4" fill="#eceae4" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t code" x="44" y="218">首行：版本 · 协议 {1,0} · 能力清单 · Node 范围</text>
+  <text class="t code" x="44" y="238">校验：整文件 SHA-256 —— 不执行任何内容就验完</text>
+  <text class="t an" x="44" y="270" fill="#6f7480">协议 major 不同的发布可以共用一个目标机；本版落在 daemon-1.js。</text>
+
+  <line x1="32" y1="290" x2="648" y2="290" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t lab" x="32" y="312">遇到已有守护进程时的三种判定</text>
+
+  <g>
+    <rect x="32" y="324" width="48" height="20" rx="3" fill="#e6efe9" stroke="#a9c6b6" stroke-width="1"/>
+    <text class="t tag" x="43" y="338">复用</text>
+    <text class="t note" x="96" y="338">协议 major 相同、能力覆盖所需 —— 不管它来自哪个版本。</text>
+
+    <rect x="32" y="360" width="48" height="20" rx="3" fill="#f0eee8" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="t tag" x="43" y="374">替换</text>
+    <text class="t note" x="96" y="374">版本相同但字节不同 —— 本地构建才有的情况。</text>
+
+    <rect x="32" y="396" width="48" height="20" rx="3" fill="#f7eae6" stroke="#d8b3a7" stroke-width="1"/>
+    <text class="t warn" x="43" y="410">拒绝</text>
+    <text class="t warn" x="96" y="410">alpha.3 留在 daemon.js 的协议 3 —— 不自动替换、不降级。</text>
+  </g>
+
+  <text class="t an" x="96" y="432">报 ENVIRONMENT_DAEMON_UPGRADE_REQUIRED，写明双方协议、缺失能力与该升哪一侧。</text>
+  <text class="t an" x="96" y="452">默认路径已不指向它，只有手动设过 daemonPath 的人会撞上 —— 撞上就不会静默。</text>
+
+  <line x1="32" y1="470" x2="648" y2="470" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="490">目标机还得有 Node ^24.22.3 || >=26.13.1 —— Node 25 被这个范围整个排除。</text>
+</svg>

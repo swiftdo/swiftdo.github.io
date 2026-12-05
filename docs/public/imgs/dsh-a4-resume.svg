@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="680" height="520" role="img" aria-labelledby="a4r-t a4r-d">
+  <title id="a4r-t">会话续跑的三次判断与恢复路径</title>
+  <desc id="a4r-d">回合开始时会话被写入 running 标记并带上标题。Host 重启或崩溃后，日志常常缺少 turn/end，因此无法从日志区分正常退出与崩溃。启动时先读独立的 settled 标志：上次进程活过 settleMs 就走 policy，默认 resume；没活过就走 unsettledPolicy，默认 ask。决定之后通过 resolveAgent 恢复，关闭被中断的回合并为未完成的工具调用写入错误结果，再发一条约八十个输入 token 的继续消息，开始新回合。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .k { fill: #23262e; font-size: 11px; font-weight: 700; }
+      .d { fill: #6f7480; font-size: 10px; }
+      .an { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+      .hi { fill: #2f7d5b; font-size: 10px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="520" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">日志分不清关机与崩溃，所以另立一个标志</text>
+  <text class="t sub" x="32" y="68">正常关闭时常缺一条 turn/end —— 从日志看，正常关机和中途崩溃长得一样</text>
+
+  <!-- A -->
+  <rect x="32" y="96" width="648" height="44" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t k" x="48" y="116">① 回合开始</text>
+  <text class="t d" x="48" y="132">往 running 表写一个标记，带上会话标题；任何 turn/end 都会删掉它</text>
+
+  <g stroke="#b9bdc6" stroke-width="1" fill="none">
+    <line x1="340" y1="140" x2="340" y2="162"/><path d="M340 168 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+  </g>
+
+  <!-- B -->
+  <rect x="32" y="168" width="648" height="44" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t k" x="48" y="188">② Host 重启或崩溃</text>
+  <text class="t d" x="48" y="204">日志里通常没有 turn/end —— 无法判断这是不是一次正常退出</text>
+
+  <g stroke="#b9bdc6" stroke-width="1" fill="none">
+    <path d="M340 212 v12 h-159 v8"/><path d="M181 236 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+    <path d="M340 212 v12 h159 v8"/><path d="M499 236 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+  </g>
+
+  <!-- C -->
+  <rect x="32" y="236" width="298" height="64" rx="4" fill="#ffffff" stroke="#a9c6b6" stroke-width="1.2"/>
+  <text class="t hi" x="48" y="256">settled = true</text>
+  <text class="t d" x="48" y="273">上次进程活过 settleMs（默认 60 秒）</text>
+  <text class="t d" x="48" y="290">→ policy：resume（默认）· ask · off</text>
+
+  <!-- D -->
+  <rect x="350" y="236" width="330" height="64" rx="4" fill="#ffffff" stroke="#d8b3a7" stroke-width="1.2"/>
+  <text class="t hi" x="366" y="256" fill="#b4543c">settled = false</text>
+  <text class="t d" x="366" y="273">上次没活过 60 秒 —— 反复崩溃重启就是这样</text>
+  <text class="t d" x="366" y="290">→ unsettledPolicy：ask（默认），列进恢复卡片</text>
+
+  <g stroke="#b9bdc6" stroke-width="1" fill="none">
+    <path d="M181 300 v10 h159 v6"/><path d="M340 322 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+    <path d="M499 300 v10 h-159 v6"/>
+  </g>
+
+  <!-- E -->
+  <rect x="32" y="322" width="648" height="42" rx="4" fill="#eceae4" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t k" x="48" y="341">③ 恢复：resolveAgent()</text>
+  <text class="t d" x="48" y="356">没有发起者，会话保留自己的 preset —— 子代理不会被顺带唤醒</text>
+
+  <g stroke="#b9bdc6" stroke-width="1" fill="none">
+    <path d="M340 364 v12 h-159 v6"/><path d="M181 388 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+    <path d="M340 364 v12 h159 v6"/><path d="M499 388 l-4 -6 h8 z" fill="#b9bdc6" stroke="none"/>
+  </g>
+
+  <!-- F -->
+  <rect x="32" y="388" width="298" height="62" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t k" x="48" y="408">先收拾残局</text>
+  <text class="t d" x="48" y="425">关闭被中断的回合</text>
+  <text class="t d" x="48" y="441">为每个未完成的工具调用写入错误结果</text>
+
+  <rect x="350" y="388" width="330" height="62" rx="4" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t k" x="366" y="408">再发一条继续消息</text>
+  <text class="t d" x="366" y="425">约 80 个输入 token，来源标为 session-auto-resume</text>
+  <text class="t d" x="366" y="441">然后开始一个新回合</text>
+
+  <line x1="32" y1="470" x2="648" y2="470" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="490">subagent 会话从不标记：由父 agent 决定要不要重新委派。</text>
+  <text class="t note" x="32" y="508">resume 下停止 Host 不等于停止工作 —— 下次启动会继续；要每次确认就把策略设成 ask。</text>
+</svg>

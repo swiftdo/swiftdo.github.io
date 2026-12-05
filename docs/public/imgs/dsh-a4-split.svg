@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 540" width="680" height="540" role="img" aria-labelledby="a4s-t a4s-d">
+  <title id="a4s-t">一次工具调用被拆成远端 I/O、host 状态与格式化三段</title>
+  <desc id="a4s-d">左栏是发起端 dsh：工具定义固定函数源码与回调名，host 侧保存状态，output.render 生成模型内容。右栏是远端主机：单文件守护进程、每连接一个 worker 线程池，每次运行在全新的 node:vm 上下文里，提供 fs、path、exec 与 ripgrep。箭头表示源码与参数下行、结果与 origin 回调上行。底部是三种 environment 声明：bound、explicit、independent，并注明指向环境但未声明 bound 的调用直接以 ENVIRONMENT_UNSUPPORTED 失败，不回退本地。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .k { fill: #23262e; font-size: 11.5px; font-weight: 700; }
+      .d { fill: #6f7480; font-size: 10.5px; }
+      .an { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+      .chip { fill: #3d4149; font-size: 10px; }
+      .warn { fill: #b4543c; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="540" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">一次调用，三段</text>
+  <text class="t sub" x="32" y="68">多步操作整段留在远端跑，只付一次往返</text>
+
+  <!-- 左栏 -->
+  <rect x="24" y="96" width="272" height="206" rx="4" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="40" y="118">HOST · 发起端 DSH</text>
+
+  <text class="t k" x="40" y="146">① 工具定义</text>
+  <text class="t d" x="40" y="163">函数源码 + handlers 名，定义时固定</text>
+  <line x1="40" y1="172" x2="280" y2="172" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t k" x="40" y="194">② host 侧状态</text>
+  <text class="t d" x="40" y="211">列表、计数、句柄 —— 不进远端</text>
+  <line x1="40" y1="220" x2="280" y2="220" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t k" x="40" y="242">③ output.render</text>
+  <text class="t d" x="40" y="259">把结果变成模型能读的内容</text>
+  <line x1="40" y1="268" x2="280" y2="268" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t an" x="40" y="288">状态与格式化留在本机，远端只算。</text>
+
+  <!-- 右栏 -->
+  <rect x="392" y="96" width="264" height="206" rx="4" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="408" y="118">远端主机</text>
+
+  <text class="t k" x="408" y="146">守护进程 · 单文件</text>
+  <text class="t d" x="408" y="163">没有插件系统，只需要 Node</text>
+  <line x1="408" y1="172" x2="640" y2="172" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t k" x="408" y="194">worker 线程池</text>
+  <text class="t d" x="408" y="211">一次运行占一个，结束归还</text>
+  <line x1="408" y1="220" x2="640" y2="220" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t k" x="408" y="242">每次运行：全新 node:vm</text>
+  <text class="t d" x="408" y="259">无 require / import / process</text>
+  <line x1="408" y1="268" x2="640" y2="268" stroke="#eeece6" stroke-width="1"/>
+
+  <text class="t an" x="408" y="288">提供 fs · path · exec · ripgrep</text>
+
+  <!-- 箭头 -->
+  <g stroke="#2f7d5b" stroke-width="1.2" fill="none">
+    <line x1="300" y1="164" x2="384" y2="164"/>
+    <path d="M384 164 l-6 -4 v8 z" fill="#2f7d5b" stroke="none"/>
+  </g>
+  <text class="t an" x="306" y="156" fill="#2f7d5b">源码 + 参数</text>
+
+  <g stroke="#7c848f" stroke-width="1.2" fill="none">
+    <line x1="384" y1="238" x2="300" y2="238"/>
+    <path d="M300 238 l6 -4 v8 z" fill="#7c848f" stroke="none"/>
+  </g>
+  <text class="t an" x="306" y="256" fill="#7c848f">结果 · 回调</text>
+
+  <text class="t an" x="306" y="196">按 SHA-256</text>
+  <text class="t an" x="306" y="210">每连接送一次</text>
+
+  <!-- 三种声明 -->
+  <line x1="32" y1="330" x2="648" y2="330" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t lab" x="32" y="352">TOOL.ENVIRONMENT · 三种</text>
+
+  <g>
+    <rect x="32" y="362" width="104" height="22" rx="3" fill="#eceae4" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="mono chip" x="40" y="377">'bound'</text>
+    <text class="t d" x="148" y="377">在选定的目标环境里运行 —— read / write / edit / run_code</text>
+
+    <rect x="32" y="396" width="104" height="22" rx="3" fill="#eceae4" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="mono chip" x="40" y="411">'explicit'</text>
+    <text class="t d" x="148" y="411">环境写在它自己的参数里，调用不带目标</text>
+
+    <rect x="32" y="430" width="104" height="22" rx="3" fill="#eceae4" stroke="#dcd9d1" stroke-width="1"/>
+    <text class="mono chip" x="40" y="445">'independent'</text>
+    <text class="t d" x="148" y="445">效果不依赖任何机器，或由工具自己去找</text>
+  </g>
+
+  <line x1="32" y1="470" x2="648" y2="470" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t warn" x="32" y="492">调用指向某个环境，但工具没声明 'bound'：在策略之前就以 ENVIRONMENT_UNSUPPORTED 失败。</text>
+  <text class="t note" x="32" y="512">不回退本地 —— 回退会让一次以为在远端的写入，落在你自己的机器上。</text>
+</svg>
