@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" role="img" aria-labelledby="fh1-t fh1-d">
+  <title id="fh1-t">系统提示与工具定义是每一轮都要重发的固定开销，按 100 轮累计后差距约 43 倍</title>
+  <desc id="fh1-d">三条横条分别表示 Codex 风格的 harness、较精简的 harness 和 Freehand 在每轮请求中固定携带的 token。Codex 约 15.1K，精简型约 5.2K，Freehand 约 0.35K。按 100 轮计算，累计分别为 1510K、520K 和 35K，最长与最短相差约 43 倍。论文测得的累计输入 token 因此下降 44% 到 91%。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #23262e; font-size: 12.5px; font-weight: 600; }
+      .lsub { fill: #8b8f9a; font-size: 10.5px; }
+      .val { fill: #52565f; font-size: 11px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="390" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">前缀是乘法，不是加法</text>
+  <text class="t sub" x="32" y="68">系统提示与工具定义每一轮都随请求重发，所以省下来的是「乘以轮数」</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#e3e1db" stroke-width="1"/>
+
+  <!-- 第 1 行：Codex -->
+  <text class="t lab" x="32" y="128">Codex 风格</text>
+  <text class="t lsub" x="32" y="146">长提示 + 22 个工具</text>
+  <rect x="248" y="112" width="372" height="34" fill="#c9ccd3"/>
+  <text class="t val" x="256" y="134" fill="#3f434c">15.1K / 轮</text>
+  <text class="mono val" x="648" y="106" text-anchor="end" fill="#52565f">×100 轮 = 1,510K</text>
+
+  <!-- 第 2 行：精简型 -->
+  <text class="t lab" x="32" y="206">精简型 harness</text>
+  <text class="t lsub" x="32" y="224">短提示 + 少量工具</text>
+  <rect x="248" y="190" width="128" height="34" fill="#dfe0e4"/>
+  <text class="t val" x="256" y="212" fill="#3f434c">5.2K / 轮</text>
+  <text class="mono val" x="648" y="184" text-anchor="end" fill="#52565f">×100 轮 = 520K</text>
+
+  <!-- 第 3 行：Freehand -->
+  <text class="t lab" x="32" y="284" fill="#b4543c">Freehand</text>
+  <text class="t lsub" x="32" y="302">200 词 + 1 个 bash</text>
+  <rect x="248" y="268" width="9" height="34" fill="#b4543c"/>
+  <text class="t val" x="266" y="290" fill="#b4543c">0.35K / 轮</text>
+  <text class="mono val" x="648" y="262" text-anchor="end" fill="#52565f">×100 轮 = 35K</text>
+
+  <!-- 倍数标注 -->
+  <line x1="257" y1="318" x2="620" y2="318" stroke="#c9ccd3" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="t note" x="257" y="336">同样的 100 轮，头部固定开销相差约 43 倍</text>
+
+  <line x1="32" y1="356" x2="648" y2="356" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="376">数据取自论文对一线 harness 静态前缀的测量（5.2K–15.1K）；连带效果是累计输入 token 下降 44%–91%。</text>
+</svg>

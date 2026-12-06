@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" role="img" aria-labelledby="fh4-t fh4-d">
+  <title id="fh4-t">消融：把 Codex 的提示词和工具装回去，分数下降而成本上升</title>
+  <desc id="fh4-d">两个面板都是「每任务成本 × 得分」的散点。左面板 Agents' Last Exam：完整 Freehand 67.5 分、1.92 美元；换成 90% 阈值自动压缩后 67.7 分、2.28 美元（成本升 19%，分数不变）；换回 Codex 提示词与 22 个工具后 63.7 分、3.23 美元（分数降 3.8 点，成本升 68%）。右面板 Terminal-Bench 4：完整 57.1 分、3.12 美元；自动压缩替代 56.8 分、3.35 美元；mini-swe-agent 53.7 分、4.21 美元；Codex 提示词与工具 54.6 分、4.78 美元。所有变体都向右下移动：更贵，更差。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .pn { fill: #23262e; font-size: 12px; font-weight: 600; }
+      .ax { fill: #8b8f9a; font-size: 9.5px; }
+      .lb { fill: #23262e; font-size: 10px; font-weight: 600; }
+      .db { fill: #6f7480; font-size: 9.5px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="470" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">把预设装回去，会更贵也更差</text>
+  <text class="t sub" x="32" y="68">同一个循环、同一套接口，只改变提示词与工具</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#e3e1db" stroke-width="1"/>
+
+  <!-- 左面板 ALE -->
+  <text class="t pn" x="60" y="112">Agents' Last Exam · 105 题 × 3 轮</text>
+  <rect x="60" y="130" width="240" height="260" fill="#ffffff" stroke="#e3e1db" stroke-width="1"/>
+  <line x1="60" y1="204.3" x2="300" y2="204.3" stroke="#eeece6" stroke-width="1"/>
+  <line x1="60" y1="275.7" x2="300" y2="275.7" stroke="#eeece6" stroke-width="1"/>
+  <line x1="60" y1="347.1" x2="300" y2="347.1" stroke="#eeece6" stroke-width="1"/>
+  <text class="t ax" x="52" y="132" text-anchor="end">69</text>
+  <text class="t ax" x="52" y="208" text-anchor="end">66</text>
+  <text class="t ax" x="52" y="279" text-anchor="end">64</text>
+
+  <circle cx="110" cy="193.6" r="4.5" fill="#b4543c"/>
+  <text class="t lb" x="110" y="182" text-anchor="middle" fill="#b4543c">完整</text>
+
+  <circle cx="153.6" cy="187.5" r="4.5" fill="#8b8f9a"/>
+  <text class="t db" x="166" y="176">自动压缩替代</text>
+  <text class="t db" x="166" y="190">成本 +19%，分数不变</text>
+
+  <circle cx="267.6" cy="329.3" r="4.5" fill="#8b8f9a"/>
+  <line x1="256" y1="330" x2="262" y2="329.5" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t db" x="258" y="308" text-anchor="end">换回 Codex 提示词</text>
+  <text class="t db" x="258" y="321" text-anchor="end">与 22 个工具</text>
+  <text class="t db" x="258" y="338" text-anchor="end" fill="#b4543c">−3.8 点 · +68% 成本</text>
+
+  <!-- 右面板 TB4 -->
+  <text class="t pn" x="380" y="112">Terminal-Bench 4 · 63 题 × 5 轮</text>
+  <rect x="380" y="130" width="260" height="260" fill="#ffffff" stroke="#e3e1db" stroke-width="1"/>
+  <line x1="380" y1="205.7" x2="640" y2="205.7" stroke="#eeece6" stroke-width="1"/>
+  <line x1="380" y1="277.1" x2="640" y2="277.1" stroke="#eeece6" stroke-width="1"/>
+  <line x1="380" y1="348.6" x2="640" y2="348.6" stroke="#eeece6" stroke-width="1"/>
+  <text class="t ax" x="372" y="132" text-anchor="end">59</text>
+  <text class="t ax" x="372" y="209" text-anchor="end">57</text>
+  <text class="t ax" x="372" y="280" text-anchor="end">55</text>
+  <text class="t ax" x="372" y="352" text-anchor="end">53</text>
+
+  <circle cx="491.1" cy="207.9" r="4.5" fill="#b4543c"/>
+  <text class="t lb" x="491" y="196" text-anchor="middle" fill="#b4543c">完整</text>
+
+  <circle cx="506.9" cy="218.6" r="4.5" fill="#8b8f9a"/>
+  <text class="t db" x="520" y="214">自动压缩替代</text>
+  <text class="t db" x="520" y="228">+7%，分数不变</text>
+
+  <circle cx="565.8" cy="329.3" r="4.5" fill="#8b8f9a"/>
+  <text class="t db" x="556" y="318" text-anchor="end">mini-swe-agent</text>
+  <text class="t db" x="556" y="332" text-anchor="end">同一个 bash，固定 30 秒</text>
+  <text class="t db" x="556" y="346" text-anchor="end" fill="#b4543c">−3.5 点 · +35%</text>
+
+  <circle cx="604.9" cy="297.1" r="4.5" fill="#8b8f9a"/>
+  <line x1="628" y1="276" x2="607" y2="294" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t db" x="630" y="256" text-anchor="end">Codex 提示词与工具</text>
+  <text class="t db" x="630" y="270" text-anchor="end" fill="#b4543c">−2.5 点 · +53%</text>
+
+  <!-- 轴 -->
+  <text class="t ax" x="60" y="404">$1.5</text>
+  <text class="t ax" x="300" y="404" text-anchor="end">$3.5</text>
+  <text class="t ax" x="210" y="422" text-anchor="middle">每任务成本（美元）</text>
+  <text class="t ax" x="380" y="404">$1.5</text>
+  <text class="t ax" x="640" y="404" text-anchor="end">$5.0</text>
+  <text class="t ax" x="510" y="422" text-anchor="middle">每任务成本（美元）</text>
+
+  <text class="t note" x="32" y="446">两个面板的共同方向：向右是更贵，向下是更差。节省来自「谁做决定」，不是「工具做得更好」。</text>
+</svg>

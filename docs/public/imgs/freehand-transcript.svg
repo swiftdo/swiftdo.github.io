@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" role="img" aria-labelledby="fh3-t fh3-d">
+  <title id="fh3-t">Freehand 把上下文做成磁盘上的一个 JSON 文件，模型用同一把 shell 改写它</title>
+  <desc id="fh3-d">左侧是 transcript.json 的三段内容：模型可以删改重排的历史、框架在本轮追加的尾部、以及每轮末尾的状态行。右侧三条约束：只有文件哈希变化才采纳编辑；请求被 API 拒绝时回滚到上一次被接受的版本并重跑该轮；编辑与自动压缩同时触发时以编辑为准。底部指出文件即真相源，会话目录里同时保留历史版本与归档。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ft { fill: #23262e; font-size: 12px; font-weight: 600; }
+      .bd { fill: #6f7480; font-size: 10px; }
+      .note { fill: #52565f; font-size: 11px; }
+      .rl { fill: #b4543c; font-size: 10.5px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="470" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">记忆是一个文件</text>
+  <text class="t sub" x="32" y="68">不是框架内部的数组，是磁盘上一份可以被 bash 改写的 JSON</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#e3e1db" stroke-width="1"/>
+
+  <!-- 文件卡 -->
+  <rect x="32" y="104" width="396" height="290" rx="5" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <rect x="32" y="104" width="396" height="26" rx="5" fill="#eeece6"/>
+  <text class="mono" x="44" y="121" font-size="10" fill="#52565f">transcript.json · sessions/&lt;id&gt;/</text>
+
+  <!-- A 历史 -->
+  <rect x="44" y="142" width="372" height="96" rx="3" fill="#f7f7f5" stroke="#c9ccd3" stroke-width="1" stroke-dasharray="4 3"/>
+  <text class="t ft" x="56" y="162">① 模型改过的历史</text>
+  <text class="t bd" x="56" y="180">删掉无关的探索、把三轮压成一段总结、把报错换成结论，</text>
+  <text class="t bd" x="56" y="196">甚至重排顺序。它改的是自己要读的东西。</text>
+  <text class="t bd" x="56" y="218" fill="#b4543c">可以改 · 可以删 · 可以增</text>
+
+  <!-- B tail -->
+  <rect x="44" y="246" width="372" height="74" rx="3" fill="#ffffff" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t ft" x="56" y="266">② 本轮追加的尾部（tail）</text>
+  <text class="t bd" x="56" y="284">assistant 输出与工具结果。编辑被采纳时，这一段按原样接在</text>
+  <text class="t bd" x="56" y="300">后面——模型没法把刚发生的事从记录里删掉。</text>
+
+  <!-- C 状态行 -->
+  <rect x="44" y="328" width="372" height="50" rx="3" fill="#eeece6" stroke="#e3e1db" stroke-width="1"/>
+  <text class="mono" x="56" y="346" font-size="8.6" fill="#52565f">[harness] turn 7 | context 12,345 tokens</text>
+  <text class="mono" x="56" y="361" font-size="8.6" fill="#52565f">| total in 88,000 (cached 40,000) out 3,200</text>
+  <text class="mono" x="56" y="374" font-size="8.6" fill="#52565f">| $0.42 | 2.3 min elapsed</text>
+
+  <!-- 右侧约束 -->
+  <line x1="448" y1="126" x2="448" y2="386" stroke="#e3e1db" stroke-width="1"/>
+
+  <text class="t rl" x="466" y="146">① 哈希变了才采纳</text>
+  <text class="t bd" x="466" y="164">每次写盘都记一个 sha256。下一轮先比对，</text>
+  <text class="t bd" x="466" y="180">没变就直接用内存里的副本。</text>
+
+  <text class="t rl" x="466" y="222">② 被拒就回滚</text>
+  <text class="t bd" x="466" y="240">API 回 400（或 422 的内容 schema 错）时，</text>
+  <text class="t bd" x="466" y="256">退回 transcript.last_good.json，</text>
+  <text class="t bd" x="466" y="272">加一条说明，重跑这一轮。</text>
+
+  <text class="t rl" x="466" y="314">③ 编辑优先于压缩</text>
+  <text class="t bd" x="466" y="332">自动压缩触发前会再读一次文件；</text>
+  <text class="t bd" x="466" y="348">哈希变了就按模型的版本发，</text>
+  <text class="t bd" x="466" y="364">刚生成的摘要直接丢弃。</text>
+
+  <line x1="32" y1="414" x2="648" y2="414" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="434">上下文不是「框架替模型维护的状态」，而是「模型可以亲手整理的草稿」。</text>
+  <text class="t note" x="32" y="454" fill="#8b8f9a">代价：模型删掉的东西真的没了；框架只能保证「至少能退回上一次被接受的那一版」。</text>
+</svg>

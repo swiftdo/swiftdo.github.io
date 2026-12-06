@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" role="img" aria-labelledby="fh2-t fh2-d">
+  <title id="fh2-t">Freehand 的一轮：框架只负责写盘、执行和记账，其余决定都在模型一侧</title>
+  <desc id="fh2-d">五步循环。第一步框架把 transcript.json 写盘；第二步模型读取文件与上一轮追加的账目行，包括轮次、上下文大小、token、费用和耗时；第三步模型决定命令并自己填超时；第四步框架执行命令并把超长输出在中间截断，全文留在日志目录；第五步框架追加新的一行账并回到第一步。模型可以在任意时刻编辑那个文件。终止条件不是框架设定的步数上限，而是模型不再调用工具。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .bt { fill: #23262e; font-size: 12.5px; }
+      .bd { fill: #6f7480; font-size: 10.5px; }
+      .pill { font-size: 10px; letter-spacing: 1px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="470" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">一轮里谁做了什么</text>
+  <text class="t sub" x="32" y="68">框架是三条确定性动作，模型是三次判断</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#e3e1db" stroke-width="1"/>
+
+  <!-- 步骤 1 -->
+  <rect x="32" y="114" width="42" height="20" rx="3" fill="#e6e6e0"/>
+  <text class="t pill" x="53" y="128" text-anchor="middle" fill="#52565f">框架</text>
+  <text class="t bt" x="96" y="130">把 transcript.json 写盘</text>
+  <text class="t bd" x="96" y="148">上一轮的消息、这一轮追加的工具结果，一次原子替换</text>
+
+  <!-- 步骤 2 -->
+  <rect x="32" y="172" width="42" height="20" rx="3" fill="#f0e2dc"/>
+  <text class="t pill" x="53" y="186" text-anchor="middle" fill="#b4543c">模型</text>
+  <text class="t bt" x="96" y="188">读文件，也读那一行账</text>
+  <text class="t bd" x="96" y="206">轮次 · 上下文 12,345 tokens · 输入 88,000（缓存 40,000）· $0.42 · 2.3 分钟</text>
+
+  <!-- 步骤 3 -->
+  <rect x="32" y="230" width="42" height="20" rx="3" fill="#f0e2dc"/>
+  <text class="t pill" x="53" y="244" text-anchor="middle" fill="#b4543c">模型</text>
+  <text class="t bt" x="96" y="246">挑一条命令，自己填超时</text>
+  <text class="t bd" x="96" y="264">timeout_s 取值 1–86400，不填就退回默认的 120 秒</text>
+
+  <!-- 步骤 4 -->
+  <rect x="32" y="288" width="42" height="20" rx="3" fill="#e6e6e0"/>
+  <text class="t pill" x="53" y="302" text-anchor="middle" fill="#52565f">框架</text>
+  <text class="t bt" x="96" y="304">执行、截断、留底</text>
+  <text class="t bd" x="96" y="322">超时杀整个进程组；输出超 4 万字符在中间截断，全文在 log/outputs/</text>
+
+  <!-- 步骤 5 -->
+  <rect x="32" y="346" width="42" height="20" rx="3" fill="#e6e6e0"/>
+  <text class="t pill" x="53" y="360" text-anchor="middle" fill="#52565f">框架</text>
+  <text class="t bt" x="96" y="362">追加一行账，回到第一步</text>
+  <text class="t bd" x="96" y="380">模型随时可以用同一条 bash 改这个文件，下次发出去的就是它改过的版本</text>
+
+  <!-- 循环箭头（右侧） -->
+  <path d="M 596 356 C 636 356 636 300 636 240 C 636 180 636 140 600 132" fill="none" stroke="#b4543c" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 606 126 L 596 132 L 606 138" fill="none" stroke="#b4543c" stroke-width="1"/>
+
+  <line x1="32" y1="408" x2="648" y2="408" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="428">循环的退出条件也不在框架里：模型不再调用工具，这一轮就结束。headless 模式另有 1000 步的保险丝。</text>
+  <text class="t note" x="32" y="448" fill="#8b8f9a">交互模式没有步数上限；费用上限要自己设（max_cost_usd 默认 null）。</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" role="img" aria-labelledby="fh5-t fh5-d">
+  <title id="fh5-t">同一档能力下 Freehand 反而更差：放手只在模型足够强时才划算</title>
+  <desc id="fh5-d">六根柱子表示 Freehand 与该模型第一方 harness 在同一模型上的分数差，基准为 Terminal-Bench 4。较弱的模型上全部为负：GPT-6 Sol 差 5.7 点，Claude Sonnet 5.5 差 6.7 点，DeepSeek V4.1 Flash 差 5.1 点。前沿模型上转为正：GPT-6-astra 高 2.5 点，Claude Opus 5.5 高 7.0 点，Gemini 4 Carbon 高 7.6 点。竖虚线分隔两组。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ax { fill: #8b8f9a; font-size: 9.5px; }
+      .ml { fill: #3f434c; font-size: 10px; }
+      .val { font-size: 11px; font-weight: 600; }
+      .grp { fill: #6f7480; font-size: 10.5px; letter-spacing: .5px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="450" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">放手是有前提的</text>
+  <text class="t sub" x="32" y="68">同一个 Freehand，把模型换成弱一档，优势就变成劣势</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#e3e1db" stroke-width="1"/>
+
+  <line x1="80" y1="170" x2="640" y2="170" stroke="#eeece6" stroke-width="1"/>
+  <line x1="80" y1="310" x2="640" y2="310" stroke="#eeece6" stroke-width="1"/>
+  <text class="t ax" x="72" y="174" text-anchor="end">+5</text>
+  <text class="t ax" x="72" y="314" text-anchor="end">−5</text>
+
+  <line x1="80" y1="240" x2="640" y2="240" stroke="#c9ccd3" stroke-width="1"/>
+  <text class="t ax" x="72" y="244" text-anchor="end">0</text>
+
+  <line x1="360" y1="118" x2="360" y2="382" stroke="#c9ccd3" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- 1 GPT-6 Sol -->
+  <rect x="104" y="240" width="46" height="79.8" fill="#c9ccd3"/>
+  <text class="t val" x="127" y="334" text-anchor="middle" fill="#52565f">−5.7</text>
+  <text class="t ml" x="127" y="360" text-anchor="middle">GPT-6 Sol</text>
+
+  <!-- 2 Sonnet 5.5 -->
+  <rect x="197" y="240" width="46" height="93.8" fill="#c9ccd3"/>
+  <text class="t val" x="220" y="348" text-anchor="middle" fill="#52565f">−6.7</text>
+  <text class="t ml" x="220" y="360" text-anchor="middle">Claude Sonnet 5.5</text>
+
+  <!-- 3 V4.1 Flash -->
+  <rect x="290" y="240" width="46" height="71.4" fill="#c9ccd3"/>
+  <text class="t val" x="313" y="325" text-anchor="middle" fill="#52565f">−5.1</text>
+  <text class="t ml" x="313" y="360" text-anchor="middle">DeepSeek V4.1F</text>
+
+  <!-- 4 Astra -->
+  <rect x="410" y="205" width="46" height="35" fill="#b4543c"/>
+  <text class="t val" x="433" y="197" text-anchor="middle" fill="#b4543c">+2.5</text>
+  <text class="t ml" x="433" y="360" text-anchor="middle">GPT-6-astra</text>
+
+  <!-- 5 Opus -->
+  <rect x="503" y="142" width="46" height="98" fill="#b4543c"/>
+  <text class="t val" x="526" y="134" text-anchor="middle" fill="#b4543c">+7.0</text>
+  <text class="t ml" x="526" y="360" text-anchor="middle">Claude Opus 5.5</text>
+
+  <!-- 6 Gemini -->
+  <rect x="596" y="133.6" width="46" height="106.4" fill="#b4543c"/>
+  <text class="t val" x="619" y="125" text-anchor="middle" fill="#b4543c">+7.6</text>
+  <text class="t ml" x="619" y="360" text-anchor="middle">Gemini 4 Carbon</text>
+
+  <text class="t grp" x="80" y="400">← 这一档模型，自己的官方 harness 更合适</text>
+  <text class="t grp" x="640" y="400" text-anchor="end">这一档模型，Freehand 领先 →</text>
+
+  <line x1="32" y1="416" x2="648" y2="416" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t ax" x="32" y="434" fill="#8b8f9a">纵轴：Freehand 减第一方 harness 的分数差（百分点）；仅 Terminal-Bench 4 一个基准，各组 5 轮。</text>
+</svg>
