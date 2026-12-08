@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 466" width="680" height="466" role="img" aria-labelledby="psPyrT psPyrD">
+  <title id="psPyrT">pstack 的倒金字塔：力气从上到下递减</title>
+  <desc id="psPyrD">四层结构自上而下变窄，宽度代表该投多少力气。最宽的一层是代码结构，包括架构、类型与不变量、边界，目标是让最省事的写法刚好是正确写法；第二层是静态分析，包括 lint、测试、CI 与 TLA+ 形式验证；第三层是文字规则，包括注释、规则档、AGENTS.md 与技能；最窄的一层是人工审查，也是最跟不上 agent 产量的一层。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 20px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .name { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 11px; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+      .lbl { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="466" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">力气该花在哪：一个倒过来的金字塔</text>
+  <text class="t sub" x="32" y="64">越靠上越该投力气，最下面那层是最跟不上产量的一层</text>
+
+  <line x1="30" y1="96" x2="30" y2="404" stroke="#c9ccd4" stroke-width="1"/>
+  <path d="M30,96 L26,104 L34,104 Z" fill="#c9ccd4"/>
+  <text class="t lbl" x="12" y="96">多</text>
+  <text class="t lbl" x="12" y="418">少</text>
+
+  <rect x="56" y="104" width="248" height="64" rx="4" fill="#dde3ea" stroke="#c4cbd6" stroke-width="1"/>
+  <text class="t tiny" x="68" y="142">01</text>
+
+  <rect x="81" y="190" width="198" height="64" rx="4" fill="#e6eaf0" stroke="#c9cfd8" stroke-width="1"/>
+  <text class="t tiny" x="93" y="228">02</text>
+
+  <rect x="106" y="276" width="148" height="64" rx="4" fill="#eef1f4" stroke="#d2d7de" stroke-width="1"/>
+  <text class="t tiny" x="118" y="314">03</text>
+
+  <rect x="131" y="362" width="98" height="64" rx="4" fill="#f5f6f7" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t tiny" x="143" y="400">04</text>
+
+  <text class="t name" x="316" y="127">代码结构</text>
+  <text class="t body" x="316" y="145">架构、类型与不变量、清楚的边界</text>
+  <text class="t body" x="316" y="161">让最省事的写法刚好就是正确写法</text>
+
+  <text class="t name" x="316" y="213">静态分析</text>
+  <text class="t body" x="316" y="231">lint、测试、CI，以及 TLA+ 这类形式验证</text>
+  <text class="t body" x="316" y="247">成本低，能提前拦住想得到的错</text>
+
+  <text class="t name" x="316" y="299">文字规则</text>
+  <text class="t body" x="316" y="317">注释、规则档、AGENTS.md、技能正文</text>
+  <text class="t body" x="316" y="333">没法编码时才用，越少越好</text>
+
+  <text class="t name" x="316" y="385">人工审查</text>
+  <text class="t body" x="316" y="403">一份一份读 agent 交出来的代码</text>
+  <text class="t body" x="316" y="419">产量一上来，这层最先失效</text>
+
+  <text class="t tiny" x="32" y="450">依据作者公开发布的倒金字塔示意转述绘制；宽度代表该投的力气，不代表重要程度</text>
+</svg>

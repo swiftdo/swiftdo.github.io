@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 564" width="680" height="564" role="img" aria-labelledby="psRouteT psRouteD">
+  <title id="psRouteT">一次 poteto-mode 运行的五个环节</title>
+  <desc id="psRouteD">左侧自上而下是五个环节：一句带完成条件的请求，交给 poteto-mode 读请求并选剧本，剧本的步骤被逐字抄进 todo list，按步骤调用技能与 poteto-agent 子代理，最后给出一条结论在前、每条带证据的回复。右侧注解依次说明：输入里写「先复现」比点名技能有用；剧本共 22 条；步骤顺序本身就是证据链；子代理的第一句必须先读 worker.md；测过的数字要先过 benchmark-checklist。底部说明没有匹配剧本时转给 figure-it-out，以及 24 条原则可以随时手动调用。</desc>
+  <defs>
+    <marker id="psRArw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8b8f9a"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 20px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .step { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .code { font-family: "SF Mono", Menlo, Consolas, monospace; fill: #23262e; font-size: 12px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 11px; }
+      .lab { fill: #43617f; font-size: 10px; letter-spacing: 1px; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="564" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">一次运行长什么样：五步，一条证据链</text>
+  <text class="t sub" x="32" y="64">左边是主线，右边是这条主线上真正起作用的那句话</text>
+
+  <rect x="32" y="92" width="336" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t step" x="48" y="116">一句请求</text>
+  <text class="t body" x="48" y="134">要什么，以及怎么算做完</text>
+
+  <rect x="32" y="172" width="336" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t code" x="48" y="196">/poteto-mode</text>
+  <text class="t body" x="48" y="214">读请求，挑一条剧本</text>
+
+  <rect x="32" y="252" width="336" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t step" x="48" y="276">剧本（playbook）</text>
+  <text class="t body" x="48" y="294">步骤逐字抄进 todo list</text>
+
+  <rect x="32" y="332" width="336" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t step" x="48" y="356">技能与子代理</text>
+  <text class="t body" x="48" y="374">哪一步需要，才读哪一份正文</text>
+
+  <rect x="32" y="412" width="336" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t step" x="48" y="436">回复</text>
+  <text class="t body" x="48" y="454">结论在前，每条带证据或标注</text>
+
+  <line x1="200" y1="148" x2="200" y2="168" stroke="#8b8f9a" stroke-width="1" marker-end="url(#psRArw)"/>
+  <line x1="200" y1="228" x2="200" y2="248" stroke="#8b8f9a" stroke-width="1" marker-end="url(#psRArw)"/>
+  <line x1="200" y1="308" x2="200" y2="328" stroke="#8b8f9a" stroke-width="1" marker-end="url(#psRArw)"/>
+  <line x1="200" y1="388" x2="200" y2="408" stroke="#8b8f9a" stroke-width="1" marker-end="url(#psRArw)"/>
+
+  <text class="t lab" x="392" y="104">输入</text>
+  <text class="t body" x="392" y="122">写「先复现」比点名技能有用</text>
+  <text class="t body" x="392" y="138">不必列清单，路由看得懂意图</text>
+
+  <text class="t lab" x="392" y="184">路由</text>
+  <text class="t body" x="392" y="202">22 条：bug fix、feature、</text>
+  <text class="t body" x="392" y="218">perf、shipping、babysit……</text>
+
+  <text class="t lab" x="392" y="264">顺序</text>
+  <text class="t body" x="392" y="282">步骤顺序本身就是证据链：</text>
+  <text class="t body" x="392" y="298">失败的复现排在修复之前</text>
+
+  <text class="t lab" x="392" y="344">委派</text>
+  <text class="t body" x="392" y="362">子代理的第一句必须是</text>
+  <text class="t body" x="392" y="378">「先读 worker.md」，否则会漂</text>
+
+  <text class="t lab" x="392" y="424">交付</text>
+  <text class="t body" x="392" y="442">报出去的每个数字，先过一遍</text>
+  <text class="t body" x="392" y="458">benchmark-checklist</text>
+
+  <rect x="32" y="488" width="616" height="56" rx="5" fill="#fbfbfa" stroke="#c9ccd4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text class="t body" x="48" y="510">没有一条剧本对得上时转给 figure-it-out：先为这个任务设计一套流程，再按流程执行。</text>
+  <text class="t body" x="48" y="530">24 条原则是旋钮，任何时候都能手动拧一下，比如 /principle-fix-root-causes。</text>
+</svg>

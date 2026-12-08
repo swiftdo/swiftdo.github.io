@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="psEvT psEvD">
+  <title id="psEvT">证据等级：从「只是声称」到「在应用里复现」</title>
+  <desc id="psEvD">五级台阶自左向右升高，代表证据强度递增：只是声称、指出代码行、推演排除、跑脚本证明、在应用里复现。左侧纵轴从弱到强。图下说明：证明不到某一级就直接写「未证明」；单元测试只说明分支行为，不说明这个 bug 不存在。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 20px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lv { fill: #23262e; font-size: 11px; font-weight: 700; }
+      .num { fill: #8b8f9a; font-size: 10px; }
+      .body { fill: #52565f; font-size: 11px; }
+      .tiny { fill: #8b8f9a; font-size: 10px; }
+      .lbl { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="400" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="42">证明到哪一级，就报哪一级</text>
+  <text class="t sub" x="32" y="64">同一个「改这里没事」，可以是断言，也可以是跑出来的输出</text>
+
+  <line x1="28" y1="330" x2="28" y2="112" stroke="#c9ccd4" stroke-width="1"/>
+  <path d="M28,112 L24,120 L32,120 Z" fill="#c9ccd4"/>
+  <text class="t lbl" x="14" y="110">强</text>
+  <text class="t lbl" x="14" y="334">弱</text>
+
+  <rect x="56" y="270" width="112" height="60" rx="3" fill="#eef1f4" stroke="#d2d7de" stroke-width="1"/>
+  <text class="t lv" x="66" y="258">只是声称</text>
+  <text class="t num" x="66" y="318">01</text>
+
+  <rect x="176" y="234" width="112" height="96" rx="3" fill="#eef1f4" stroke="#d2d7de" stroke-width="1"/>
+  <text class="t lv" x="186" y="222">指出代码行</text>
+  <text class="t num" x="186" y="318">02</text>
+
+  <rect x="296" y="198" width="112" height="132" rx="3" fill="#e8ecf2" stroke="#ccd2db" stroke-width="1"/>
+  <text class="t lv" x="306" y="186">推演排除</text>
+  <text class="t num" x="306" y="318">03</text>
+
+  <rect x="416" y="162" width="112" height="168" rx="3" fill="#e2e8f0" stroke="#c4ccd8" stroke-width="1"/>
+  <text class="t lv" x="426" y="150">跑脚本证明</text>
+  <text class="t num" x="426" y="318">04</text>
+
+  <rect x="536" y="126" width="112" height="204" rx="3" fill="#d8e1eb" stroke="#9fb0c4" stroke-width="1"/>
+  <text class="t lv" x="546" y="114">应用里复现</text>
+  <text class="t num" x="546" y="318">05</text>
+
+  <line x1="56" y1="330" x2="648" y2="330" stroke="#b9bec8" stroke-width="1"/>
+
+  <text class="t body" x="32" y="358">证明不到某一级就直接写「未证明」。单元测试只说明分支行为，不说明这个 bug 不存在。</text>
+  <text class="t tiny" x="32" y="380">分级取自 blast-radius 与 prove-it-works 两条技能正文；示意图为本文绘制</text>
+</svg>
