@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" width="680" height="296" role="img" aria-labelledby="tlsGmT tlsGmD">
+  <title id="tlsGmT">国密合规要求与 Let's Encrypt 的技术栈对比</title>
+  <desc id="tlsGmD">左边是 Let's Encrypt 提供的 RSA 或 ECDSA 公钥、DV 域名验证、公开信任链；右边是密评要求的 SM2 签名、SM3 杂凑、SM4 对称加密和 TLCP 国密传输协议。两套技术栈互不兼容，等保三级以上、关键信息基础设施、财政资金政务系统和金融核心业务都必须通过密评。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ct { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .ln { fill: #52565f; font-size: 11.5px; }
+      .pill { fill: #b4543c; font-size: 10.5px; }
+      .foot { fill: #52565f; font-size: 11.5px; }
+      .src { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="296" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="48">免费证书跨不过去的那道门</text>
+  <text class="t sub" x="32" y="72">密评要的是另一套算法，跟验证等级无关</text>
+
+  <rect x="32" y="94" width="264" height="118" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t ct" x="54" y="120">Let's Encrypt 能给的</text>
+  <text class="t ln" x="54" y="146">RSA 或 ECDSA 公钥</text>
+  <text class="t ln" x="54" y="168">DV 域名验证</text>
+  <text class="t ln" x="54" y="190">公开信任链，浏览器直接认</text>
+
+  <rect x="384" y="94" width="264" height="118" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t ct" x="406" y="120">密评要求的</text>
+  <text class="t ln" x="406" y="146">SM2 签名，SM3 杂凑</text>
+  <text class="t ln" x="406" y="168">SM4 对称加密</text>
+  <text class="t ln" x="406" y="190">TLCP 国密传输协议</text>
+
+  <line x1="340" y1="94" x2="340" y2="212" stroke="#dcdde2" stroke-width="1" stroke-dasharray="3 3"/>
+  <rect x="306" y="142" width="68" height="22" rx="11" fill="#f7f7f5" stroke="#dfa08e" stroke-width="1"/>
+  <text class="t pill" x="340" y="157" text-anchor="middle">不兼容</text>
+
+  <text class="t foot" x="32" y="242">等保三级以上、关键信息基础设施、财政资金政务系统、金融核心业务，都必须过密评。</text>
+  <text class="t foot" x="32" y="262">《关键信息基础设施商用密码使用管理规定》2025 年 8 月 1 日施行，运营者每年至少评估一次。</text>
+  <text class="t src" x="32" y="284">来源：国家密码管理局、GB/T 39786-2021、GM/T 0115-2021</text>
+</svg>

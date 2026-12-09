@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="tlsMkT tlsMkD">
+  <title id="tlsMkT">全球网站的 SSL 证书颁发机构份额</title>
+  <desc id="tlsMkD">按网站数量统计的 CA 份额：Let's Encrypt 67.4%，GlobalSign 22.0%，Sectigo 4.8%，GoDaddy 3.6%，DigiCert 1.7%。第一名不收费，后四家全部按年收费。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .name { fill: #52565f; font-size: 13px; }
+      .val { fill: #23262e; font-size: 12px; }
+      .note { fill: #b4543c; font-size: 11.5px; }
+      .src { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="340" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="48">67.4% 对 1.7%</text>
+  <text class="t sub" x="32" y="72">按网站数量算，第一名分文不收；按单张价格算，最后一名最贵</text>
+
+  <text class="t name" x="142" y="119" text-anchor="end">Let's Encrypt</text>
+  <rect x="152" y="104" width="400" height="22" rx="2" fill="#b4543c"/>
+  <text class="t val" x="566" y="119">67.4%</text>
+
+  <text class="t name" x="142" y="159" text-anchor="end">GlobalSign</text>
+  <rect x="152" y="144" width="131" height="22" rx="2" fill="#8b8f9a"/>
+  <text class="t val" x="566" y="159">22.0%</text>
+
+  <text class="t name" x="142" y="199" text-anchor="end">Sectigo</text>
+  <rect x="152" y="184" width="29" height="22" rx="2" fill="#8b8f9a"/>
+  <text class="t val" x="566" y="199">4.8%</text>
+
+  <text class="t name" x="142" y="239" text-anchor="end">GoDaddy</text>
+  <rect x="152" y="224" width="21" height="22" rx="2" fill="#8b8f9a"/>
+  <text class="t val" x="566" y="239">3.6%</text>
+
+  <text class="t name" x="142" y="279" text-anchor="end">DigiCert</text>
+  <rect x="152" y="264" width="10" height="22" rx="2" fill="#8b8f9a"/>
+  <text class="t val" x="566" y="279">1.7%</text>
+
+  <line x1="32" y1="298" x2="648" y2="298" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t note" x="32" y="320">后四家加起来 32.6%，全部按年收费。</text>
+  <text class="t src" x="648" y="320" text-anchor="end">数据：W3Techs，2026-11-02</text>
+</svg>

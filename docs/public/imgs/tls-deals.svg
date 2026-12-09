@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" role="img" aria-labelledby="tlsDlT tlsDlD">
+  <title id="tlsDlT">2024 到 2025 年两笔方向相反的证书行业交易</title>
+  <desc id="tlsDlD">左边是 Entrust 在 2025 年 1 月宣布、9 月 18 日完成的公有证书业务转让，买家是 Sectigo。右边是 CyberArk 在 2024 年 10 月以 15.4 亿美元企业价值收购 Venafi，标的有约 1.5 亿美元年度经常性收入，其中 95% 是订阅。同一个行业里，签发业务被卖掉，管理平台被买下。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .name { fill: #23262e; font-size: 13.5px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 11.5px; }
+      .foot { fill: #b4543c; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="310" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="48">同一年，两笔方向相反的交易</text>
+  <text class="t sub" x="32" y="72">一笔把签发业务卖了，一笔把管理平台买了</text>
+
+  <rect x="32" y="94" width="296" height="152" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="94" width="4" height="152" rx="2" fill="#b4543c"/>
+  <text class="t lab" x="54" y="118">卖出 · 2025-01 宣布</text>
+  <text class="t name" x="54" y="144">Entrust → Sectigo</text>
+  <text class="t body" x="54" y="170">公有证书业务整体转让</text>
+  <text class="t body" x="54" y="190">2025-03-11 起停止从自有根签发</text>
+  <text class="t body" x="54" y="210">2025-09-18 迁移完成</text>
+  <text class="t body" x="54" y="232">留下的是私有 PKI、CLM、HSM</text>
+
+  <rect x="352" y="94" width="296" height="152" rx="6" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="352" y="94" width="4" height="152" rx="2" fill="#b4543c"/>
+  <text class="t lab" x="374" y="118">买入 · 2024-10 完成</text>
+  <text class="t name" x="374" y="144">CyberArk ← Venafi</text>
+  <text class="t body" x="374" y="170">企业价值 15.4 亿美元</text>
+  <text class="t body" x="374" y="190">标的年经常性收入约 1.5 亿</text>
+  <text class="t body" x="374" y="210">其中 95% 是订阅收入</text>
+  <text class="t body" x="374" y="232">改名 CyberArk Certificate Manager</text>
+
+  <text class="t foot" x="32" y="284">卖的是签发，买的是管理。</text>
+
+  <text class="t" x="648" y="284" text-anchor="end" font-size="10.5" fill="#8b8f9a">来源：Entrust 公告、CyberArk 新闻稿</text>
+</svg>

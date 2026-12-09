@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" width="680" height="296" role="img" aria-labelledby="tlsOutT tlsOutD">
+  <title id="tlsOutT">Let's Encrypt 签发接口在十二个月内的三次中断</title>
+  <desc id="tlsOutD">三次公开记录的 ACME 接口中断：2025 年 7 月 21 日约 7 小时 47 分，全量 API 宕机；2025 年 12 月 16 日约 45 分钟，虚拟机网络配置变更；2026 年 5 月 8 日 2 小时 28 分，连接新旧根的交叉签名缺少 serverAuth 扩展密钥用法。有效期越短，落在续期窗口里的证书越多，同一场故障波及的面越大。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .date { fill: #23262e; font-size: 12px; font-weight: 700; }
+      .dur { fill: #b4543c; font-size: 11.5px; }
+      .cause { fill: #6f7480; font-size: 11px; }
+      .foot { fill: #52565f; font-size: 11.5px; }
+      .src { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="296" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="48">一年之内，同一个接口停了三次</text>
+  <text class="t sub" x="32" y="72">签发接口是唯一入口，它一停，正卡在续期窗口里的证书就签不出来</text>
+
+  <line x1="72" y1="156" x2="608" y2="156" stroke="#dcdde2" stroke-width="1"/>
+
+  <circle cx="150" cy="156" r="5" fill="#8b8f9a"/>
+  <text class="t date" x="150" y="118" text-anchor="middle">2025-07-21</text>
+  <text class="t dur" x="150" y="182" text-anchor="middle">7 小时 47 分</text>
+  <text class="t cause" x="150" y="204" text-anchor="middle">全量 API 宕机</text>
+
+  <circle cx="340" cy="156" r="5" fill="#8b8f9a"/>
+  <text class="t date" x="340" y="118" text-anchor="middle">2025-12-16</text>
+  <text class="t dur" x="340" y="182" text-anchor="middle">约 45 分钟</text>
+  <text class="t cause" x="340" y="204" text-anchor="middle">网络配置变更</text>
+
+  <circle cx="530" cy="156" r="5" fill="#b4543c"/>
+  <text class="t date" x="530" y="118" text-anchor="middle">2026-05-08</text>
+  <text class="t dur" x="530" y="182" text-anchor="middle">2 小时 28 分</text>
+  <text class="t cause" x="530" y="204" text-anchor="middle">交叉签名缺 EKU</text>
+
+  <text class="t foot" x="32" y="242">90 天的证书按三分之二寿命续期，剩 30 天缓冲；换成 45 天，缓冲只剩 15 天。</text>
+  <text class="t foot" x="32" y="262">缓冲越薄，CA 端一次几小时的故障就越容易变成线上事故。</text>
+  <text class="t src" x="32" y="284">来源：Let's Encrypt 状态页与事故复盘</text>
+</svg>
