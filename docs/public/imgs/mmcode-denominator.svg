@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" role="img" aria-labelledby="mmd-title mmd-desc">
+  <title id="mmd-title">同一批 230 道任务，八款 Harness 的单任务 Token：七款挤在 17—26M，Claude Code 48.23M</title>
+  <desc id="mmd-desc">按单任务候选 Token 升序排列。pi 17.35M，MiniMax Code 20.68M，Codex 21.31M，Hermes 23.62M，oh-my-pi 23.82M，DeepSeek Harness 24.01M，OpenCode 25.70M，中位数 23.72M；Claude Code 48.23M 是明显的离群值。所以「MiniMax 比 Claude Code 少 57%」与「Claude Code 比中位数多花 103%」是同一组数据的两种说法。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .nm { font-size: 11px; }
+      .vl { fill: #8b8f9a; font-size: 10px; }
+      .med { fill: #6f7480; font-size: 10px; font-weight: 700; }
+      .cap { fill: #8b8f9a; font-size: 10px; }
+      .k { fill: #23262e; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="470" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">真正离群的是 Claude Code</text>
+  <text class="t sub" x="36" y="66">230 道任务，同一 M4 检查点，单任务候选 Token（含缓存读取）。七款挤在一条线上</text>
+
+  <text class="t nm" x="36" y="120" fill="#6f7480">pi</text>
+  <rect x="200" y="108" width="26.9" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="120" text-anchor="end">17.35M</text>
+
+  <text class="t nm" x="36" y="154" fill="#23262e" font-weight="700">MiniMax Code</text>
+  <rect x="200" y="142" width="65.0" height="16" fill="#23262e"/>
+  <text class="t vl" x="636" y="154" text-anchor="end">20.68M</text>
+
+  <text class="t nm" x="36" y="188" fill="#6f7480">Codex</text>
+  <rect x="200" y="176" width="72.2" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="188" text-anchor="end">21.31M</text>
+
+  <text class="t nm" x="36" y="222" fill="#6f7480">Hermes</text>
+  <rect x="200" y="210" width="98.6" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="222" text-anchor="end">23.62M</text>
+
+  <text class="t nm" x="36" y="256" fill="#6f7480">oh-my-pi</text>
+  <rect x="200" y="244" width="100.9" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="256" text-anchor="end">23.82M</text>
+
+  <text class="t nm" x="36" y="290" fill="#6f7480">DeepSeek Harness</text>
+  <rect x="200" y="278" width="103.0" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="290" text-anchor="end">24.01M</text>
+
+  <text class="t nm" x="36" y="324" fill="#6f7480">OpenCode</text>
+  <rect x="200" y="312" width="122.4" height="16" fill="#c9cbd1"/>
+  <text class="t vl" x="636" y="324" text-anchor="end">25.70M</text>
+
+  <text class="t nm" x="36" y="358" fill="#23262e" font-weight="700">Claude Code</text>
+  <rect x="200" y="346" width="380" height="16" fill="#c0492b"/>
+  <text class="t vl" x="636" y="358" text-anchor="end">48.23M</text>
+
+  <line x1="299.7" y1="100" x2="299.7" y2="372" stroke="#6f7480" stroke-width="1" stroke-dasharray="4 3"/>
+  <text class="t med" x="299.7" y="94" text-anchor="middle">中位数 23.72M</text>
+
+  <line x1="36" y1="380" x2="644" y2="380" stroke="#e3e4e7" stroke-width="1"/>
+
+  <text class="t k" x="36" y="400" fill="#23262e">−57.1%</text>
+  <text class="t cap" x="96" y="400">官方口径：以 Claude Code 为分母，MiniMax Code 少了一半多</text>
+  <text class="t k" x="36" y="422" fill="#c0492b">+103%</text>
+  <text class="t cap" x="96" y="422">同一组数据换个方向：Claude Code 比中位数多花了一倍</text>
+  <text class="t k" x="36" y="444" fill="#6f7480">−12.8%</text>
+  <text class="t cap" x="96" y="444">MiniMax Code 相对其余七款的中位数，只省了八分之一</text>
+
+  <text class="t cap" x="36" y="464">排除 Claude Code 后，其余七款的极差只有 8.35M——这才是「大家其实在一个档位」的证据</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="mmt-title mmt-desc">
+  <title id="mmt-title">四个月里四个「第一」：每次的领先幅度都小于评测噪声</title>
+  <desc id="mmt-desc">四个团队先后宣称自己的 harness 拿到第一或接近第一：9 月 18 日 MiniMax Code 搭配 Kimi K3 在 FrontierHarness 过 23/30；同期 LobeHub 自我改写后过 21/30、称 13 款里第一；Pydantic 的 Pax 在 SWE81 上 58.5 分、比 OpenCode 高 0.3 分并自称只是略胜；12 月 8 日 MiniMax Code 搭配 M4 得分 57.59，比 Claude Code 低 0.59 分。三次差距都在 0.6 分以内。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .dt { fill: #8b8f9a; font-size: 10px; }
+      .who { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .set { fill: #6f7480; font-size: 10px; }
+      .res { fill: #23262e; font-size: 11px; }
+      .resr { fill: #c0492b; font-size: 11px; font-weight: 700; }
+      .cap { fill: #8b8f9a; font-size: 10px; }
+      .k { fill: #23262e; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="420" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">四次宣称，两次给了分差</text>
+  <text class="t sub" x="36" y="66">2026 年 9 月至 12 月，四次「我的壳更好」的宣称，每一次的领先都小于评测噪声</text>
+
+  <line x1="36" y1="252" x2="644" y2="252" stroke="#d5d4cd" stroke-width="1"/>
+  <path d="M 644 252 l -6 -3.5 v 7 z" fill="#d5d4cd"/>
+  <text class="t dt" x="644" y="268" text-anchor="end">2026.09 → 2026.12</text>
+
+  <circle cx="120" cy="252" r="4" fill="#c0492b"/>
+  <text class="t dt" x="120" y="110" text-anchor="middle">09 / 18</text>
+  <text class="t who" x="120" y="130" text-anchor="middle">MiniMax</text>
+  <text class="t set" x="120" y="148" text-anchor="middle">FrontierHarness</text>
+  <text class="t set" x="120" y="162" text-anchor="middle">底座 Kimi K3</text>
+  <text class="t resr" x="120" y="190" text-anchor="middle">23 / 30</text>
+  <text class="t res" x="120" y="206" text-anchor="middle">同期开源 v0.4.12</text>
+
+  <circle cx="280" cy="252" r="4" fill="#8b8f9a"/>
+  <text class="t dt" x="280" y="110" text-anchor="middle">同期</text>
+  <text class="t who" x="280" y="130" text-anchor="middle">LobeHub</text>
+  <text class="t set" x="280" y="148" text-anchor="middle">FrontierHarness</text>
+  <text class="t set" x="280" y="162" text-anchor="middle">底座 Kimi K3</text>
+  <text class="t res" x="280" y="190" text-anchor="middle">21 / 30</text>
+  <text class="t res" x="280" y="206" text-anchor="middle">称 13 款里第一</text>
+
+  <circle cx="440" cy="252" r="4" fill="#8b8f9a"/>
+  <text class="t dt" x="440" y="110" text-anchor="middle">同期</text>
+  <text class="t who" x="440" y="130" text-anchor="middle">Pydantic</text>
+  <text class="t set" x="440" y="148" text-anchor="middle">SWE81 · 8 个模型</text>
+  <text class="t set" x="440" y="162" text-anchor="middle">自建 Pax</text>
+  <text class="t res" x="440" y="190" text-anchor="middle">58.5 对 58.2</text>
+  <text class="t res" x="440" y="206" text-anchor="middle">自称「只是略胜」</text>
+
+  <circle cx="600" cy="252" r="4" fill="#c0492b"/>
+  <text class="t dt" x="600" y="110" text-anchor="middle">12 / 08</text>
+  <text class="t who" x="600" y="130" text-anchor="middle">MiniMax</text>
+  <text class="t set" x="600" y="148" text-anchor="middle">230 题</text>
+  <text class="t set" x="600" y="162" text-anchor="middle">底座 M4</text>
+  <text class="t resr" x="600" y="190" text-anchor="middle">57.59 对 58.18</text>
+  <text class="t res" x="600" y="206" text-anchor="middle">「统计无显著差异」</text>
+
+  <line x1="120" y1="216" x2="120" y2="248" stroke="#c0492b" stroke-width="1" opacity="0.4"/>
+  <line x1="280" y1="216" x2="280" y2="248" stroke="#c9cbd1" stroke-width="1"/>
+  <line x1="440" y1="216" x2="440" y2="248" stroke="#c9cbd1" stroke-width="1"/>
+  <line x1="600" y1="216" x2="600" y2="248" stroke="#c0492b" stroke-width="1" opacity="0.4"/>
+
+  <text class="t k" x="36" y="300">共同点</text>
+  <text class="t cap" x="96" y="300">只有两次给出与对照的分差（0.59 / 0.30）；两次用同一个底座 Kimi K3；四次全是自家跑自家评测</text>
+  <text class="t cap" x="96" y="318">唯一相对中立的是 Artificial Analysis：13 款 harness、第三方、持续更新，但它也只测成本与分数，不测你的任务</text>
+
+  <line x1="36" y1="338" x2="644" y2="338" stroke="#e3e4e7" stroke-width="1"/>
+  <text class="t cap" x="36" y="360">这四张卡片说明的不是「谁在撒谎」，而是：在 2026 年底，harness 之间的质量差异已经落在评测本身的误差带里</text>
+  <text class="t cap" x="36" y="378">当差距小于噪声，「第一」就变成了一个修辞问题——而成本不是修辞，它每个月都会出现在账单上</text>
+</svg>

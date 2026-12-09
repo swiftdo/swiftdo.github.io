@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 452" width="680" height="452" role="img" aria-labelledby="mmf-title mmf-desc">
+  <title id="mmf-title">五组独立实验：成本倍数始终高于分数倍数</title>
+  <desc id="mmf-desc">横轴是同一个模型换不同 harness 后最贵与最便宜的成本倍数，纵轴是最高分与最低分的倍数。红色虚线是「成本倍数等于分数倍数」的对角线，五个点全部落在它右下方，说明成本离散度大于质量离散度。其中 Artificial Analysis、MiniMax、AWS Strands 三组都挤在 2 到 3 倍之间。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ax { fill: #8b8f9a; font-size: 10.5px; }
+      .nm { fill: #23262e; font-size: 11px; }
+      .nmk { fill: #23262e; font-size: 11px; font-weight: 700; }
+      .vl { fill: #8b8f9a; font-size: 9.5px; }
+      .anno { fill: #c0492b; font-size: 10.5px; font-weight: 700; }
+      .cap { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="452" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">成本差，永远比分数差大</text>
+  <text class="t sub" x="36" y="66">同一个模型换一层壳之后：最贵 ÷ 最便宜（横轴）vs 最高分 ÷ 最低分（纵轴）</text>
+
+  <rect x="140.5" y="100" width="50.5" height="260" fill="#efeeea"/>
+
+  <line x1="90" y1="100" x2="90" y2="360" stroke="#c9cbd1" stroke-width="1"/>
+  <line x1="90" y1="360" x2="628" y2="360" stroke="#c9cbd1" stroke-width="1"/>
+
+  <line x1="90" y1="344.7" x2="190.5" y2="100" stroke="#c0492b" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.5"/>
+  <text class="t anno" x="196" y="112">成本差 = 分数差</text>
+  <line x1="192" y1="147" x2="198" y2="147" stroke="#c0492b" stroke-width="1.3"/>
+  <text class="t anno" x="204" y="151">三组独立实验都落在 2—3 倍</text>
+
+  <line x1="140.5" y1="100" x2="140.5" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="190.5" y1="100" x2="190.5" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="231.3" y1="100" x2="231.3" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="322.1" y1="100" x2="322.1" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="412.8" y1="100" x2="412.8" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="503.6" y1="100" x2="503.6" y2="360" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="90" y1="288.5" x2="628" y2="288.5" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="90" y1="213.1" x2="628" y2="213.1" stroke="#e9e8e3" stroke-width="1"/>
+  <line x1="90" y1="137.8" x2="628" y2="137.8" stroke="#e9e8e3" stroke-width="1"/>
+
+  <text class="t ax" x="140.5" y="378" text-anchor="middle">2×</text>
+  <text class="t ax" x="231.3" y="378" text-anchor="middle">4×</text>
+  <text class="t ax" x="322.1" y="378" text-anchor="middle">6×</text>
+  <text class="t ax" x="412.8" y="378" text-anchor="middle">8×</text>
+  <text class="t ax" x="503.6" y="378" text-anchor="middle">10×</text>
+  <text class="t cap" x="628" y="394" text-anchor="end">成本倍数（最贵 ÷ 最便宜）</text>
+  <text class="t ax" x="82" y="348" text-anchor="end">1.0</text>
+  <text class="t ax" x="82" y="292" text-anchor="end">1.5</text>
+  <text class="t ax" x="82" y="217" text-anchor="end">2.0</text>
+  <text class="t ax" x="82" y="142" text-anchor="end">2.5</text>
+  <text class="t cap" x="90" y="92">分数倍数</text>
+
+  <circle cx="159.7" cy="283.5" r="4.5" fill="#6f7480"/>
+  <path d="M 166 281 L 199 278" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nm" x="203" y="270">Artificial Analysis</text>
+  <text class="t vl" x="203" y="282">13 款 · GLM-5.3-Flash · 2.38× / 1.40×</text>
+
+  <circle cx="179.8" cy="332.5" r="5.5" fill="#23262e"/>
+  <path d="M 186 330 L 199 322" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nmk" x="203" y="310">MiniMax Code 报告</text>
+  <text class="t vl" x="203" y="322">8 款 · 230 题 · 2.78× / 1.08×</text>
+
+  <circle cx="146.5" cy="341.6" r="4.5" fill="#6f7480"/>
+  <path d="M 152 342 L 199 345" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nm" x="203" y="344">AWS Strands</text>
+  <text class="t vl" x="203" y="356">6 款 · 94,000 次试跑 · 2.12×，准确率几乎持平</text>
+
+  <circle cx="337.3" cy="130.6" r="4.5" fill="#6f7480"/>
+  <text class="t nm" x="349" y="123">阿里 Open Code Review</text>
+  <text class="t vl" x="349" y="135">同模型 200 个 PR · 5.9× token / 2.4× 精确率</text>
+
+
+  <text class="t cap" x="424" y="212">LobeHub 那组 10.9× 未画入：</text>
+  <text class="t cap" x="424" y="228">含挑过的重试，作者自称不宜当排行榜</text>
+  <text class="t cap" x="36" y="424">四组实验互不相关，评测集与口径各异，绝对数不能横向比；能比的是每个点在自己坐标系里的位置</text>
+  <text class="t cap" x="36" y="440">全部点都在对角线右下方：壳带来的成本离散度，大于它带来的质量离散度。数据均为各家自测或官方口径</text>
+</svg>

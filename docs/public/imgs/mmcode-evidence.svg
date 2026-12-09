@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" role="img" aria-labelledby="mme-title mme-desc">
+  <title id="mme-title">三层效率里，只有 Token 层通过了报告自己设定的证据门槛</title>
+  <desc id="mme-desc">Token 效率有对照实验、预先注册的非劣效裕度和置信区间；注意力效率有对照实验，但时间由 45 点速率网格折算而非真人计时，也没有预注册裕度；杠杆效率既没有配对反事实估计，也没有真人测量，属于模型假设。报告第 8.2 节自己承认了这些边界。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .th { fill: #8b8f9a; font-size: 10.5px; }
+      .ly { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .lb { fill: #6f7480; font-size: 10px; }
+      .yn { fill: #23262e; font-size: 10.5px; }
+      .nn { fill: #a8acb5; font-size: 10.5px; }
+      .vd { font-size: 11px; font-weight: 700; }
+      .cap { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="380" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">过了门槛的只有第一层</text>
+  <text class="t sub" x="36" y="66">按报告第 8.2 节自己列出的局限逐项核对：哪些结论过了它自己设的门槛</text>
+
+  <line x1="36" y1="88" x2="644" y2="88" stroke="#d5d4cd" stroke-width="1"/>
+  <text class="t th" x="36" y="106">层级</text>
+  <text class="t th" x="250" y="106" text-anchor="middle">对照实验</text>
+  <text class="t th" x="370" y="106" text-anchor="middle">预注册裕度</text>
+  <text class="t th" x="490" y="106" text-anchor="middle">真人计时</text>
+  <text class="t th" x="600" y="106" text-anchor="middle">证据等级</text>
+  <line x1="36" y1="114" x2="644" y2="114" stroke="#e3e4e7" stroke-width="1"/>
+
+  <text class="t ly" x="36" y="146">Token 效率</text>
+  <text class="t lb" x="36" y="162">工具搜索 · PTC · 前缀冻结</text>
+  <circle cx="250" cy="148" r="5" fill="#23262e"/>
+  <text class="t yn" x="250" y="170" text-anchor="middle">5 轮重复</text>
+  <circle cx="370" cy="148" r="5" fill="#23262e"/>
+  <text class="t yn" x="370" y="170" text-anchor="middle">−5 pt / −3 pt</text>
+  <circle cx="490" cy="148" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="490" y="170" text-anchor="middle">不适用</text>
+  <text class="t vd" x="600" y="152" text-anchor="middle" fill="#23262e">可复现</text>
+
+  <line x1="36" y1="188" x2="644" y2="188" stroke="#e9e8e3" stroke-width="1"/>
+
+  <text class="t ly" x="36" y="220">注意力效率</text>
+  <text class="t lb" x="36" y="236">协调器 · 非阻塞 · 自检</text>
+  <circle cx="250" cy="222" r="5" fill="#23262e"/>
+  <text class="t yn" x="250" y="244" text-anchor="middle">8 组 × 24 题</text>
+  <circle cx="370" cy="222" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="370" y="244" text-anchor="middle">事后区间</text>
+  <circle cx="490" cy="222" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="490" y="244" text-anchor="middle">45 点网格折算</text>
+  <text class="t vd" x="600" y="226" text-anchor="middle" fill="#6f7480">待验证</text>
+
+  <line x1="36" y1="262" x2="644" y2="262" stroke="#e9e8e3" stroke-width="1"/>
+
+  <text class="t ly" x="36" y="294">杠杆效率</text>
+  <text class="t lb" x="36" y="310">技能 · 插件 · 轻应用</text>
+  <circle cx="250" cy="296" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="250" y="318" text-anchor="middle">未做反事实</text>
+  <circle cx="370" cy="296" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="370" y="318" text-anchor="middle">无</text>
+  <circle cx="490" cy="296" r="5" fill="none" stroke="#c9cbd1" stroke-width="1"/>
+  <text class="t nn" x="490" y="318" text-anchor="middle">无</text>
+  <text class="t vd" x="600" y="300" text-anchor="middle" fill="#a8acb5">模型假设</text>
+
+  <line x1="36" y1="336" x2="644" y2="336" stroke="#d5d4cd" stroke-width="1"/>
+  <text class="t cap" x="36" y="356">实心为「有且达门槛」，空心为「没有或未达」。判定依据是报告 2.4 节的发布质量门禁，不是本文的标准</text>
+  <text class="t cap" x="36" y="372">传播时被折叠的正是这张表：三层框架没错，但「三层都验证过」是读者自己补上去的</text>
+</svg>
