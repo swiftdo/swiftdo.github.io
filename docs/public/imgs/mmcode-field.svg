@@ -17,7 +17,7 @@
   </defs>
   <rect x="0" y="0" width="680" height="452" fill="#f7f7f5"/>
   <text class="serif hd" x="36" y="44">成本差，永远比分数差大</text>
-  <text class="t sub" x="36" y="66">同一个模型换一层壳之后：最贵 ÷ 最便宜（横轴）vs 最高分 ÷ 最低分（纵轴）</text>
+  <text class="t sub" x="36" y="66">同一个模型换一层框架之后：最贵 ÷ 最便宜（横轴）vs 最高分 ÷ 最低分（纵轴）</text>
 
   <rect x="140.5" y="100" width="50.5" height="260" fill="#efeeea"/>
 
@@ -74,5 +74,5 @@
   <text class="t cap" x="424" y="212">LobeHub 那组 10.9× 未画入：</text>
   <text class="t cap" x="424" y="228">含挑过的重试，作者自称不宜当排行榜</text>
   <text class="t cap" x="36" y="424">四组实验互不相关，评测集与口径各异，绝对数不能横向比；能比的是每个点在自己坐标系里的位置</text>
-  <text class="t cap" x="36" y="440">全部点都在对角线右下方：壳带来的成本离散度，大于它带来的质量离散度。数据均为各家自测或官方口径</text>
+  <text class="t cap" x="36" y="440">全部点都在对角线右下方：框架带来的成本离散度，大于它带来的质量离散度。数据均为各家自测或官方口径</text>
 </svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="mmt-title mmt-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 346" width="680" height="346" role="img" aria-labelledby="mmt-title mmt-desc">
   <title id="mmt-title">四个月里四个「第一」：每次的领先幅度都小于评测噪声</title>
   <desc id="mmt-desc">四个团队先后宣称自己的 harness 拿到第一或接近第一：9 月 18 日 MiniMax Code 搭配 Kimi K3 在 FrontierHarness 过 23/30；同期 LobeHub 自我改写后过 21/30、称 13 款里第一；Pydantic 的 Pax 在 SWE81 上 58.5 分、比 OpenCode 高 0.3 分并自称只是略胜；12 月 8 日 MiniMax Code 搭配 M4 得分 57.59，比 Claude Code 低 0.59 分。三次差距都在 0.6 分以内。</desc>
   <defs>
@@ -16,9 +16,9 @@
       .k { fill: #23262e; font-size: 11px; font-weight: 700; }
     </style>
   </defs>
-  <rect x="0" y="0" width="680" height="420" fill="#f7f7f5"/>
+  <rect x="0" y="0" width="680" height="346" fill="#f7f7f5"/>
   <text class="serif hd" x="36" y="44">四次宣称，两次给了分差</text>
-  <text class="t sub" x="36" y="66">2026 年 9 月至 12 月，四次「我的壳更好」的宣称，每一次的领先都小于评测噪声</text>
+  <text class="t sub" x="36" y="66">2026 年 9 月至 12 月，四次「我的框架更好」的宣称，每一次的领先都小于评测噪声</text>
 
   <line x1="36" y1="252" x2="644" y2="252" stroke="#d5d4cd" stroke-width="1"/>
   <path d="M 644 252 l -6 -3.5 v 7 z" fill="#d5d4cd"/>
@@ -65,7 +65,4 @@
   <text class="t cap" x="96" y="300">只有两次给出与对照的分差（0.59 / 0.30）；两次用同一个底座 Kimi K3；四次全是自家跑自家评测</text>
   <text class="t cap" x="96" y="318">唯一相对中立的是 Artificial Analysis：13 款 harness、第三方、持续更新，但它也只测成本与分数，不测你的任务</text>
 
-  <line x1="36" y1="338" x2="644" y2="338" stroke="#e3e4e7" stroke-width="1"/>
-  <text class="t cap" x="36" y="360">这四张卡片说明的不是「谁在撒谎」，而是：在 2026 年底，harness 之间的质量差异已经落在评测本身的误差带里</text>
-  <text class="t cap" x="36" y="378">当差距小于噪声，「第一」就变成了一个修辞问题——而成本不是修辞，它每个月都会出现在账单上</text>
-</svg>
+  </svg>
