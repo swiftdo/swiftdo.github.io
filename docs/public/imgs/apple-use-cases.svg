@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 396" width="680" height="396" role="img" aria-labelledby="auCaseT auCaseD">
+  <title id="auCaseT">同一份结账页在装与不装 skill 时的六项差别</title>
+  <desc id="auCaseD">同一份咖啡店结账页 mockup，同一个提示词，两个干净目录各跑一次。不带 skill 输出一千七百六十三词，给一份清单；带 skill 输出两千八百一十四词，十六条修复，每条带严重度和工量。带 skill 的每条都引到具体文件和小节，触控区说法也从「四十四点最小」纠正为「二十八点最小、四十四点默认」。成本从零点三七美元涨到零点六九美元，耗时从七十秒涨到一百零七秒。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9.5px; letter-spacing: 1px; }
+      .row { fill: #52565f; font-size: 10.5px; }
+      .v1 { fill: #8b8f9a; font-size: 11px; }
+      .v2 { fill: #23262e; font-size: 11px; font-weight: 700; }
+      .good { fill: #43617f; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="396" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">同一份结账页，同一个模型，跑两遍</text>
+  <text class="t sub" x="32" y="68">提示词一字不差，只有目录里多装了一个 skill</text>
+
+  <line x1="32" y1="90" x2="648" y2="90" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="32" y="110">看什么</text>
+  <text class="t lab" x="236" y="110">不带 skill</text>
+  <text class="t lab" x="448" y="110">带 skill</text>
+
+  <line x1="32" y1="122" x2="648" y2="122" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="148">输出长度</text>
+  <text class="t v1" x="236" y="148">1,763 词</text>
+  <text class="t v2" x="448" y="148">2,814 词</text>
+
+  <line x1="32" y1="162" x2="648" y2="162" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="188">修复清单</text>
+  <text class="t v1" x="236" y="188">一份清单</text>
+  <text class="t v2" x="448" y="188">16 条，带严重度与工量</text>
+
+  <line x1="32" y1="202" x2="648" y2="202" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="228">出处</text>
+  <text class="t v1" x="236" y="228">没有</text>
+  <text class="t good" x="448" y="228">每条带 file.md › Heading</text>
+
+  <line x1="32" y1="242" x2="648" y2="242" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="268">触控区</text>
+  <text class="t v1" x="236" y="268">说 44 点最小</text>
+  <text class="t good" x="448" y="268">28 点最小，44 点默认</text>
+
+  <line x1="32" y1="282" x2="648" y2="282" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="308">单次成本</text>
+  <text class="t v1" x="236" y="308">$0.37</text>
+  <text class="t v2" x="448" y="308">$0.69</text>
+
+  <line x1="32" y1="322" x2="648" y2="322" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t row" x="32" y="348">耗时</text>
+  <text class="t v1" x="236" y="348">70 秒</text>
+  <text class="t v2" x="448" y="348">107 秒</text>
+
+  <line x1="32" y1="362" x2="648" y2="362" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t sub" x="32" y="382">两边的核心问题几乎一样。差别在能不能拿去跟团队或审核辩护</text>
+</svg>

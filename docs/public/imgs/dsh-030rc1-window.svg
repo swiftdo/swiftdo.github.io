@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" role="img" aria-labelledby="w1t w1d">
+  <title id="w1t">24 天里 7 个版本，提交只落在最后 22 小时</title>
+  <desc id="w1d">一条共用时间轴，从 11 月 18 日的 0.2.2-rc.5 到 12 月 12 日的 0.3.0-rc.1，共 7 个版本。浅色带子是本版更新日志的覆盖区间，147 条，长 24 天；深色带子是 alpha.1 之后的实际提交，21 个，只占右端 22 小时。两条带子按同一比例画，长度比约 26 比 1。中间 5 个版本没发 rc，内容被重列进这份日志。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .an { fill: #6f7480; font-size: 10.5px; }
+      .note { fill: #52565f; font-size: 11px; }
+      .in { fill: #3d6b55; font-size: 12px; }
+      .dm { fill: #2f7d5b; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="300" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">24 天里 7 个版本，提交只落在最后 22 小时</text>
+  <text class="t sub" x="32" y="68">0.3.0-rc.1 的更新日志，覆盖 0.2.2-rc.5 以来的全部变更</text>
+
+  <!-- 时间轴 -->
+  <line x1="56" y1="132" x2="640" y2="132" stroke="#dcd9d1" stroke-width="1"/>
+  <g stroke="#dcd9d1" stroke-width="1">
+    <line x1="56" y1="132" x2="56" y2="137"/>
+    <line x1="153" y1="132" x2="153" y2="137"/>
+    <line x1="299" y1="132" x2="299" y2="137"/>
+    <line x1="486" y1="132" x2="486" y2="137"/>
+    <line x1="616" y1="132" x2="616" y2="137"/>
+    <line x1="640" y1="132" x2="640" y2="137"/>
+  </g>
+  <text class="t an" x="56" y="120">11/18</text>
+  <text class="t an" x="153" y="120" text-anchor="middle">11/22</text>
+  <text class="t an" x="299" y="120" text-anchor="middle">11/28</text>
+  <text class="t an" x="486" y="120" text-anchor="middle">12/05</text>
+  <text class="t an" x="640" y="120" text-anchor="end">12/11 · 12/12</text>
+
+  <g>
+    <circle cx="56" cy="132" r="3.4" fill="#b9bdc6"/>
+    <circle cx="147" cy="132" r="3.4" fill="#9aa89f"/>
+    <circle cx="159" cy="132" r="3.4" fill="#9aa89f"/>
+    <circle cx="299" cy="132" r="3.4" fill="#9aa89f"/>
+    <circle cx="486" cy="132" r="3.4" fill="#9aa89f"/>
+    <circle cx="616" cy="132" r="4.6" fill="none" stroke="#2f7d5b" stroke-width="1.5"/>
+  </g>
+  <circle cx="640" cy="132" r="4.6" fill="#2f7d5b"/>
+
+  <!-- 日志，按真实时间比例 -->
+  <rect x="56" y="152" width="584" height="26" fill="#e6efe9"/>
+  <text class="t in" x="70" y="169">147 条 · 覆盖 24 天、7 个版本</text>
+
+  <!-- 提交，同一比例，只有 22 小时 -->
+  <rect x="618" y="194" width="22" height="26" fill="#2f7d5b"/>
+  <line x1="612" y1="207" x2="560" y2="207" stroke="#a9c6b6" stroke-width="1" stroke-dasharray="2 3"/>
+  <text class="t dm" x="554" y="211" text-anchor="end">21 个提交 · 22 小时</text>
+
+  <line x1="32" y1="242" x2="648" y2="242" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="262">中间的 0.2.3-alpha.1 到 0.3.0-alpha.1 五个版本没发 rc，内容全被重列进这份日志。</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 348" width="680" height="348" role="img" aria-labelledby="m1t m1d">
+  <title id="m1t">聊天模式与标准模式，差在四条边界</title>
+  <desc id="m1d">左列是聊天模式：能接着聊、可展开看思考与搜索记录，但不读写工作区文件、不运行命令。右列是标准模式：四条能力全开。两列之间是一次不可逆的选择，发生在导入会话的第一条消息之前。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .pt { fill: #23262e; font-size: 14px; font-weight: 700; }
+      .k { fill: #6f7480; font-size: 10.5px; }
+      .v { fill: #23262e; font-size: 11px; }
+      .note { fill: #52565f; font-size: 10.5px; }
+      .warn { fill: #23262e; font-size: 12px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="348" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">聊天模式与标准模式，差在四条边界</text>
+  <text class="t sub" x="32" y="68">导入的会话，模式在第一条消息发出前选一次</text>
+
+  <!-- 左面板 -->
+  <rect x="32" y="90" width="298" height="184" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="48" y="112">01 · 贴着官网</text>
+  <text class="t pt" x="48" y="134">聊天模式</text>
+  <line x1="32" y1="148" x2="330" y2="148" stroke="#e3e1db" stroke-width="1"/>
+
+  <text class="t k" x="48" y="174">对话</text>
+  <circle cx="112" cy="170" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="126" y="174">接着聊，保留原标题与时间</text>
+
+  <text class="t k" x="48" y="202">文件</text>
+  <circle cx="112" cy="198" r="6" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <path d="M109 195 l6 6 M115 195 l-6 6" stroke="#a8adb8" stroke-width="1.2"/>
+  <text class="t v" x="126" y="202" fill="#8b8f9a">不读写工作区</text>
+
+  <text class="t k" x="48" y="230">命令</text>
+  <circle cx="112" cy="226" r="6" fill="#ffffff" stroke="#c9ccd3" stroke-width="1"/>
+  <path d="M109 223 l6 6 M115 223 l-6 6" stroke="#a8adb8" stroke-width="1.2"/>
+  <text class="t v" x="126" y="230" fill="#8b8f9a">不运行命令</text>
+
+  <text class="t k" x="48" y="258">思考</text>
+  <circle cx="112" cy="254" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="126" y="258">可展开看过程与搜索记录</text>
+
+  <!-- 右面板 -->
+  <rect x="350" y="90" width="298" height="184" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="366" y="112">02 · 让它动手</text>
+  <text class="t pt" x="366" y="134">标准模式</text>
+  <line x1="350" y1="148" x2="648" y2="148" stroke="#e3e1db" stroke-width="1"/>
+
+  <text class="t k" x="366" y="174">对话</text>
+  <circle cx="430" cy="170" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="444" y="174">同样接着聊</text>
+
+  <text class="t k" x="366" y="202">文件</text>
+  <circle cx="430" cy="198" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="444" y="202">读写工作区文件</text>
+
+  <text class="t k" x="366" y="230">命令</text>
+  <circle cx="430" cy="226" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="444" y="230">运行命令与代码</text>
+
+  <text class="t k" x="366" y="258">思考</text>
+  <circle cx="430" cy="254" r="6" fill="#e6efe9" stroke="#2f7d5b" stroke-width="1"/>
+  <text class="t v" x="444" y="258">同样可展开</text>
+
+  <!-- 中间不可逆标记 -->
+  <line x1="340" y1="120" x2="340" y2="246" stroke="#b9bdc6" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="340" cy="184" r="9" fill="#f7f7f5" stroke="#b4543c" stroke-width="1.3"/>
+  <path d="M337 181 h6 M340 178 v6" stroke="#b4543c" stroke-width="1.3"/>
+
+  <!-- 底部 -->
+  <line x1="32" y1="292" x2="648" y2="292" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t warn" x="32" y="312">第一条消息发出后，模式不能再改。</text>
+  <text class="t note" x="32" y="332">导入上限：默认最近更新的 1000 个对话，一次性，不增量；同一段对话再导一次会重复出现。</text>
+</svg>

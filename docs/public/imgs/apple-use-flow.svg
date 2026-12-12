@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 436" width="680" height="436" role="img" aria-labelledby="auFlowT auFlowD">
+  <title id="auFlowT">使用 apple-design-skill 的四步</title>
+  <desc id="auFlowD">四步：第一步装，用 npx skills add 一行命令，装完先跑 pull-hig 更新快照；第二步唤，在提示词里写 use the apple-design skill，并说明平台、框架和想要的产物；第三步给材料，截图、源码、一句产品上下文三样一起给；第四步核报告，只收带 file.md 与小节名的条目，再抽两条回原文核对。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .num { font-family: Georgia, serif; fill: #43617f; font-size: 15px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .cmd { fill: #33363e; font-size: 10px; }
+      .note { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="436" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">四步，每步一句话</text>
+  <text class="t sub" x="32" y="68">前三步决定它能不能拿到数字，第四步决定你敢不敢照着改</text>
+
+  <!-- 01 -->
+  <rect x="32" y="90" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="122">01</text>
+  <text class="t name" x="80" y="118">装</text>
+  <text class="mono cmd" x="80" y="136">npx skills add dickwu/apple-design-skill</text>
+  <text class="t note" x="80" y="152">装完先跑 node scripts/pull-hig.mjs，仓库里的快照是 10 月 28 日的</text>
+
+  <!-- 02 -->
+  <rect x="32" y="174" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="206">02</text>
+  <text class="t name" x="80" y="202">唤</text>
+  <text class="mono cmd" x="80" y="220">use the apple-design skill</text>
+  <text class="t note" x="80" y="236">有的环境自己认得，有的不认。写上更稳，后面补平台与框架</text>
+
+  <!-- 03 -->
+  <rect x="32" y="258" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="290">03</text>
+  <text class="t name" x="80" y="286">给材料</text>
+  <text class="mono cmd" x="80" y="304">截图 + 源码 + 一句产品上下文</text>
+  <text class="t note" x="80" y="320">只给截图，它只能评布局和文案，对比度算不出来</text>
+
+  <!-- 04 -->
+  <rect x="32" y="342" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="374">04</text>
+  <text class="t name" x="80" y="370">核报告</text>
+  <text class="mono cmd" x="80" y="388">只收带 file.md › Heading 的条目</text>
+  <text class="t note" x="80" y="404">再抽两条回原文 grep。没出处的当参考意见看</text>
+</svg>

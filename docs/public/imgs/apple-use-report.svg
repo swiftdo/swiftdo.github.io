@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" width="680" height="428" role="img" aria-labelledby="auReportT auReportD">
+  <title id="auReportT">三条实测报告里的硬伤与它们的出处</title>
+  <desc id="auReportD">三条 Critical 级别的发现。第一条是设置页每行只有 32 像素高，iOS 默认控件 44 乘 44 点、最小 28 乘 28 点，出处是无障碍与按钮两页，改法是整行做成按钮并设最小高度 44。第二条是次要文字 2.79 比 1，要求 4.5 比 1，出处是无障碍页的视觉一节，改法是把灰字换成 6E6E73，得到 5.07 比 1。第三条是自绘标签栏压住 Home 指示条，出处是布局页的安全区一节，改法是换成系统标签视图或加安全区内边距。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9px; letter-spacing: 1px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .body { fill: #52565f; font-size: 10.5px; }
+      .cite { fill: #43617f; font-size: 9.5px; }
+      .fix { fill: #33363e; font-size: 9.5px; }
+      .tag { fill: #a8543f; font-size: 9px; font-weight: 700; letter-spacing: .5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="428" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">三条硬伤，每条都落到文件名和行号</text>
+  <text class="t sub" x="32" y="68">同一页设置界面，第一遍只说出「行高偏紧」，第二遍给出了这些</text>
+
+  <!-- card 1 -->
+  <rect x="32" y="86" width="616" height="98" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t tag" x="48" y="106">CRITICAL</text>
+  <text class="t name" x="112" y="106">每一行都矮了 12 像素</text>
+  <text class="t lab" x="48" y="126">WHAT</text>
+  <text class="t body" x="96" y="126">行高 32 像素，chevron 只有 9 像素宽</text>
+  <text class="t lab" x="48" y="144">WHY</text>
+  <text class="t mono cite" x="96" y="144">accessibility.md › Mobility：默认 44×44，最小 28×28</text>
+  <text class="t lab" x="48" y="162">FIX</text>
+  <text class="t mono fix" x="96" y="162">整行改成 Button，.frame(minHeight: 44)，开关换系统 Toggle</text>
+
+  <!-- card 2 -->
+  <rect x="32" y="196" width="616" height="98" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t tag" x="48" y="216">CRITICAL</text>
+  <text class="t name" x="112" y="216">次要文字 2.79:1</text>
+  <text class="t lab" x="48" y="236">WHAT</text>
+  <text class="t body" x="96" y="236">#9A9AA2 压白底，要求 4.5:1；页头渐变上的白字只有 2.13:1</text>
+  <text class="t lab" x="48" y="254">WHY</text>
+  <text class="t mono cite" x="96" y="254">accessibility.md › Vision：正文对比度下限 4.5:1</text>
+  <text class="t lab" x="48" y="272">FIX</text>
+  <text class="t mono fix" x="96" y="272">换成 #6E6E73，白底 5.07:1，分组底 4.54:1</text>
+
+  <!-- card 3 -->
+  <rect x="32" y="306" width="616" height="98" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t tag" x="48" y="326">CRITICAL</text>
+  <text class="t name" x="112" y="326">自绘标签栏压住 Home 指示条</text>
+  <text class="t lab" x="48" y="346">WHAT</text>
+  <text class="t body" x="96" y="346">写死 bottom: 0、高 56 像素，系统横条画在 6 像素处，盖掉「Usage」下半截</text>
+  <text class="t lab" x="48" y="364">WHY</text>
+  <text class="t mono cite" x="96" y="364">layout.md › Guides and safe areas：内容要避开安全区</text>
+  <text class="t lab" x="48" y="382">FIX</text>
+  <text class="t mono fix" x="96" y="382">换 TabView；坚持自绘就加 safeAreaInset(edge: .bottom)</text>
+
+  <text class="t body" x="32" y="420" fill="#6f7480">13 条发现，27 处引用逐条回原文核对，零处编造</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="auPromptT auPromptD">
+  <title id="auPromptT">两种提示词拿到的两种结果</title>
+  <desc id="auPromptD">左边只写一句「帮我看看这个页面有什么问题」，拿回八条，都是放哪都成立的话，没有阈值也没有出处，它自己还写了一句给不出数字。右边写明点名、平台与框架、材料位置、每条要带出处，同一屏拿回十三条，二十七处引用逐条可核，零处编造。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9.5px; letter-spacing: 1px; }
+      .card { fill: #ffffff; stroke: #dcdde2; stroke-width: 1; }
+      .box { fill: #fbfbf9; stroke: #e2e3e7; stroke-width: 1; }
+      .code { fill: #33363e; font-size: 9px; }
+      .big { font-family: Georgia, serif; fill: #43617f; font-size: 26px; font-weight: 700; }
+      .bigq { font-family: Georgia, serif; fill: #a8acb6; font-size: 26px; font-weight: 700; }
+      .unit { fill: #8b8f9a; font-size: 11px; }
+      .item { fill: #52565f; font-size: 10.5px; }
+      .dim { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="400" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">同一屏，两种问法</text>
+  <text class="t sub" x="32" y="68">左边那句谁都会打，右边那句多花二十秒</text>
+
+  <!-- 左 -->
+  <rect class="card" x="32" y="88" width="296" height="284" rx="5"/>
+  <text class="t lab" x="48" y="112">只说一句</text>
+  <rect class="box" x="48" y="122" width="264" height="44" rx="4"/>
+  <text class="mono code" x="58" y="140">帮我看看这个页面</text>
+  <text class="mono code" x="58" y="156">有什么问题</text>
+
+  <line x1="48" y1="182" x2="312" y2="182" stroke="#ececed" stroke-width="1"/>
+
+  <text class="t lab" x="48" y="204">拿回来</text>
+  <text class="bigq" x="48" y="240">8</text>
+  <text class="t unit" x="76" y="240">条</text>
+  <text class="t item" x="48" y="266">· 紫色渐变像模板</text>
+  <text class="t item" x="48" y="286">· 灰字读着吃力</text>
+  <text class="t item" x="48" y="306">· 建议优化层级</text>
+  <text class="t dim" x="48" y="334">它自己写：这一行该多高、</text>
+  <text class="t dim" x="48" y="350">对比度差多少，给不出数字</text>
+
+  <!-- 右 -->
+  <rect class="card" x="352" y="88" width="296" height="284" rx="5"/>
+  <text class="t lab" x="368" y="112">点名 + 平台 + 材料 + 验收</text>
+  <rect class="box" x="368" y="122" width="264" height="98" rx="4"/>
+  <text class="mono code" x="378" y="140">用 apple-design 审这屏。</text>
+  <text class="mono code" x="378" y="156">平台 iOS，框架 Flutter。</text>
+  <text class="mono code" x="378" y="172">截图 shots/home.png，</text>
+  <text class="mono code" x="378" y="188">源码 lib/screens/home.dart。</text>
+  <text class="mono code" x="378" y="204">每条给 file.md › Heading。</text>
+
+  <line x1="368" y1="236" x2="632" y2="236" stroke="#ececed" stroke-width="1"/>
+
+  <text class="t lab" x="368" y="258">拿回来</text>
+  <text class="big" x="368" y="294">13</text>
+  <text class="t unit" x="398" y="294">条</text>
+  <text class="t item" x="368" y="320">· 27 处引用逐条可核</text>
+  <text class="t item" x="368" y="340">· 0 处编造</text>
+  <text class="t item" x="368" y="360">· 每条落到 Flutter 的改法</text>
+</svg>

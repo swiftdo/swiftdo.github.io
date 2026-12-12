@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 404" width="680" height="404" role="img" aria-labelledby="c1t c1d">
+  <title id="c1t">升级前按这张表核一遍</title>
+  <desc id="c1d">左列五种坏法会让插件装完直接加载失败：agent-loop 的工厂方法与 agents 配置、Session.create、工具执行器、四个前端插件包、被移除的 client-ui-rewind。右列六种能加载但结果不对：错误码、list_agents 返回结构、document_ 命名、apply_patch、Python PTC、deepseekAuth。日志里明写按升级指南适配的有 7 条，按代码核至少 11 处。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 10px; letter-spacing: 1px; }
+      .h1 { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .h2 { fill: #b4543c; font-size: 12.5px; font-weight: 700; }
+      .i { fill: #52565f; font-size: 11px; }
+      .cd { fill: #23262e; font-size: 10.5px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="404" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">升级前按这张表核一遍</text>
+  <text class="t sub" x="32" y="68">0.3.0 的破坏性变更，按坏法分两列</text>
+
+  <!-- 左列 -->
+  <line x1="32" y1="96" x2="330" y2="96" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="32" y="88">A · 装完加载失败</text>
+  <text class="t h1" x="32" y="120">一眼能看见</text>
+
+  <circle cx="38" cy="146" r="2.6" fill="#b9bdc6"/>
+  <text class="t i" x="50" y="150"><tspan class="cd">agent-loop</tspan> 工厂方法与 <tspan class="cd">agents:</tspan></text>
+
+  <circle cx="38" cy="180" r="2.6" fill="#b9bdc6"/>
+  <text class="t i" x="50" y="184"><tspan class="cd">Session.create</tspan> 与旧构造器</text>
+
+  <circle cx="38" cy="214" r="2.6" fill="#b9bdc6"/>
+  <text class="t i" x="50" y="218">工具执行器改 Native / PTC 注册表</text>
+
+  <circle cx="38" cy="248" r="2.6" fill="#b9bdc6"/>
+  <text class="t i" x="50" y="252">前端包 ui-slots、ui-primitives、dockkit</text>
+
+  <circle cx="38" cy="282" r="2.6" fill="#b9bdc6"/>
+  <text class="t i" x="50" y="286"><tspan class="cd">dsh-client-ui-rewind</tspan> 已移除</text>
+  <text class="t i" x="50" y="300" fill="#b4543c">日志里没有这一条</text>
+
+  <!-- 右列 -->
+  <line x1="350" y1="96" x2="648" y2="96" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="350" y="88">B · 能加载，结果不对</text>
+  <text class="t h2" x="350" y="120">要过一阵才发现</text>
+
+  <circle cx="356" cy="146" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="150">工具错误码部分改名</text>
+
+  <circle cx="356" cy="180" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="184"><tspan class="cd">list_agents</tspan> 的成员进了 <tspan class="cd">agents</tspan> 字段</text>
+
+  <circle cx="356" cy="214" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="218">Office 工具改名 <tspan class="cd">document_*</tspan>，旧命令要迁</text>
+
+  <circle cx="356" cy="248" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="252">文件编辑切到 <tspan class="cd">apply_patch</tspan></text>
+
+  <circle cx="356" cy="282" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="286">Python PTC 移除，Node PTC 改持久 REPL</text>
+
+  <circle cx="356" cy="316" r="2.6" fill="#d8b0a4"/>
+  <text class="t i" x="368" y="320">密钥、搜索、抓取统一走 <tspan class="cd">ctx.deepseekAuth</tspan></text>
+
+  <line x1="32" y1="340" x2="648" y2="340" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="360">右列不会报错，错会直接落进会话和文件里，所以更值得先搜一遍代码。</text>
+  <text class="t note" x="32" y="382">日志里明写「按升级指南适配」的 7 条，按代码核至少 11 处。仓库里有 <tspan class="cd">dsh-upgrade-plugin</tspan> 技能，专修左列。</text>
+</svg>

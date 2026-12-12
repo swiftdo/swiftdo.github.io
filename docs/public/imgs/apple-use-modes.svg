@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" role="img" aria-labelledby="auModeT auModeD">
+  <title id="auModeT">六个专项模式的路由关系</title>
+  <desc id="auModeD">六个专项：说代码审计，它打开 code-audit.md，把问题标到 path 与行号；说 Apple Pay，打开 apple-pay.md 与 buttons.md，判 App Store 审核 4.9 的拒审风险；说 iPhone Duo，打开折叠屏那页，逐个过四个姿态；说 Liquid Glass，打开材质两页，判有没有用在内容层；说跨平台，打开 cross-platform.md，把 Apple 的组件名换成你框架里的；说应用图标，打开 app-icons.md，看分层与明暗变体。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lab { fill: #8b8f9a; font-size: 9.5px; letter-spacing: 1px; }
+      .ask { fill: #23262e; font-size: 11.5px; font-weight: 700; }
+      .file { fill: #43617f; font-size: 9.5px; }
+      .what { fill: #52565f; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="470" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">按症状挂号，它自己去翻对应的页</text>
+  <text class="t sub" x="32" y="68">不用记文件名。说清你要查什么，它按 SKILL.md 的路由表去取</text>
+
+  <line x1="32" y1="88" x2="648" y2="88" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t lab" x="32" y="106">你说</text>
+  <text class="t lab" x="212" y="106">它先打开</text>
+  <text class="t lab" x="460" y="106">判什么</text>
+
+  <!-- 1 -->
+  <line x1="32" y1="118" x2="648" y2="118" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="144">代码审计</text>
+  <text class="t what" x="32" y="160">给的是仓库，不是截图</text>
+  <text class="mono file" x="212" y="144">code-audit.md</text>
+  <text class="t what" x="212" y="160">+ apple-pay · buttons</text>
+  <text class="t what" x="460" y="144">每处标 path:line</text>
+  <text class="t what" x="460" y="160">和违反的指南</text>
+
+  <!-- 2 -->
+  <line x1="32" y1="176" x2="648" y2="176" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="202">Apple Pay</text>
+  <text class="t what" x="32" y="218">结账流程</text>
+  <text class="mono file" x="212" y="202">apple-pay.md · buttons.md</text>
+  <text class="t what" x="212" y="218">+ code-audit.md</text>
+  <text class="t what" x="460" y="202">4.9 拒审风险</text>
+  <text class="t what" x="460" y="218">非官方按钮即 Critical</text>
+
+  <!-- 3 -->
+  <line x1="32" y1="234" x2="648" y2="234" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="260">iPhone Duo</text>
+  <text class="t what" x="32" y="276">折叠屏适配</text>
+  <text class="mono file" x="212" y="260">designing-for-iphone-duo.md</text>
+  <text class="t what" x="212" y="276">+ split-views · toolbars</text>
+  <text class="t what" x="460" y="260">外屏、内屏、半折、分屏</text>
+  <text class="t what" x="460" y="276">写死宽度和自绘栏</text>
+
+  <!-- 4 -->
+  <line x1="32" y1="292" x2="648" y2="292" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="318">Liquid Glass</text>
+  <text class="t what" x="32" y="334">玻璃、模糊、半透明</text>
+  <text class="mono file" x="212" y="318">liquid-glass.md · materials.md</text>
+  <text class="t what" x="212" y="334">+ color.md</text>
+  <text class="t what" x="460" y="318">材质有没有用在内容层</text>
+  <text class="t what" x="460" y="334">堆叠与过度着色</text>
+
+  <!-- 5 -->
+  <line x1="32" y1="350" x2="648" y2="350" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="376">跨平台</text>
+  <text class="t what" x="32" y="392">Flutter、RN、Tauri、Electron</text>
+  <text class="mono file" x="212" y="376">cross-platform.md</text>
+  <text class="t what" x="212" y="392">非原生项目默认加载</text>
+  <text class="t what" x="460" y="376">Tab Bar 换成什么组件</text>
+  <text class="t what" x="460" y="392">用你框架的词汇回答</text>
+
+  <!-- 6 -->
+  <line x1="32" y1="408" x2="648" y2="408" stroke="#e6e7ea" stroke-width="1"/>
+  <text class="t ask" x="32" y="434">应用图标</text>
+  <text class="t what" x="32" y="450">AppIcon 本身</text>
+  <text class="mono file" x="212" y="434">app-icons.md · icons.md</text>
+  <text class="t what" x="460" y="434">分层、边缘、居中</text>
+  <text class="t what" x="460" y="450">明暗与着色变体</text>
+
+  <line x1="32" y1="466" x2="648" y2="466" stroke="#dcdde2" stroke-width="1"/>
+</svg>
