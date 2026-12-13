@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="nis-t nis-d">
+  <title id="nis-t">把插件从平台通道切到 native interop 的八个步骤与各自检查点</title>
+  <desc id="nis-d">八步依次是：新建插件工程、写 Pigeon 定义、打开 useFfi 与 useJni、跑生成、改原生方法签名、注册并在 Dart 侧调用、修构建系统、验证是否真的走了 FFI 与 JNI。每步都给出产物与一个可观察的检查点，步骤顺序上先改定义与签名，最后才动构建和 release。</desc>
+  <style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+    .sub { fill: #6f7480; font-size: 12px; }
+    .nm { fill: #23262e; font-size: 12px; font-weight: 700; }
+    .no { fill: #c0492b; font-size: 11px; font-weight: 700; }
+    .dt { fill: #6f7480; font-size: 10px; }
+    .ck { fill: #c0492b; font-size: 10px; }
+    .note { fill: #6f7480; font-size: 10.5px; }
+  </style>
+
+  <rect x="0" y="0" width="680" height="430" fill="#f7f7f5"/>
+
+  <text class="t hd" x="32" y="44">八步，每步都有能看见的东西</text>
+  <text class="t sub" x="32" y="68">顺序别打乱：定义和签名在前，构建与 release 在后</text>
+
+  <!-- row 1 -->
+  <g>
+    <rect x="32" y="96" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="46" y="120">01</text>
+    <text class="t nm" x="72" y="120">建骨架</text>
+    <text class="t dt" x="46" y="146">flutter create</text>
+    <text class="t dt" x="46" y="162">--template=plugin</text>
+    <text class="t ck" x="46" y="186">flutter run 能起来</text>
+  </g>
+  <g>
+    <rect x="188" y="96" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="202" y="120">02</text>
+    <text class="t nm" x="228" y="120">写定义</text>
+    <text class="t dt" x="202" y="146">pigeons/messages.dart</text>
+    <text class="t dt" x="202" y="162">@HostApi + 数据类</text>
+    <text class="t ck" x="202" y="186">没有事件通道</text>
+  </g>
+  <g>
+    <rect x="344" y="96" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="358" y="120">03</text>
+    <text class="t nm" x="384" y="120">开开关</text>
+    <text class="t dt" x="358" y="146">useFfi: true</text>
+    <text class="t dt" x="358" y="162">useJni: true</text>
+    <text class="t ck" x="358" y="186">两边都打开</text>
+  </g>
+  <g>
+    <rect x="500" y="96" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="514" y="120">04</text>
+    <text class="t nm" x="540" y="120">跑生成</text>
+    <text class="t dt" x="514" y="146">messages.g.dart</text>
+    <text class="t dt" x="514" y="162">tool/pigeon/</text>
+    <text class="t ck" x="514" y="186">方法不再返回 Future</text>
+  </g>
+
+  <!-- row 2 -->
+  <g>
+    <rect x="32" y="224" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="46" y="248">05</text>
+    <text class="t nm" x="72" y="248">改签名</text>
+    <text class="t dt" x="46" y="274">Kotlin suspend</text>
+    <text class="t dt" x="46" y="290">Swift async throws</text>
+    <text class="t ck" x="46" y="314">原生侧编译通过</text>
+  </g>
+  <g>
+    <rect x="188" y="224" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="202" y="248">06</text>
+    <text class="t nm" x="228" y="248">注册与调用</text>
+    <text class="t dt" x="202" y="274">createWith</text>
+    <text class="t dt" x="202" y="290">NativeInteropApi</text>
+    <text class="t ck" x="202" y="314">release 启动不崩</text>
+  </g>
+  <g>
+    <rect x="344" y="224" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="358" y="248">07</text>
+    <text class="t nm" x="384" y="248">修构建</text>
+    <text class="t dt" x="358" y="274">podspec / SwiftPM</text>
+    <text class="t dt" x="358" y="290">pubspec 依赖</text>
+    <text class="t ck" x="358" y="314">三平台都能构建</text>
+  </g>
+  <g>
+    <rect x="500" y="224" width="146" height="104" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+    <text class="t no" x="514" y="248">08</text>
+    <text class="t nm" x="540" y="248">验证</text>
+    <text class="t dt" x="514" y="274">同步返回值</text>
+    <text class="t dt" x="514" y="290">后台 isolate 直调</text>
+    <text class="t ck" x="514" y="314">不报通道相关错误</text>
+  </g>
+
+  <text class="t note" x="32" y="376">第 4 步之前不要碰构建系统，第 7 步之前不要出 release 包。这两步顺序颠倒，排查量翻倍。</text>
+  <text class="t note" x="32" y="400">每一步都有可观察的检查点，跑不过就别往下走。</text>
+</svg>

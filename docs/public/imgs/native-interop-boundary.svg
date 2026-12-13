@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="nib-t nib-d">
+  <title id="nib-t">平台通道与直接调用在边界上的分工差异</title>
+  <desc id="nib-d">上半部分是 Platform Channel 的旧路径：Dart 侧编码、消息跨线程排队、原生侧解码，返回时反向再走一遍，接口只能是异步。下半部分是 FFIgen 与 JNIgen 的直接调用：一条线到原生，可同步、可传原生对象、可从后台 isolate 调用；代价是内存生命周期与线程亲和性由插件作者自己负责。Pigeon 的 native interop 模式试图把这层重新包起来，目前是预览。</desc>
+  <defs>
+    <marker id="nib-arw" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#8b8f9a"/>
+    </marker>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ln { fill: #23262e; font-size: 12px; font-weight: 700; }
+      .bx { fill: #23262e; font-size: 11px; }
+      .note { fill: #6f7480; font-size: 10.5px; }
+      .acc { fill: #c0492b; font-size: 11px; font-weight: 700; }
+      .accn { fill: #c0492b; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="420" fill="#f7f7f5"/>
+
+  <text class="t hd" x="32" y="44">一次调用，两种走法</text>
+  <text class="t sub" x="32" y="68">通道把边界托管给引擎，直接调用把边界交回插件</text>
+
+  <text class="t ln" x="32" y="100">Platform Channel</text>
+
+  <rect x="32" y="110" width="68" height="54" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="66" y="142" text-anchor="middle">Dart</text>
+
+  <rect x="116" y="110" width="72" height="54" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="152" y="142" text-anchor="middle">编码</text>
+
+  <rect x="204" y="110" width="116" height="54" fill="#f2ded8" stroke="#d9b3a8" stroke-width="1"/>
+  <text class="t bx" x="262" y="134" text-anchor="middle">消息队列</text>
+  <text class="t bx" x="262" y="151" text-anchor="middle">线程切换</text>
+
+  <rect x="336" y="110" width="72" height="54" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="372" y="142" text-anchor="middle">解码</text>
+
+  <rect x="424" y="110" width="112" height="54" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="480" y="142" text-anchor="middle">Kotlin / Swift</text>
+
+  <line x1="100" y1="137" x2="113" y2="137" stroke="#8b8f9a" stroke-width="1.4" marker-end="url(#nib-arw)"/>
+  <line x1="188" y1="137" x2="201" y2="137" stroke="#8b8f9a" stroke-width="1.4" marker-end="url(#nib-arw)"/>
+  <line x1="320" y1="137" x2="333" y2="137" stroke="#8b8f9a" stroke-width="1.4" marker-end="url(#nib-arw)"/>
+  <line x1="408" y1="137" x2="421" y2="137" stroke="#8b8f9a" stroke-width="1.4" marker-end="url(#nib-arw)"/>
+
+  <text class="t note" x="32" y="188">入参编码 → 跨线程排队 → 原生解码；结果再反向走一遍。接口只能是 async。</text>
+
+  <line x1="32" y1="206" x2="648" y2="206" stroke="#dcdde2" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <text class="t ln" x="32" y="238">FFIgen / JNIgen · 3.50 起 stable</text>
+
+  <rect x="32" y="248" width="68" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="66" y="281" text-anchor="middle">Dart</text>
+
+  <line x1="100" y1="276" x2="298" y2="276" stroke="#c0492b" stroke-width="1.8" marker-end="url(#nib-arw)"/>
+  <text class="t acc" x="200" y="266" text-anchor="middle">直接调用 · 可同步</text>
+
+  <rect x="302" y="248" width="140" height="56" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bx" x="372" y="281" text-anchor="middle">Kotlin / Swift / C</text>
+
+  <rect x="468" y="244" width="180" height="72" fill="#ffffff" stroke="#d9b3a8" stroke-width="1"/>
+  <text class="t accn" x="482" y="264">边界内新增的两件事</text>
+  <text class="t bx" x="482" y="286">内存生命周期</text>
+  <text class="t bx" x="482" y="304">线程亲和性</text>
+
+  <text class="t note" x="32" y="344">通道时代，编解码、跨线程和对象寿命都由引擎挡在边界之外。</text>
+  <text class="t note" x="32" y="368">直接调用省掉的是每一次的开销，接手的是每一次的责任。</text>
+  <text class="t note" x="32" y="392">验证时对照上排：Dart 调用还返回 Future、还要 await，就说明还在走上排。</text>
+</svg>
