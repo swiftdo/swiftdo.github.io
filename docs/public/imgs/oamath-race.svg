@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="oam-race-title oam-race-desc">
+  <title id="oam-race-title">二十二天里同一批猜想被交了两遍：11 月 20 日 Alpöge 与 Claude，12 月 12 日 OpenAI</title>
+  <desc id="oam-race-desc">11 月 20 日 Levent Alpöge 宣布与 Claude 找到黎曼猜想证明，11 月 21 日 Lean FRO 与 Mathlib 确认通过，11 月 25 日出现精简版；12 月 4 日克雷数学研究所发表声明，同日 OpenAI 交出六篇四维球面；12 月 7 日 Alpöge 只放 Lean 命题；12 月 11 日 OpenAI 十二篇落款；12 月 12 日发布，三点五小时后第三方验证页上线。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .dt { fill: #8b8f9a; font-size: 11px; font-variant-numeric: tabular-nums; }
+      .tt { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .ta { fill: #c0492b; font-size: 12.5px; font-weight: 700; }
+      .dd { fill: #6f7480; font-size: 10.5px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="420" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">二十二天，同一批猜想交了两遍</text>
+  <text class="t sub" x="36" y="66">日期是公告日，不是证明完成日。红色是 OpenAI 这边</text>
+
+  <line x1="104" y1="100" x2="104" y2="392" stroke="#d8d9dd" stroke-width="1"/>
+
+  <circle cx="104" cy="112" r="3.5" fill="#8b8f9a"/>
+  <text class="t dt" x="36" y="116">11-20</text>
+  <text class="t tt" x="124" y="116">Alpöge 与 Claude</text>
+  <text class="t dd" x="124" y="134">宣布黎曼猜想，Lean 代码 1737 万行</text>
+
+  <circle cx="104" cy="156" r="3.5" fill="#8b8f9a"/>
+  <text class="t dt" x="36" y="160">11-21</text>
+  <text class="t tt" x="124" y="160">Lean FRO 与 Mathlib</text>
+  <text class="t dd" x="124" y="178">联合确认形式化命题与证明通过验证</text>
+
+  <circle cx="104" cy="200" r="3.5" fill="#8b8f9a"/>
+  <text class="t dt" x="36" y="204">11-25</text>
+  <text class="t tt" x="124" y="204">精简版</text>
+  <text class="t dd" x="124" y="222">11.28 万行，comparator 判完用 2 小时 11 分</text>
+
+  <circle cx="104" cy="244" r="3.5" fill="#8b8f9a"/>
+  <text class="t dt" x="36" y="248">12-04</text>
+  <text class="t tt" x="124" y="248">克雷数学研究所声明</text>
+  <text class="t dd" x="124" y="266">同日 OpenAI 交出六篇四维球面</text>
+
+  <circle cx="104" cy="288" r="3.5" fill="#8b8f9a"/>
+  <text class="t dt" x="36" y="292">12-07</text>
+  <text class="t tt" x="124" y="292">Alpöge 转向 abc</text>
+  <text class="t dd" x="124" y="310">只放 Lean 命题，不放证明</text>
+
+  <circle cx="104" cy="332" r="3.5" fill="#c0492b"/>
+  <text class="t dt" x="36" y="336">12-11</text>
+  <text class="t ta" x="124" y="336">OpenAI 十二篇落款</text>
+  <text class="t dd" x="124" y="354">三族：超越数论 8 篇，丢番图 3 篇，Dedekind ζ 1 篇</text>
+
+  <circle cx="104" cy="376" r="3.5" fill="#c0492b"/>
+  <text class="t dt" x="36" y="380">12-12</text>
+  <text class="t ta" x="124" y="380">发布</text>
+  <text class="t dd" x="124" y="398">3.5 小时后第三方验证页上线</text>
+</svg>

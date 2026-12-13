@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img" aria-labelledby="oam-c-title oam-c-desc">
+  <title id="oam-c-title">两条黎曼猜想 Lean 证明的规模与核验耗时对比：行数差 87 倍，判定耗时差 566 倍</title>
+  <desc id="oam-c-desc">OpenAI 关于 Dedekind ζ 函数的证明共 199,784 行 Lean，编译 210 秒，comparator 判定 13 分钟，四款独立检查器全部接受。Levent Alpöge 与 Claude 的证明约 17,374,215 行，Lean 自带检查器单线程跑完一遍用了 48 小时 03 分，comparator 判定用了 122 小时 45 分。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ch { fill: #8b8f9a; font-size: 10px; }
+      .rh { fill: #23262e; font-size: 11px; font-weight: 700; }
+      .vl { fill: #23262e; font-size: 11.5px; }
+      .hl { fill: #c0492b; font-size: 11.5px; font-weight: 700; }
+      .ft { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="330" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">行数差 87 倍，判定差 566 倍</text>
+  <text class="t sub" x="36" y="66">同一个猜想、两个证明、同一款 comparator</text>
+
+  <text class="t ch" x="36" y="98">口径</text>
+  <text class="t ch" x="286" y="98">OpenAI · Dedekind ζ</text>
+  <text class="t ch" x="476" y="98">Alpöge · Claude</text>
+  <line x1="36" y1="110" x2="644" y2="110" stroke="#c9cbd1" stroke-width="1"/>
+
+  <text class="t rh" x="36" y="136">Lean 代码行数</text>
+  <text class="t vl" x="286" y="136">19.98 万</text>
+  <text class="t hl" x="476" y="136">1737 万</text>
+  <line x1="36" y1="156" x2="644" y2="156" stroke="#e2e3e6" stroke-width="1"/>
+
+  <text class="t rh" x="36" y="180">首轮核验</text>
+  <text class="t vl" x="286" y="176">编译 210 秒</text>
+  <text class="t vl" x="286" y="194">comparator 13 分钟</text>
+  <text class="t vl" x="476" y="176">检查器单线程</text>
+  <text class="t vl" x="476" y="194">48 小时 03 分</text>
+  <line x1="36" y1="212" x2="644" y2="212" stroke="#e2e3e6" stroke-width="1"/>
+
+  <text class="t rh" x="36" y="238">独立检查器</text>
+  <text class="t vl" x="286" y="238">四款全部接受</text>
+  <text class="t vl" x="476" y="233">nanoda 80 线程</text>
+  <text class="t vl" x="476" y="251">28 分钟</text>
+  <line x1="36" y1="262" x2="644" y2="262" stroke="#c9cbd1" stroke-width="1"/>
+
+  <text class="t ft" x="36" y="286">Alpöge 当天另有精简版 11.28 万行，comparator 判完用了 2 小时 11 分</text>
+  <text class="t ft" x="36" y="304">行数按各自验证页面的口径统计，两份页面计法不同</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" role="img" aria-labelledby="oam-r-title oam-r-desc">
+  <title id="oam-r-title">719 条顶线结果里 300 条有 Lean 证明，419 条没有；仓库首页另写 748 篇手稿</title>
+  <desc id="oam-r-desc">一条按 719 条顶线结果绘制的横条，前 41.7% 为 300 条已形式化，其余 419 条没有伴随的 Lean 证明。下方三个计数：748 篇手稿、379 个结果族、719 条顶线结果。42% 这个比例的分母是 719，与首页的 748 篇不是同一个计数对象。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .in { font-size: 11px; font-weight: 700; }
+      .num { fill: #23262e; font-family: Georgia, "Songti SC", serif; font-size: 26px; }
+      .lab { fill: #8b8f9a; font-size: 10px; }
+      .note { fill: #8b8f9a; font-size: 10px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="680" height="300" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">300 条有证明，419 条没有</text>
+  <text class="t sub" x="36" y="66">仓库首页写 748 篇手稿、379 个结果族；形式化比例用的是第三个数字</text>
+
+  <rect x="36" y="104" width="253.7" height="38" fill="#c0492b"/>
+  <rect x="289.7" y="104" width="354.3" height="38" fill="#dcdde1"/>
+  <text class="t in" x="52" y="128" fill="#ffffff">300 条有 Lean 证明</text>
+  <text class="t in" x="306" y="128" fill="#23262e">419 条没有</text>
+  <line x1="36" y1="152" x2="644" y2="152" stroke="#c9cbd1" stroke-width="1"/>
+
+  <text class="num" x="36" y="200">748</text>
+  <text class="t lab" x="36" y="218">篇手稿</text>
+  <text class="num" x="256" y="200">379</text>
+  <text class="t lab" x="256" y="218">个结果族</text>
+  <text class="num" x="476" y="200">719</text>
+  <text class="t lab" x="476" y="218">条顶线结果</text>
+
+  <line x1="36" y1="240" x2="644" y2="240" stroke="#e2e3e6" stroke-width="1"/>
+  <text class="t note" x="36" y="264">42% = 300 / 719。仓库没有说明 719 与 748 之间差在哪 29 篇</text>
+</svg>

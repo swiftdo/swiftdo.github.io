@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="oam-w-title oam-w-desc">
+  <title id="oam-w-title">一处反号如何带走三篇手稿：主论文的论证失效，两篇依赖它的构造同时作废</title>
+  <desc id="oam-w-desc">Weil 类在分裂八维阿贝尔簇上的代数性一文，稳定化迹的消去论证反了号，该论证失效，同时两篇依赖其构造的论文一起被撤。同日另有十四篇被修复，十三篇因所引论文改版而更新引用。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .bt { fill: #23262e; font-size: 11.5px; font-weight: 700; }
+      .bs { fill: #6f7480; font-size: 10px; }
+      .bad { fill: #c0492b; font-size: 10px; }
+      .ft { fill: #8b8f9a; font-size: 10.5px; }
+    </style>
+    <marker id="oam-ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#a8abb2"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="340" fill="#f7f7f5"/>
+  <text class="serif hd" x="36" y="44">一处反号，三篇下架</text>
+  <text class="t sub" x="36" y="66">2026 年 10 月 7 日，日志里唯一一次撤稿。撤的是三篇，坏在一处</text>
+
+  <rect x="36" y="112" width="240" height="96" fill="#fdfbfa" stroke="#c0492b" stroke-width="1"/>
+  <text class="t bt" x="50" y="140">Weil 类的代数性</text>
+  <text class="t bs" x="50" y="158">分裂八维阿贝尔簇</text>
+  <text class="t bad" x="50" y="182">稳定化迹的消去论证反了号</text>
+
+  <path d="M276,160 C322,160 342,128 384,128" fill="none" stroke="#a8abb2" stroke-width="1" marker-end="url(#oam-ar)"/>
+  <path d="M276,160 C322,160 342,224 384,224" fill="none" stroke="#a8abb2" stroke-width="1" marker-end="url(#oam-ar)"/>
+
+  <rect x="388" y="96" width="256" height="64" fill="#ffffff" stroke="#d8d9dd" stroke-width="1"/>
+  <text class="t bt" x="402" y="122">Kuga–Satake 对应的代数性</text>
+  <text class="t bs" x="402" y="140">K3 曲面</text>
+
+  <rect x="388" y="192" width="256" height="64" fill="#ffffff" stroke="#d8d9dd" stroke-width="1"/>
+  <text class="t bt" x="402" y="218">K3 曲面乘积的有理 Hodge 猜想</text>
+  <text class="t bs" x="402" y="236">依赖同一处构造</text>
+
+  <line x1="36" y1="286" x2="644" y2="286" stroke="#e2e3e6" stroke-width="1"/>
+  <text class="t ft" x="36" y="310">同一天另修 14 篇，其中 13 篇因所引论文改版，连引用一起更新</text>
+</svg>
