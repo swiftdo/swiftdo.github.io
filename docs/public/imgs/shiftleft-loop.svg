@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 480" width="680" height="480" role="img" aria-labelledby="slLoopT slLoopD">
+  <title id="slLoopT">一次纠错的五个动作</title>
+  <desc id="slLoopD">五步按顺序：记下来，留下错误、原始输入和第几次；复现，留下一段稳定重现的输出；归层，按决策树选一层并写下理由；落产物，留下一个能重跑的文件；注回验证，把原错误写回去看它是否被拦住。第五步没红就回到第三步换一层。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .num { font-family: Georgia, serif; fill: #43617f; font-size: 15px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .cmd { fill: #33363e; font-size: 10.5px; }
+      .note { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="480" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">一次纠错，五个动作</text>
+  <text class="t sub" x="32" y="68">下半行是每一步必须交出来的东西。空手走到下一步，等于没做</text>
+
+  <rect x="32" y="88" width="616" height="64" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="124">01</text>
+  <text class="t name" x="84" y="116">记下来</text>
+  <text class="mono cmd" x="84" y="136">台账一行：错误、原始输入、第几次出现</text>
+
+  <rect x="32" y="160" width="616" height="64" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="196">02</text>
+  <text class="t name" x="84" y="188">复现</text>
+  <text class="mono cmd" x="84" y="208">同一套环境里跑出一段能稳定重现的输出</text>
+
+  <rect x="32" y="232" width="616" height="64" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="268">03</text>
+  <text class="t name" x="84" y="260">归层</text>
+  <text class="mono cmd" x="84" y="280">按五个问题选一层，写一句为什么是这层</text>
+
+  <rect x="32" y="304" width="616" height="64" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="340">04</text>
+  <text class="t name" x="84" y="332">落产物</text>
+  <text class="mono cmd" x="84" y="352">一个能被别人重跑的文件，不是一个决议</text>
+
+  <rect x="32" y="376" width="616" height="64" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="376" width="4" height="64" fill="#43617f"/>
+  <text class="t num" x="48" y="412">05</text>
+  <text class="t name" x="84" y="404">注回验证</text>
+  <text class="mono cmd" x="84" y="424">把原错误写回去，看它是不是真的被拦住</text>
+
+  <text class="t note" x="32" y="456">第五步没红，回到第三步换一层，别在原地加提示词</text>
+</svg>

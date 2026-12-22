@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 344" width="680" height="344" role="img" aria-labelledby="slTimelineT slTimelineD">
+  <title id="slTimelineT">交付时间线上的四个落点</title>
+  <desc id="slTimelineD">从左到右五个阶段：动笔前、写码时、提交时、审阅时、上线后。四个前置层级分别落在这些阶段上，第三层在动笔前，第一层在写码时，第二层在提交时，第四层在审阅时。最右端上线后是重复纠错，也就是救火。底部箭头指向左侧，表示左移方向。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .stage { fill: #23262e; font-size: 12px; font-weight: 700; }
+      .what { fill: #6f7480; font-size: 9.5px; }
+      .layer { fill: #43617f; font-size: 10.5px; font-weight: 700; }
+      .late { fill: #43617f; font-size: 10px; font-weight: 700; }
+      .note { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="344" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">一条时间线上的四个落点</text>
+  <text class="t sub" x="32" y="68">左是更早，右是更晚。同一个错误，发现得越晚，要说的话越多</text>
+
+  <rect x="32" y="96" width="112" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="44" y="124">动笔前</text>
+  <text class="t what" x="44" y="144">规则与类型</text>
+  <text class="t what" x="44" y="158">已经就位</text>
+
+  <rect x="158" y="96" width="112" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="170" y="124">写码时</text>
+  <text class="t what" x="170" y="144">编译期报错</text>
+  <text class="t what" x="170" y="158">或不可构造</text>
+
+  <rect x="284" y="96" width="112" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="296" y="124">提交时</text>
+  <text class="t what" x="296" y="144">测试与 lint</text>
+  <text class="t what" x="296" y="158">给出结果</text>
+
+  <rect x="410" y="96" width="112" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t stage" x="422" y="124">审阅时</text>
+  <text class="t what" x="422" y="144">人眼与清单</text>
+  <text class="t what" x="422" y="158">最后一道</text>
+
+  <rect x="536" y="96" width="112" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="536" y="96" width="4" height="72" fill="#43617f"/>
+  <text class="t stage" x="548" y="124">上线后</text>
+  <text class="t what" x="548" y="144">重复纠错</text>
+  <text class="t what" x="548" y="158">就是救火</text>
+
+  <line x1="32" y1="190" x2="648" y2="190" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t layer" x="44" y="214">层 3</text>
+  <text class="t layer" x="170" y="214">层 1</text>
+  <text class="t layer" x="296" y="214">层 2</text>
+  <text class="t layer" x="422" y="214">层 4</text>
+  <text class="t late" x="548" y="214">无前置</text>
+
+  <line x1="628" y1="266" x2="52" y2="266" stroke="#43617f" stroke-width="1"/>
+  <path d="M52 266 l10 -5 l0 10 z" fill="#43617f"/>
+  <text class="t late" x="548" y="256">左移方向</text>
+
+  <rect x="32" y="288" width="616" height="44" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t note" x="48" y="315">四层按优先级排序，与时间轴上的位置不完全重合。层 3 落得最早，却排第三</text>
+</svg>

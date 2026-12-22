@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 444" width="680" height="444" role="img" aria-labelledby="slDecisionT slDecisionD">
+  <title id="slDecisionT">五个问题定在哪一层停</title>
+  <desc id="slDecisionD">按顺序问五个问题：同类错误是否出现过两次以上，否则只修当前；非法状态能否靠类型或结构消掉，能则第一层；有无稳定复现且能写成自动检查，能则第二层；是否只能用文字描述且写得出证据，是则第三层；以上都不行则第四层人工审查并回流。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .q { fill: #23262e; font-size: 11.5px; }
+      .qnum { font-family: Georgia, serif; fill: #43617f; font-size: 13px; }
+      .ans { fill: #43617f; font-size: 11px; font-weight: 700; }
+      .note { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="444" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">五个问题，定在哪一层停</text>
+  <text class="t sub" x="32" y="68">从上往下问，第一个答「能」的地方就动手，后面的不用再问</text>
+
+  <line x1="404" y1="86" x2="404" y2="392" stroke="#dcdde2" stroke-width="1"/>
+
+  <rect x="32" y="88" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t qnum" x="48" y="122">Q1</text>
+  <text class="t q" x="84" y="120">同类错误出现过两次以上吗</text>
+  <text class="t ans" x="420" y="120">否 → 只修当前，停</text>
+
+  <rect x="32" y="152" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t qnum" x="48" y="186">Q2</text>
+  <text class="t q" x="84" y="184">非法状态能靠类型或结构消掉吗</text>
+  <text class="t ans" x="420" y="184">能 → 第 1 层</text>
+
+  <rect x="32" y="216" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t qnum" x="48" y="250">Q3</text>
+  <text class="t q" x="84" y="248">有稳定复现，能写成自动检查吗</text>
+  <text class="t ans" x="420" y="248">能 → 第 2 层</text>
+
+  <rect x="32" y="280" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t qnum" x="48" y="314">Q4</text>
+  <text class="t q" x="84" y="312">只能用文字说，但写得出证据吗</text>
+  <text class="t ans" x="420" y="312">能 → 第 3 层</text>
+
+  <rect x="32" y="344" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t qnum" x="48" y="378">Q5</text>
+  <text class="t q" x="84" y="376">以上都不行</text>
+  <text class="t ans" x="420" y="376">第 4 层，审查并回流</text>
+
+  <text class="t note" x="32" y="420">答「否」的次数越多，这次纠错越接近白干。台账就是用来数这个的</text>
+</svg>

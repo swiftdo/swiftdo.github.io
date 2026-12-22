@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-labelledby="slRuleT slRuleD">
+  <title id="slRuleT">一条规则要写全四行</title>
+  <desc id="slRuleD">上半是一段可直接贴进 AGENTS.md 的规则解剖，四行分别是触发、动作、证据、退出。下半是一条反例「记得校验入参」，说明它没有触发条件、没有可验证的证据，也没有停止条件。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .key { fill: #43617f; font-size: 11px; font-weight: 700; }
+      .val { fill: #33363e; font-size: 11px; }
+      .note { fill: #6f7480; font-size: 10px; }
+      .bad { fill: #9aa0a8; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="372" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">一条规则，写全四行</text>
+  <text class="t sub" x="32" y="68">第三层最容易写成口号。缺了哪一行，就补哪一行</text>
+
+  <rect x="32" y="88" width="616" height="196" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t key" x="52" y="120">触发</text>
+  <text class="t val" x="108" y="120">我指出一处错误，或你自己发现刚写的代码有问题</text>
+  <line x1="52" y1="136" x2="628" y2="136" stroke="#ececef" stroke-width="1"/>
+  <text class="t key" x="52" y="164">动作</text>
+  <text class="t val" x="108" y="164">先修当前，再按 1→4 顺序前置，能停在哪层就停</text>
+  <line x1="52" y1="180" x2="628" y2="180" stroke="#ececef" stroke-width="1"/>
+  <text class="t key" x="52" y="208">证据</text>
+  <text class="t val" x="108" y="208">改了哪个文件，加注回验证的拦截结果，没有就写未验证</text>
+  <line x1="52" y1="224" x2="628" y2="224" stroke="#ececef" stroke-width="1"/>
+  <text class="t key" x="52" y="252">退出</text>
+  <text class="t val" x="108" y="252">只出现一次、修超过 20 行，就只修当前，不做前置</text>
+
+  <rect x="32" y="300" width="616" height="56" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t bad" x="52" y="326">反例：记得校验入参</text>
+  <text class="t note" x="52" y="346">没有触发条件，没有能跑的证据，也没有退出的门槛。写成第 3 层，等于没写</text>
+</svg>

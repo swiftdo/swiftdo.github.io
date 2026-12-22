@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 336" width="680" height="336" role="img" aria-labelledby="slVerifyT slVerifyD">
+  <title id="slVerifyT">把错误注回去，看谁拦住</title>
+  <desc id="slVerifyD">三步：故意把原错误写回代码，跑那条能重跑的检查，看到非零退出才算通过，然后撤回注入。下方写明边界：这只能证明这一种写法被挡住，证明不了所有同类变体。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .num { font-family: Georgia, serif; fill: #43617f; font-size: 14px; }
+      .name { fill: #23262e; font-size: 12px; font-weight: 700; }
+      .cmd { fill: #33363e; font-size: 9.5px; }
+      .note { fill: #6f7480; font-size: 10px; }
+      .hi { fill: #43617f; font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="336" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">把错误注回去，看谁拦住</text>
+  <text class="t sub" x="32" y="68">第五步的具体动作。检查本身也要在改坏的代码上失败一次，才算有效</text>
+
+  <rect x="32" y="92" width="190" height="128" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="48" y="120">01</text>
+  <text class="t name" x="48" y="144">注入</text>
+  <text class="t cmd" x="48" y="166">把原来那处错误</text>
+  <text class="t cmd" x="48" y="182">原样写回代码里</text>
+  <text class="t note" x="48" y="206">只改这一处</text>
+
+  <rect x="245" y="92" width="190" height="128" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t num" x="261" y="120">02</text>
+  <text class="t name" x="261" y="144">跑检查</text>
+  <text class="mono cmd" x="261" y="166">yarn test:links</text>
+  <text class="t cmd" x="261" y="182">或 CI 里那条命令</text>
+  <text class="t note" x="261" y="206">不要跑全套</text>
+
+  <rect x="458" y="92" width="190" height="128" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="458" y="92" width="4" height="128" fill="#43617f"/>
+  <text class="t num" x="474" y="120">03</text>
+  <text class="t name" x="474" y="144">看结果并撤回</text>
+  <text class="t cmd" x="474" y="166">非零退出才算通过</text>
+  <text class="mono cmd" x="474" y="182">git checkout --</text>
+  <text class="t note" x="474" y="206">绿了就回到归层那步</text>
+
+  <line x1="222" y1="156" x2="245" y2="156" stroke="#43617f" stroke-width="1"/>
+  <line x1="435" y1="156" x2="458" y2="156" stroke="#43617f" stroke-width="1"/>
+
+  <rect x="32" y="240" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <text class="t hi" x="52" y="268">验收线：检查红了，且红在这一处</text>
+  <text class="t note" x="52" y="292">边界：只能证明这一种写法被挡住，证明不了同类变体。变体要另写一条用例</text>
+</svg>

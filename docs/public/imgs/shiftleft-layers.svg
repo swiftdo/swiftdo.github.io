@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="slLayersT slLayersD">
+  <title id="slLayersT">纠错前置的四层优先级</title>
+  <desc id="slLayersD">从上到下四层，优先级递减。第一层架构与类型约束，把非法值变成不可构造，留下签名与 schema；第二层自动化测试、静态检查与前置校验，留下能重跑的检查；第三层把经验沉淀进 AGENTS.md 或 Skill，留下规则条目；第四层人工审查，留下 review 记录并回流到上面三层。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .num { font-family: Georgia, serif; fill: #43617f; font-size: 15px; }
+      .name { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .cmd { fill: #33363e; font-size: 10px; }
+      .note { fill: #6f7480; font-size: 10px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="440" fill="#f7f7f5"/>
+  <text class="serif hd" x="32" y="44">四层，越靠上越省事</text>
+  <text class="t sub" x="32" y="68">顺序是优先级。右侧写的是每层必须留下的东西，没有产物就不算落地</text>
+
+  <rect x="32" y="90" width="616" height="76" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="90" width="4" height="76" fill="#43617f"/>
+  <text class="t num" x="48" y="124">01</text>
+  <text class="t name" x="84" y="118">架构、数据结构、类型约束</text>
+  <text class="mono cmd" x="84" y="136">入参收敛成解析后的类型，非法值不可构造</text>
+  <text class="t note" x="84" y="154">产物：签名、schema、枚举。编译期就红，模型没得选</text>
+
+  <rect x="32" y="178" width="616" height="76" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="178" width="4" height="76" fill="#43617f" fill-opacity="0.66"/>
+  <text class="t num" x="48" y="212">02</text>
+  <text class="t name" x="84" y="206">自动化测试、静态检查、前置校验</text>
+  <text class="mono cmd" x="84" y="224">一条会失败的测试 + 一条 lint 规则 + CI 命令</text>
+  <text class="t note" x="84" y="242">产物：能重跑的检查，失败时非零退出</text>
+
+  <rect x="32" y="266" width="616" height="76" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="266" width="4" height="76" fill="#43617f" fill-opacity="0.38"/>
+  <text class="t num" x="48" y="300">03</text>
+  <text class="t name" x="84" y="294">更新 AGENTS.md 或 Skill</text>
+  <text class="mono cmd" x="84" y="312">一条带触发条件、动作与证据的规则</text>
+  <text class="t note" x="84" y="330">产物：规则条目。靠模型自觉，同类不超过三条</text>
+
+  <rect x="32" y="354" width="616" height="72" rx="5" fill="#ffffff" stroke="#dcdde2" stroke-width="1"/>
+  <rect x="32" y="354" width="4" height="72" fill="#43617f" fill-opacity="0.2"/>
+  <text class="t num" x="48" y="388">04</text>
+  <text class="t name" x="84" y="382">人工审查</text>
+  <text class="mono cmd" x="84" y="400">最后一道防线，发现的问题回流到上面三层</text>
+  <text class="t note" x="84" y="418">产物：一份 review 记录，以及下一次的台账第一行</text>
+</svg>
