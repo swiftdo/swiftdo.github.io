@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" role="img" aria-labelledby="cm3t cm3d">
+  <title id="cm3t">DSH 里切到 Code 模式：会话一开口就锁死</title>
+  <desc id="cm3d">上排是 DSH 内置的四个预设：标准模式 standard、PTC 模式 code、极简模式 minimal、创造模式 cordis，其中 PTC 模式就是 Code Mode。下排是打开它的四步：新建空白对话、选 PTC 或 Code、发第一条消息（模式随会话锁死）、跑完看轨迹。底部两栏建议：日常任务用标准模式，批量重活才新开 PTC 对话。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .pn { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .pid { fill: #8b8f9a; font-size: 10.5px; }
+      .tag { fill: #8b8f9a; font-size: 10px; }
+      .grn { fill: #2f7d5b; }
+      .gtag { fill: #2f7d5b; font-size: 10px; font-weight: 700; }
+      .sn { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+      .ss { fill: #6f7480; font-size: 10.5px; }
+      .lab { fill: #8b8f9a; font-size: 10.5px; letter-spacing: 1px; }
+      .bl { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .bs { fill: #6f7480; font-size: 10.5px; }
+      .warn { fill: #b4543c; font-size: 11px; }
+      .num { fill: #b9bdc6; font-size: 10.5px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="384" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">DSH 里切到 Code 模式：会话一开口就锁死</text>
+  <text class="t sub" x="32" y="68">Code 模式在 DSH 内置预设里叫 PTC 模式，preset id 是 code</text>
+
+  <!-- 四个内置预设 -->
+  <rect x="32" y="92" width="142" height="54" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t pn" x="44" y="114">标准模式</text>
+  <text class="t tag" x="162" y="114" text-anchor="end">默认</text>
+  <text class="mono pid" x="44" y="133">standard</text>
+
+  <rect x="190" y="92" width="142" height="54" rx="3" fill="#f3f8f5" stroke="#2f7d5b" stroke-width="1.4"/>
+  <text class="t pn grn" x="202" y="114">PTC 模式</text>
+  <text class="t gtag" x="320" y="133" text-anchor="end">Code Mode</text>
+  <text class="mono pid" x="202" y="133" fill="#3d6b55">code</text>
+
+  <rect x="348" y="92" width="142" height="54" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t pn" x="360" y="114">极简模式</text>
+  <text class="mono pid" x="360" y="133">minimal</text>
+
+  <rect x="506" y="92" width="142" height="54" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t pn" x="518" y="114">创造模式</text>
+  <text class="mono pid" x="518" y="133">cordis</text>
+
+  <!-- 四步 -->
+  <text class="t lab" x="32" y="172">打开它的顺序</text>
+  <rect x="32" y="182" width="136" height="66" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="num" x="44" y="200">01</text>
+  <text class="t sn" x="44" y="220">新建空白对话</text>
+  <text class="t ss" x="44" y="238">别在老对话里切</text>
+
+  <line x1="170" y1="215" x2="186" y2="215" stroke="#9aa89f" stroke-width="1.2"/>
+  <path d="M186 210 l7 5 l-7 5 z" fill="#9aa89f"/>
+
+  <rect x="192" y="182" width="136" height="66" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="num" x="204" y="200">02</text>
+  <text class="t sn" x="204" y="220">选 PTC / Code</text>
+  <text class="t ss" x="204" y="238">输入框上方模式选择</text>
+
+  <line x1="330" y1="215" x2="346" y2="215" stroke="#9aa89f" stroke-width="1.2"/>
+  <path d="M346 210 l7 5 l-7 5 z" fill="#9aa89f"/>
+
+  <rect x="352" y="182" width="136" height="66" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="num" x="364" y="200">03</text>
+  <text class="t sn" x="364" y="220">发第一条消息</text>
+  <text class="t ss" x="364" y="238">模式随会话锁死</text>
+
+  <line x1="490" y1="215" x2="506" y2="215" stroke="#9aa89f" stroke-width="1.2"/>
+  <path d="M506 210 l7 5 l-7 5 z" fill="#9aa89f"/>
+
+  <rect x="512" y="182" width="136" height="66" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="num" x="524" y="200">04</text>
+  <text class="t sn" x="524" y="220">跑完看轨迹</text>
+  <text class="t ss" x="524" y="238">每步调用都有记录</text>
+
+  <!-- 两栏建议 -->
+  <rect x="32" y="268" width="300" height="72" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t lab" x="48" y="288">日常 · 标准模式</text>
+  <text class="t bl" x="48" y="308">聊天、改几行、读个文件</text>
+  <text class="t bs" x="48" y="326">不用开 Code，够用还省</text>
+
+  <rect x="348" y="268" width="300" height="72" rx="3" fill="#f3f8f5" stroke="#9dc4ae" stroke-width="1"/>
+  <text class="t lab" x="364" y="288">重活 · PTC 模式</text>
+  <text class="t bl" x="364" y="308">批量查、大筛选、多步循环</text>
+  <text class="t bs" x="364" y="326">新开一个空白对话，选好再发</text>
+
+  <text class="t warn" x="32" y="366">已有内容的对话里硬切模式，会报 agent-preset-locked。</text>
+</svg>

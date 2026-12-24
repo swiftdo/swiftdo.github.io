@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" role="img" aria-labelledby="cm1t cm1d">
+  <title id="cm1t">以前的工具调用：原始数据一批一批念进上下文</title>
+  <desc id="cm1d">三条横条是同一个上下文窗口的三次快照：动手前先被几百页工具说明书占掉一截；第一批几百条记录原样念回来，占掉更多；念到第 2,000 条时上下文塞满，模型开始算错数。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .lb { fill: #52565f; font-size: 11.5px; }
+      .in { fill: #8f4330; font-size: 11px; }
+      .inw { fill: #ffffff; font-size: 11px; }
+      .note { fill: #52565f; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="320" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">以前：原始数据一批一批念进 AI 的脑子</text>
+  <text class="t sub" x="32" y="68">查 2,000 条报销记录，模型要来回几十轮，每轮结果全收下</text>
+
+  <!-- 第一格：工具说明书 -->
+  <text class="t lb" x="32" y="108">第 0 步 · 先把几百页工具说明书全塞进去</text>
+  <rect x="32" y="116" width="616" height="22" fill="#eeebe5"/>
+  <rect x="32" y="116" width="248" height="22" fill="#f0d9d1"/>
+  <text class="t in" x="46" y="131">工具说明书（几百页）</text>
+
+  <!-- 第二格：第一批记录 -->
+  <text class="t lb" x="32" y="166">第 1 批 · 管理员把几百条原始记录一字不差念回来</text>
+  <rect x="32" y="174" width="616" height="22" fill="#eeebe5"/>
+  <rect x="32" y="174" width="404" height="22" fill="#eccfc5"/>
+  <text class="t in" x="46" y="189">记录 1 到 300 · 每一条都进上下文</text>
+
+  <!-- 第三格：塞满 -->
+  <text class="t lb" x="32" y="224">第 2,000 条 · 上下文塞满，开始算错数</text>
+  <rect x="32" y="232" width="616" height="22" fill="#b4543c"/>
+  <text class="t inw" x="46" y="247">记录 1 到 2,000，加上几十轮对话</text>
+
+  <line x1="32" y1="276" x2="648" y2="276" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="298">上下文就那么大。装进去的废话越多，越慢、越贵，也越容易答非所问。</text>
+</svg>

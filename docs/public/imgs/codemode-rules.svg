@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-labelledby="cm4t cm4d">
+  <title id="cm4t">该不该开 Code 模式，先过两道判断</title>
+  <desc id="cm4d">按横轴「读操作还是写操作」和纵轴「重活还是轻活」分四格：读加重活放手跑，翻车了也没损失；写加重活能用，但关键步骤要人工确认；读加轻活别开，一次调用就够；写加轻活走常规调用加确认，不值得起一个沙箱。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .axis { fill: #6f7480; font-size: 11px; }
+      .row { fill: #23262e; font-size: 13px; font-weight: 700; }
+      .rows { fill: #8b8f9a; font-size: 10.5px; }
+      .tag { font-size: 10.5px; font-weight: 700; letter-spacing: 1px; }
+      .ttl { fill: #23262e; font-size: 14.5px; font-weight: 700; }
+      .dsc { fill: #52565f; font-size: 11px; }
+      .note { fill: #6f7480; font-size: 11px; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="372" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">该不该开 Code 模式，先过两道判断</text>
+  <text class="t sub" x="32" y="68">横轴看会不会改东西，纵轴看活有多重</text>
+
+  <!-- 列标题 -->
+  <text class="t axis" x="259" y="96" text-anchor="middle">读：查资料、做统计、整理表格</text>
+  <text class="t axis" x="521" y="96" text-anchor="middle">写：发消息、退款、删文件</text>
+
+  <!-- 行标题 -->
+  <text class="t row" x="32" y="146">重活</text>
+  <text class="t rows" x="32" y="163">数据量大</text>
+  <text class="t rows" x="32" y="178">步骤多</text>
+
+  <text class="t row" x="32" y="257">轻活</text>
+  <text class="t rows" x="32" y="274">一次就搞定</text>
+
+  <!-- 左上：读 + 重 -->
+  <rect x="132" y="108" width="254" height="98" rx="3" fill="#f3f8f5" stroke="#9dc4ae" stroke-width="1"/>
+  <text class="t tag" x="148" y="130" fill="#2f7d5b">放手跑</text>
+  <text class="t ttl" x="148" y="154">交给 Code 模式</text>
+  <text class="t dsc" x="148" y="176">翻车了也没损失</text>
+  <text class="t dsc" x="148" y="193">结果不对，重跑一次就行</text>
+
+  <!-- 右上：写 + 重 -->
+  <rect x="394" y="108" width="254" height="98" rx="3" fill="#fbf0ec" stroke="#d8b0a4" stroke-width="1"/>
+  <text class="t tag" x="410" y="130" fill="#b4543c">先点头</text>
+  <text class="t ttl" x="410" y="154">能用，关键步骤要确认</text>
+  <text class="t dsc" x="410" y="176">发群消息、退款、删文件</text>
+  <text class="t dsc" x="410" y="193">你点了同意，它才能执行</text>
+
+  <!-- 左下：读 + 轻 -->
+  <rect x="132" y="214" width="254" height="98" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t tag" x="148" y="236" fill="#8b8f9a">别开</text>
+  <text class="t ttl" x="148" y="260">一次调用就够</text>
+  <text class="t dsc" x="148" y="282">查天气、数行数、读个小文件</text>
+  <text class="t dsc" x="148" y="299">为它起一个沙箱，反而更贵</text>
+
+  <!-- 右下：写 + 轻 -->
+  <rect x="394" y="214" width="254" height="98" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t tag" x="410" y="236" fill="#8b8f9a">别起沙箱</text>
+  <text class="t ttl" x="410" y="260">常规调用加确认</text>
+  <text class="t dsc" x="410" y="282">让 AI 在代码里一口气跑完</text>
+  <text class="t dsc" x="410" y="299">最容易出事的就是这一步</text>
+
+  <line x1="32" y1="334" x2="648" y2="334" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="356">还有一条：模型写代码老是报错重试，就退回标准模式，别硬开。</text>
+</svg>

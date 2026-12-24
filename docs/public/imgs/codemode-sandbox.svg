@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img" aria-labelledby="cm2t cm2d">
+  <title id="cm2t">Code Mode：写一段代码，数据在沙箱里跑完，只把结论带回来</title>
+  <desc id="cm2d">三段从左到右：左边模型写一段几行的 TypeScript 程序；中间沙箱里执行，2,000 条原始记录只在里面读取、筛选、算数；右边只回传一句结论「超标的只有张三和李四」。模型收到的只有代码和这一句话。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .pt { fill: #23262e; font-size: 13.5px; font-weight: 700; }
+      .lab { fill: #8b8f9a; font-size: 10.5px; letter-spacing: 1px; }
+      .code { fill: #3d414a; font-size: 10px; }
+      .note { fill: #52565f; font-size: 11.5px; }
+      .dm { fill: #2f7d5b; font-size: 20px; font-weight: 700; }
+      .dmt { fill: #3d6b55; font-size: 11.5px; }
+      .out { fill: #23262e; font-size: 13px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="680" height="330" fill="#f7f7f5"/>
+
+  <text class="serif hd" x="32" y="44">现在：写一段程序，数据在沙箱里跑完</text>
+  <text class="t sub" x="32" y="68">模型只出代码、只看结论，中间 2,000 条不经过它</text>
+
+  <!-- 1 写代码 -->
+  <rect x="32" y="92" width="188" height="178" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t pt" x="46" y="120">① 写一段代码</text>
+  <text class="t lab" x="46" y="139">模型写的程序（TypeScript）</text>
+  <text class="mono code" x="46" y="176">const rows = await read()</text>
+  <text class="mono code" x="46" y="194">const over = rows</text>
+  <text class="mono code" x="46" y="212">  .filter(r =&gt; r.amount</text>
+  <text class="mono code" x="46" y="230">    &gt; 10000)</text>
+  <text class="mono code" x="46" y="248">  .map(r =&gt; r.name)</text>
+
+  <!-- 箭头 1 -->
+  <line x1="226" y1="181" x2="242" y2="181" stroke="#9aa89f" stroke-width="1.2"/>
+  <path d="M242 176 l7 5 l-7 5 z" fill="#9aa89f"/>
+
+  <!-- 2 沙箱 -->
+  <rect x="248" y="92" width="188" height="178" rx="3" fill="#f3f8f5" stroke="#9dc4ae" stroke-width="1"/>
+  <text class="t pt" x="262" y="120">② 沙箱里执行</text>
+  <text class="t dmt" x="262" y="139">隔离环境，行话叫沙箱</text>
+  <text class="t dm" x="262" y="176">2,000 条</text>
+  <text class="t dmt" x="262" y="198">原始记录只在里面流转</text>
+  <line x1="262" y1="214" x2="422" y2="214" stroke="#cfe0d6" stroke-width="1"/>
+  <text class="t note" x="262" y="236">读表、筛选、算数</text>
+  <text class="t note" x="262" y="255">都在里面完成</text>
+
+  <!-- 箭头 2 -->
+  <line x1="442" y1="181" x2="458" y2="181" stroke="#9aa89f" stroke-width="1.2"/>
+  <path d="M458 176 l7 5 l-7 5 z" fill="#9aa89f"/>
+
+  <!-- 3 回传结论 -->
+  <rect x="464" y="92" width="184" height="178" rx="3" fill="#ffffff" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t pt" x="478" y="120">③ 只回传结论</text>
+  <text class="t lab" x="478" y="140">返回给模型的只有它</text>
+  <rect x="478" y="158" width="156" height="62" rx="3" fill="#f7f7f5" stroke="#dcd9d1" stroke-width="1"/>
+  <text class="t out" x="494" y="183">只有张三和李四</text>
+  <text class="t out" x="494" y="203">两个人超标</text>
+  <text class="t note" x="478" y="248">模型收到：代码加一句结论</text>
+
+  <line x1="32" y1="286" x2="648" y2="286" stroke="#e3e1db" stroke-width="1"/>
+  <text class="t note" x="32" y="308">同一件事，进入模型上下文的，从几千条记录缩成了几行代码和一个结果。</text>
+</svg>
