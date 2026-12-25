@@ -1,62 +1,59 @@
 ---
-title: "GitHub Trending 日榜：NOCA 单日新增 1,669 星，比榜一多 418 颗"
-description: "12 月 25 日日榜，NVIDIA 的 NOCA 排第 4，当天涨的星比榜一 ui-ux-pro-max-skill 多 418 颗，累计却只有对方的十四分之一。榜单除了星数和一句简介，没交代怎么用。"
+title: "DeepSeek Search API 的图片搜索，目前只有三条聚合标题"
+description: "凤凰网、搜狐、第一电动网三家标题都说 DeepSeek Search API 能搜图了。简报只拿到标题级信息，没写 API 版本、上线日期，也没写出计费口径的出处。"
 createTime: 2026/12/25 09:16:29
 date: 2026-12-25
 tags:
-  - GitHub Trending
-  - 开源
-  - AI Agent
+  - DeepSeek
+  - Search API
 ---
 
-# GitHub Trending 日榜：NOCA 单日新增 1,669 星，比榜一多 418 颗
+# DeepSeek Search API 的图片搜索，目前只有三条聚合标题
 
-12 月 25 日的 GitHub Trending 日榜上，NVIDIA 的 NOCA 排第 4，当天多了 1,669 颗星。榜一的 nextlevelbuilder/ui-ux-pro-max-skill 拿到 1,251 颗。NOCA 比榜一多 418 颗，是单日新增。累计星数上，两条差着十四倍。
+12 月 25 日下午，凤凰网科技的标题说 DeepSeek Search API 已支持图片搜索。同一条 Google News 聚合里还有两则同题标题。Horizon 把三家合并成一条，评了 5.0/10。
 
-这三条仓库**本期都进了 Horizon 简报**，评的都是 6.0/10。
+先说结论。**能确认的是三家标题都在说这件事，接口细节一个也没拿到。** 要用这个功能，先去官方文档和控制台看。
 
-## 三条日榜记录，写出来的只有星数和一句话
+## 三条标题各写了什么
 
-ui-ux-pro-max-skill 累计 170,820 颗星。简介说它是给多平台专业 UI/UX 设计提供设计智能的 AI skill，主语言 Python。
+凤凰网科技 13:35 的那条写得最全，说以文搜图、以图搜图都支持。搜狐网的标题多了一句，计费标准和文本搜索一致。第一电动网只说了上线图片搜索。
 
-[![三条日榜记录按累计星数在同一比例下画成横条](/imgs/horizon-2026-12-25-fig1-scale.svg)](/imgs/horizon-2026-12-25-fig1-scale.svg)
+[![三家来源各自写了什么、各漏了什么](/imgs/horizon-2026-12-25-fig1-sources.svg)](/imgs/horizon-2026-12-25-fig1-sources.svg)
 
-*图 1　三条横条共用起点和比例，长度代表累计星数。右侧是当天新增，NOCA 的条最短，右上角的数字最大。*
+*图 1　三列按来源排开。上半格是标题里明确出现的词，下半格是该来源没提的部分。搜狐多出计费一句，另外两家都没有。*
 
-NOCA 排第 4，累计 12,656 颗。简介说它是一套面向隔离目标机的电脑操作智能体和命令行工具，覆盖桌面、浏览器和终端，主语言 Python。
+Horizon 拿到的只有聚合列表里的标题和链接。三家报道的原文它没抓，API 文档也没有。图片搜索支持几种输入、返回什么结构、配额怎么算，简报里都是空的。
 
-第三条是 google-gemini/demolab，当天新增 560 颗，累计 9,711 颗，主语言 JavaScript。简介说它收录了用来构建和复现 Gemini 模型演示的 skills、prompts 和 scripts。
+## 计费那句，只有搜狐写了
 
-[![日榜条目给出的字段与缺失的字段分上下两段对照](/imgs/horizon-2026-12-25-fig2-gap.svg)](/imgs/horizon-2026-12-25-fig2-gap.svg)
+搜狐的标题写“计费标准与文本搜索一致”。这句话直接关系到接入成本。可它只出现在一个标题里，凤凰网和第一电动网的标题都没跟着写。
 
-*图 2　上半五行能在 ui-ux-pro-max-skill 的日榜条目里读到，下半五行翻不到。虚线是按有没有来分的。*
+**计费这件事只有搜狐一家标题提到，三家媒体的原文都没读到。** 拿这个口径去算预算，依据是单方面的说法。
 
-除这五行，三条记录没有别的内容。Horizon 在 demolab 一条下注明，趋势条目只反映热度变化，没有提到具体版本发布或技术更新。
+Horizon 给的建议只有一条。去官方文档和账户控制台，查图片搜索的参数开没开。计费是否和文本搜索一样，同样以官方口径为准，不能拿搜狐的标题当依据。
 
-## 想判断能不能用，条目缺的是另一半
+## 同一期另外两条，也只有标题
 
-仓库要进团队环境，通常先看几样：支持哪些平台，依赖哪个模型或运行时，最近发过哪个版本，用什么许可证。日榜列的五项里一样都没有。
+这一期关注清单里，还有两条同样只有标题的条目。
 
-NOCA 的简介提了隔离目标机。隔离指什么，靠什么实现，榜单没有写。Horizon 给这条的建议是先翻 README、许可证和示例工作流。
+一条来自 yeeyi，5.0/10。标题说 openJiuwen CUA Memory 与 DeepSeek 联手登上 OSWorld 2.1 全球榜单首位。没有分数、评测日期和运行配置，也没给官方榜单链接。核实排名得去 OSWorld 2.1 官方榜单，对照分数和评测条件。
 
-demolab 挂在 google-gemini 名下。它是现成的演示工具，还是新功能的样例，简介分不出来。Horizon 建议直接看仓库里的 skills、prompts 和脚本，以及最近的提交。
+另一条来自中金在线，4.0/10。标题说 DeepSeek、MiniMax、智谱密集上新，国产大模型转向“做减法”。模型名、版本号、参数规模、发布日期，标题一个都没给。这句行业判断目前没法核。
 
-## 关注清单里还有一条登顶说法，只有标题
+这三条放在一起看，**评分落在 4.0 到 5.0 之间，缺的都是同一类东西：原文。** Horizon 这一轮从 28 条里选了 6 条。关注词新闻的 3 个名额全给了这种聚合标题。同组里 GitHub Trending 的两条有仓库简介，Hacker News 的一条有原文和社区讨论。
 
-本期另收了一条 yeeyi 的标题，说 OpenJiuwen 的 CUA Memory 联合 DeepSeek 登顶 OSWorld 2.1 榜单。Horizon 只拿到聚合标题和链接，给了 4.0/10。
+[![本期六条入选按来源分成三组](/imgs/horizon-2026-12-25-fig2-pool.svg)](/imgs/horizon-2026-12-25-fig2-pool.svg)
 
-标题里没有分数、评测日期和方法。Horizon 给它 4.0/10，缺的就是这些。要引用它，得先去 OSWorld 2.1 官方榜单核对分数和评测条件，再看 CUA Memory 具体用了 DeepSeek 的什么。
+*图 2　三行对应三个来源组，中间是各自的条目，最右侧每条的分数下面写着条目里能拿到的材料。*
 
-## 榜单能说明的只有当天有人点 Star
+## 想接入，先去文档核对
 
-GitHub Trending 记的是新增星数。Star 是点出来的，榜单不说明为什么点。**NOCA 单日新增 1,669 颗，累计 12,656 颗。** 两个数出自同一份日榜条目，同一天。
+如果项目在用 DeepSeek 的搜索接口，图片搜索值得去文档查一遍。动手前先确认三样。接口参数是否已开放。有没有单独的版本说明和上线时间。计费细则里图片和文本分别怎么算。
 
-要决定用不用，得自己进仓库。看 README 里的许可证、安装方式和示例工作流，再看最近一次提交。排名和星数只到这里，后面的得自己看。
+**三家标题都指向同一个功能，能拿来写代码的依据在官方文档里。** 这篇能给的只有这一句提醒，外加三个该去查的地方。
 
 ## 参考
 
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
-- [google-gemini/demolab](https://github.com/google-gemini/demolab)
-- [GitHub Trending Today 日榜 RSS](https://githubtrending.today/feed.xml)
-- [yeeyi 关于 OpenJiuwen CUA Memory 登顶 OSWorld 2.1 的报道标题](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3hneW02VkQ3U19iVjdxclE3RWRRNGdjbTZ4TlZYUmZ4NnZRbkdOOFV3Q1p2SXVnLUJSZzlJaWZsekN0QkpabzZMQXpDd0NNTFNueVdB?oc=5)
+- [凤凰网科技：DeepSeek Search API 现已支持图片搜索，以文搜图、以图搜图](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtUU96UkhtSjJFUGNQX0dPMjV4Yk1KZ245TWwyb1N1djF6Q3FVTVh3MkxsXzA5S19wRVBOWFQzZjAxdURHc3B2TDJqY18?oc=5)
+- [yeeyi：openJiuwen CUA Memory 与 DeepSeek 登顶 OSWorld 2.1](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vY3hneW02VkQ3U19iVjdxclE3RWRRNGdjbTZ4TlZYUmZ4NnZRbkdOOFV3Q1p2SXVnLUJSZzlJaWZsekN0QkpabzZMQXpDd0NNTFNueVdB?oc=5)
+- [中金在线：国产大模型转向“做减法”](https://news.google.com/rss/articles/CBMiakFVX3lxTE9tc3N5cjNaZG1LeEhoMjRHY1JCYlBscTlPNExzRm5xUzVERVBvWVozX0I0SUtsYlE4QjdURkZvTXZIZ3QtdXl2UEhfNUdhaHBIMEFxcmFvaFF4Qzk0VHNmMDZZN012enFGb2c?oc=5)

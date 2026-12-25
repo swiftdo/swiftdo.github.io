@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" width="640" height="416" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">本期六条入选，三类来源各占几条</title>
+  <desc id="f2d">三行对照：关注词新闻 3 条（DeepSeek Search API 图片搜索、openJiuwen CUA Memory 登顶 OSWorld 2.1、国产大模型做减法），评分 4.0 到 5.0，三条都只有标题；GitHub Trending 2 条（Thysrael/Horizon、google-gemini/demolab），评分 6.0，有仓库简介和星数；其他来源 1 条（Hacker News 上的《Grug Brained Developer》），评分 7.0，有原文和社区讨论。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .ch { fill: #5f6470; font-size: 11px; font-weight: 700; }
+    .grp { fill: #23262e; font-size: 14.5px; font-weight: 700; }
+    .cnt { fill: #2f5fd0; font-size: 15px; font-weight: 700; }
+    .it { fill: #23262e; font-size: 12.5px; }
+    .sc { fill: #5f6470; font-size: 12px; }
+    .thin { fill: #8b8f9a; font-size: 12px; }
+    .rich { fill: #2f5fd0; font-size: 12px; font-weight: 700; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="416" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="415" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">本期六条入选，三类来源各占几条</text>
+  <text class="t sub" x="32" y="72">按来源分组，右列是 Horizon 评分和条目里拿得到的东西</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <text class="t ch" x="32" y="108">来源分组</text>
+  <text class="t ch" x="196" y="108">条目</text>
+  <text class="t ch" x="608" y="108" text-anchor="end">评分与材料</text>
+  <line x1="32" y1="118" x2="608" y2="118" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t grp" x="32" y="152">关注词新闻</text>
+  <text class="t cnt" x="32" y="174">3 条</text>
+  <text class="t it" x="196" y="142">DeepSeek Search API 图片搜索</text>
+  <text class="t it" x="196" y="174">openJiuwen CUA Memory 登顶 OSWorld 2.1</text>
+  <text class="t it" x="196" y="206">国产大模型转向“做减法”</text>
+  <text class="t sc" x="608" y="142" text-anchor="end">5.0</text>
+  <text class="t sc" x="608" y="174" text-anchor="end">5.0</text>
+  <text class="t sc" x="608" y="206" text-anchor="end">4.0</text>
+  <text class="t thin" x="608" y="160" text-anchor="end">只有标题</text>
+  <text class="t thin" x="608" y="192" text-anchor="end">只有标题</text>
+  <text class="t thin" x="608" y="224" text-anchor="end">只有标题</text>
+  <line x1="32" y1="230" x2="608" y2="230" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t grp" x="32" y="257">GitHub Trending</text>
+  <text class="t cnt" x="32" y="279">2 条</text>
+  <text class="t it" x="196" y="254">Thysrael/Horizon</text>
+  <text class="t it" x="196" y="282">google-gemini/demolab</text>
+  <text class="t sc" x="608" y="254" text-anchor="end">6.0</text>
+  <text class="t sc" x="608" y="282" text-anchor="end">6.0</text>
+  <text class="t rich" x="608" y="270" text-anchor="end">有仓库简介</text>
+  <line x1="32" y1="298" x2="608" y2="298" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t grp" x="32" y="326">其他来源</text>
+  <text class="t cnt" x="32" y="348">1 条</text>
+  <text class="t it" x="196" y="326">Hacker News 上的编程随笔</text>
+  <text class="t sc" x="608" y="326" text-anchor="end">7.0</text>
+  <text class="t rich" x="608" y="342" text-anchor="end">原文＋社区讨论</text>
+  <line x1="32" y1="366" x2="608" y2="366" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t cap" x="32" y="388">六条合计：关注词新闻 3 条全为标题级信息，另两组 3 条有简介或原文</text>
+  <text class="t cap" x="608" y="388" text-anchor="end">资料：Horizon 2026-12-25 22:57 这一期</text>
+</svg>
