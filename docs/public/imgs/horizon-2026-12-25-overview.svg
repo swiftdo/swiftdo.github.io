@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 265" width="640" height="265" role="img" aria-labelledby="ovt ovd">
+  <title id="ovt">本期入选条目速览</title>
+  <desc id="ovd">列出本期入选的 2 条资讯，按正文顺序编号；每条给出标题、分类、来源、时间与评分，行间以发丝线分隔。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .ttl { fill: #23262e; font-size: 14px; font-weight: 700; }
+      .meta { fill: #6f7480; font-size: 10.5px; }
+      .idx { fill: #8b8f9a; font-size: 11px; }
+      .sc { fill: #2f5fd0; font-size: 19px; font-weight: 700; }
+      .cap { fill: #8b8f9a; font-size: 10px; }
+
+    </style>
+  </defs>
+  <rect x="0" y="0" width="640" height="265" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="264" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="serif hd" x="32" y="47">本期速览</text>
+  <text class="t sub" x="32" y="67">2026-12-25 · 抓取 4 条 → 入选 2 条 · 科技新闻</text>
+  <line x1="32" y1="79" x2="608" y2="79" stroke="#23262e" stroke-width="2"/>
+  <text class="t mono idx" x="32" y="119.0">01</text>
+  <text class="t ttl" x="64" y="119.0">上游 anacron 被植入后门，影响 2.3-46 至 2.3-53 版本</text>
+  <text class="t sc" x="608" y="119.0" text-anchor="end">8.0</text>
+  <text class="t meta" x="64" y="136.5"><tspan fill="#2f5fd0" font-weight="700">科技新闻</tspan> · hackernews · amlweems · 12月24日 19:48</text>
+  <line x1="32" y1="159" x2="608" y2="159" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t mono idx" x="32" y="185.0">02</text>
+  <text class="t ttl" x="64" y="185.0">Calif 研究从 TLS 漏洞到 AirDrop 的零点击攻击链</text>
+  <text class="t sc" x="608" y="185.0" text-anchor="end">7.0</text>
+  <text class="t meta" x="64" y="202.5"><tspan fill="#2f5fd0" font-weight="700">科技新闻</tspan> · hackernews · tech234a · 12月24日 21:42</text>
+  <line x1="32" y1="229" x2="608" y2="229" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t cap" x="32" y="247">Horizon 每日速递 · 2026-12-25</text>
+  <text class="t cap" x="608" y="247" text-anchor="end">评分满分 10</text>
+</svg>
