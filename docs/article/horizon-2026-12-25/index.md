@@ -1,48 +1,54 @@
 ---
-title: "anacron 后门还在 Debian 包里：受影响的是 2.3-46 到 2.3-53"
-description: "谷歌安全团队称 Debian 的 anacron 上游代码被植入后门，2.3-46 至 2.3-53 可让攻击者以 root 运行 4 KB 载荷，自 2025 年 12 月起存在。先查版本，命中就更新或移除。"
+title: "GitHub Trending 两条 AI 项目，星数相差近 18 倍，简介都只有一句话"
+description: "12 月 25 日的榜单上，ui-ux-pro-max-skill 单日新增 1,251 星排第一，google-gemini/demolab 新增 560 星。两条都是热度信号，条目里没有版本、模型或许可证。"
 createTime: 2026/12/25 09:16:29
 date: 2026-12-25
 tags:
-  - 安全
-  - Debian
-  - anacron
-  - 供应链
+  - GitHub Trending
+  - 开源
+  - AI Agent
 ---
 
-# anacron 后门还在 Debian 包里：受影响的是 2.3-46 到 2.3-53
+# GitHub Trending 两条 AI 项目，星数相差近 18 倍，简介都只有一句话
 
-谷歌安全团队在审计 Debian 软件包时，在 anacron 里找到了一个后门。受影响的版本是 2.3-46 至 2.3-53。攻击者可以借它以 root 权限运行一个 4 KB 的载荷。按研究人员的说法，这个后门从 2025 年 12 月起就存在于上游代码里，藏在一段错误修复代码中。载荷具体做什么还不清楚，团队推测它用于加载更多代码。
+12 月 25 日的 GitHub Trending 日榜上，nextlevelbuilder/ui-ux-pro-max-skill 拿了当日第一，新增 1,251 颗星，累计 170,515 颗。同一份榜单里还有 google-gemini/demolab，单日新增 560 颗星，累计 9,590 颗。两条都进了本期简报，评分同为 6.0/10。
 
-谷歌在 12 月 23 日通知了 Debian。研究员 Charlie Schaezlein 在 12 月 24 日把审计结果公开到 oss-security 邮件列表。普通用户现在能做的是查一下自己机器上装的 anacron 是哪个版本。
+两个累计数差着近 18 倍。这只能说明当天很多人点了 Star。它们能做什么，现有材料只给出了仓库简介那一句话。
 
-## 藏在错误修复里的小载荷
+## 两条上榜记录里写了什么
 
-植入点是一段看起来像错误修复的代码。这种位置的改动不显眼，正常读 diff 时容易被跳过。
+ui-ux-pro-max-skill 的榜单条目把它标为 Python 项目，简介说它是“为跨多个平台的专业 UI/UX 构建提供设计智能的 AI skill”。条目对它的描述到此为止。它支持哪些平台、依赖哪个模型、有什么版本、用什么许可证，都没有写。
 
-研究人员说，他们已在本地验证这个后门可以触发。载荷本体只有 4 KB，做不了太多事，所以推测它是加载器，用来把更多代码拉进来。载荷的来源、通信方式，以及它有没有在真实环境里被利用过，材料里都没有给出。
+[![两条上榜记录的累计星数按同一比例画成横条，右侧和下方列出数值](/imgs/horizon-2026-12-25-fig1-star-bars.svg)](/imgs/horizon-2026-12-25-fig1-star-bars.svg)
 
-[![版本区间示意：2.3-30 在区间外，2.3-46 到 2.3-53 被圈出，右侧留白表示材料未提及](/imgs/horizon-2026-12-25-fig1-version-range.svg)](/imgs/horizon-2026-12-25-fig1-version-range.svg)
+*图 1　上下两行是同一份日榜里的两条记录。蓝条和灰条按累计星数等比绘制，今日新增单独写在每行右侧，不参与条长。*
 
-*图 1　版本号在轴上的远近只是示意，不代表版本数量；灰圈在框外，蓝框是报告点名的区间，虚线段表示材料没有提到的版本。*
+demolab 的仓库简介说，它是一组用 JavaScript 写的技能、提示词和脚本，用来构建并复现 Gemini 模型的演示。条目同样只给了星数和这句话，没有说明最近改了什么。
 
-## 按天跑任务的机器也在激活它
+这两条记录都来自 GitHub Trending Today 的 RSS 源。语言标签和简介是榜单从仓库页面取的，条目里没有提交记录，也没有发布版本。
 
-anacron 用来按天为间隔执行周期性命令。在 Debian 上，它通常由 cron 任务或 systemd 定时器从每天 07:30 到 23:30 每小时拉起一次。装了 anacron、版本又在受影响范围内的机器，不需要有人手动调用，定时任务本身就在反复激活它。
+## 星数不能代替一次试用
 
-判断风险时按这个实际调用频率来算。只把它当成“手动跑了 anacron 才中招”，会低估暴露面。
+要判断一个工具能不能用进自己的工作流，至少得看它怎么装、调用什么模型、出错时怎么暴露、许可证允不允许在团队里用。这四件事榜单都没回答。
 
-[![定时器是链路的一环：每小时一次地拉起 anacron；下方列出报告给出的三个时间点](/imgs/horizon-2026-12-25-fig2-how-it-runs.svg)](/imgs/horizon-2026-12-25-fig2-how-it-runs.svg)
+[![榜单条目字段与是否给出的五行对照](/imgs/horizon-2026-12-25-fig2-listing-fields.svg)](/imgs/horizon-2026-12-25-fig2-listing-fields.svg)
 
-*图 2　从左往右读三个环节，每张卡片底部是说出这一环的来源；下方灰条里的日期按报告叙述排列，不是攻击发生的时间。*
+*图 2　以 ui-ux-pro-max-skill 为例，左列是判断时通常要看的五项，中列是条目里对应的内容，右列标出条目是否给出。前三行有，后两行没有。*
 
-## 该做什么
+对 demolab 也一样。google-gemini 是仓库的所有者。它到底是一组代码示例加提示词，还是 Gemini 新功能的先行版，这份条目里分不出来。
 
-先核对 anacron 的软件包版本。**只要版本落在 2.3-46 到 2.3-53 之间，就应优先更新、移除或隔离这个包**。不在这个区间里的版本，材料没有说要采取额外动作。
+star 数涨得快，可能说明它在某个圈子里被传开，也可能只是当天的榜单效应。本期简报里没有独立来源可以复核这两种可能。
 
-这篇文章的信息来源是谷歌安全团队经 oss-security 公开的审计报告，以及 Telegram 频道 zaihuapd 的转述。后门的具体行为、攻击者身份和实际利用情况，公开材料里没有，缺少独立复核。
+## 想试着用，先补这三样
+
+如果打算把其中一个仓库拉下来试试，建议进仓库先确认三件事：许可证是什么，实际依赖哪个模型或运行时，最近一次提交和发布在什么时候。这三样决定了它能不能进团队环境，也决定了它是否还在维护。
+
+榜单上的 6 分是 Horizon 按“开源仓库进入日榜、有可观察的采用信号”给的，只代表热度这一层。代码质量如何，它回答不了。
+
+本期简报里另外三条关注词新闻，Horizon 都只拿到聚合标题，没有正文和可核对的成绩，评分 4.0/10，这篇不展开。两条 Trending 记录有具体数字，可以对照着看。**星数是真的，差别也是真的，简介之外的东西得自己去看。**
 
 ## 参考
 
-- [oss-security 邮件列表：Debian anacron 后门报告](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-- [anacron(8) Debian bookworm 手册页](https://manpages.debian.org/bookworm/anacron/anacron.8.en.html)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [google-gemini/demolab](https://github.com/google-gemini/demolab)
+- [GitHub Trending Today 日榜 RSS](https://githubtrending.today/feed.xml)

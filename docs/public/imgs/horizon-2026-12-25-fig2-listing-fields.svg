@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">榜单条目能告诉读者什么，不能告诉什么</title>
+  <desc id="f2d">五行对照，左列是识别的元素，中列是条目里的原文或数，右列是条目里有没有给出。以 ui-ux-pro-max-skill 为例。</desc>
+  <defs><style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+    .sub { fill: #6f7480; font-size: 12px; }
+    .ch { fill: #6f7480; font-size: 10.5px; font-weight: 700; }
+    .row { fill: #23262e; font-size: 12.5px; }
+    .val { fill: #23262e; font-size: 12px; }
+    .yes { fill: #2f5fd0; font-size: 11.5px; font-weight: 700; }
+    .no { fill: #8b8f9a; font-size: 11.5px; }
+    .cap { fill: #8b8f9a; font-size: 9.5px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="290" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="289" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="serif hd" x="32" y="46">榜单条目里有什么，缺什么</text>
+  <text class="t sub" x="32" y="72">五行逐项对照，最右一列写条目里有没有</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <text class="t ch" x="32" y="108">项目</text>
+  <text class="t ch" x="264" y="108">条目里给的</text>
+  <text class="t ch" x="608" y="108" text-anchor="end">有没有</text>
+  <line x1="32" y1="116" x2="608" y2="116" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="135">仓库名与总星</text>
+  <text class="t val" x="264" y="135">nextlevelbuilder / 170,515</text>
+  <text class="t yes" x="608" y="135" text-anchor="end">有</text>
+  <line x1="32" y1="143" x2="608" y2="143" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="162">当日新增星数</text>
+  <text class="t val" x="264" y="162">+1,251，榜第 1</text>
+  <text class="t yes" x="608" y="162" text-anchor="end">有</text>
+  <line x1="32" y1="170" x2="608" y2="170" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="189">一句话定位</text>
+  <text class="t val" x="264" y="189">跨平台 UI/UX 设计智能</text>
+  <text class="t yes" x="608" y="189" text-anchor="end">有</text>
+  <line x1="32" y1="197" x2="608" y2="197" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="216">模型、版本、许可证</text>
+  <text class="t val" x="264" y="216">未出现</text>
+  <text class="t no" x="608" y="216" text-anchor="end">无</text>
+  <line x1="32" y1="224" x2="608" y2="224" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="243">具体能力与演示</text>
+  <text class="t val" x="264" y="243">只有简介一句话</text>
+  <text class="t no" x="608" y="243" text-anchor="end">无</text>
+  <text class="t cap" x="32" y="274">以 ui-ux-pro-max-skill 为例，取自榜单条目与仓库简介 · oldbird.run</text>
+</svg>
