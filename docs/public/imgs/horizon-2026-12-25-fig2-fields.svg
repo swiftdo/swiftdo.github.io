@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 464" width="640" height="464" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">这条日榜记录里，哪五样有、哪五样没有</title>
+  <desc id="f2d">十行对照：上半是条目给出的五项（仓库名、星数、排名、语言、简介），下半是条目没有的五项（平台、模型、版本、许可证、提交）。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .ch { fill: #5f6470; font-size: 11px; font-weight: 700; }
+    .row { fill: #23262e; font-size: 13px; }
+    .val { fill: #23262e; font-size: 12.5px; }
+    .mono12 { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #23262e; font-size: 12px; }
+    .yes { fill: #2f5fd0; font-size: 12px; font-weight: 700; }
+    .no { fill: #8b8f9a; font-size: 12px; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="464" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="463" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">这条日榜记录里，哪五样有、哪五样没有</text>
+  <text class="t sub" x="32" y="72">栏目取自 ui-ux-pro-max-skill 的日榜条目：仓库简介与榜单自带的数字</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <text class="t ch" x="32" y="106">判断时要看的</text>
+  <text class="t ch" x="196" y="106">条目里写的</text>
+  <text class="t ch" x="608" y="106" text-anchor="end">有没有</text>
+  <line x1="32" y1="114" x2="608" y2="114" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t row" x="32" y="140">仓库名</text>
+  <text class="t val" x="196" y="140">ui-ux-pro-max-skill</text>
+  <text class="t yes" x="608" y="140" text-anchor="end">有</text>
+  <text class="t row" x="32" y="171">累计与今日星数</text>
+  <text class="t val" x="196" y="171">170,515 · 今日 +1,251</text>
+  <text class="t yes" x="608" y="171" text-anchor="end">有</text>
+  <text class="t row" x="32" y="202">榜单排名</text>
+  <text class="t val" x="196" y="202">榜第 1</text>
+  <text class="t yes" x="608" y="202" text-anchor="end">有</text>
+  <text class="t row" x="32" y="233">主要语言</text>
+  <text class="t val" x="196" y="233">Python</text>
+  <text class="t yes" x="608" y="233" text-anchor="end">有</text>
+  <text class="t row" x="32" y="264">一句话简介</text>
+  <text class="t val" x="196" y="264">跨多个平台的专业 UI/UX 设计智能</text>
+  <text class="t yes" x="608" y="264" text-anchor="end">有</text>
+  <line x1="32" y1="271" x2="608" y2="271" stroke="#23262e" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="t row" x="32" y="295">支持哪些平台</text>
+  <text class="t no" x="196" y="295">条目里未出现</text>
+  <text class="t no" x="608" y="295" text-anchor="end">无</text>
+  <text class="t row" x="32" y="326">依赖哪个模型或运行时</text>
+  <text class="t no" x="196" y="326">条目里未出现</text>
+  <text class="t no" x="608" y="326" text-anchor="end">无</text>
+  <text class="t row" x="32" y="357">版本号与最近发布</text>
+  <text class="t no" x="196" y="357">条目里未出现</text>
+  <text class="t no" x="608" y="357" text-anchor="end">无</text>
+  <text class="t row" x="32" y="388">开源许可证</text>
+  <text class="t no" x="196" y="388">条目里未出现</text>
+  <text class="t no" x="608" y="388" text-anchor="end">无</text>
+  <text class="t row" x="32" y="419">最近一次提交</text>
+  <text class="t no" x="196" y="419">条目里未出现</text>
+  <text class="t no" x="608" y="419" text-anchor="end">无</text>
+  <text class="t cap" x="32" y="452">实线以上：从榜单和仓库简介就能读到。虚线以下：要进仓库才能确认 · oldbird.run</text>
+</svg>
