@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 416" width="640" height="416" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">同一天的三条记录，星数差 18 倍</title>
+  <desc id="f1d">三行，每行一条横条，按同一比例从同一起点画累计星数：ui-ux-pro-max-skill 170,820、NOCA 12,656、demolab 9,711；右侧单列当天新增 1,251、1,669、560。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .top { fill: #2f5fd0; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; }
+    .nm { fill: #23262e; font-size: 15.5px; font-weight: 700; }
+    .num { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+    .plus { fill: #2f5fd0; font-size: 12.5px; font-weight: 700; }
+    .note { fill: #5f6470; font-size: 12px; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="416" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="415" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">同一天的三条记录，星数差 18 倍</text>
+  <text class="t sub" x="32" y="72">横条按累计星数等比，从同一左端起画；今日新增单列在右侧</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <text class="t top" x="32" y="118">榜第 1</text>
+  <text class="mono nm" x="32" y="138">ui-ux-pro-max-skill</text>
+  <text class="t plus" x="608" y="138" text-anchor="end">今日 +1,251</text>
+  <rect x="32" y="150" width="576.0" height="18" rx="3" fill="#2f5fd0"/>
+  <text class="t num" x="608" y="192" text-anchor="end">170,820 星</text>
+  <text class="t top" x="32" y="234">榜第 4</text>
+  <text class="mono nm" x="32" y="254">NOCA</text>
+  <text class="t plus" x="608" y="254" text-anchor="end">今日 +1,669</text>
+  <rect x="32" y="266" width="42.7" height="18" rx="3" fill="#8a8f99"/>
+  <text class="t num" x="82.7" y="280">12,656 星</text>
+  <text class="t top" x="32" y="322">榜第 2</text>
+  <text class="mono nm" x="32" y="342">demolab</text>
+  <text class="t plus" x="608" y="342" text-anchor="end">今日 +560</text>
+  <rect x="32" y="354" width="32.7" height="18" rx="3" fill="#8a8f99"/>
+  <text class="t num" x="72.7" y="368">9,711 星</text>
+  <line x1="32" y1="380" x2="608" y2="380" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t note" x="32" y="400">蓝条为榜一，满格 576px；两条灰条按累计星数等比例缩短</text>
+</svg>

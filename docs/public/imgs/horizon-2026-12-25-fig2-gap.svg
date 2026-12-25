@@ -9,7 +9,6 @@
     .ch { fill: #5f6470; font-size: 11px; font-weight: 700; }
     .row { fill: #23262e; font-size: 13px; }
     .val { fill: #23262e; font-size: 12.5px; }
-    .mono12 { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #23262e; font-size: 12px; }
     .yes { fill: #2f5fd0; font-size: 12px; font-weight: 700; }
     .no { fill: #8b8f9a; font-size: 12px; }
     .cap { fill: #8b8f9a; font-size: 10px; }
@@ -17,7 +16,7 @@
   <rect x="0" y="0" width="640" height="464" fill="#f7f7f5"/>
   <rect x="0.5" y="0.5" width="639" height="463" fill="none" stroke="#e3e2dd" stroke-width="1"/>
   <text class="t hd" x="32" y="46">这条日榜记录里，哪五样有、哪五样没有</text>
-  <text class="t sub" x="32" y="72">栏目取自 ui-ux-pro-max-skill 的日榜条目：仓库简介与榜单自带的数字</text>
+  <text class="t sub" x="32" y="72">以 ui-ux-pro-max-skill 的日榜条目为例：仓库简介与榜单自带的数字</text>
   <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
   <text class="t ch" x="32" y="106">判断时要看的</text>
   <text class="t ch" x="196" y="106">条目里写的</text>
@@ -27,7 +26,7 @@
   <text class="t val" x="196" y="140">ui-ux-pro-max-skill</text>
   <text class="t yes" x="608" y="140" text-anchor="end">有</text>
   <text class="t row" x="32" y="171">累计与今日星数</text>
-  <text class="t val" x="196" y="171">170,515 · 今日 +1,251</text>
+  <text class="t val" x="196" y="171">170,820 · 今日 +1,251</text>
   <text class="t yes" x="608" y="171" text-anchor="end">有</text>
   <text class="t row" x="32" y="202">榜单排名</text>
   <text class="t val" x="196" y="202">榜第 1</text>
