@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 441" width="640" height="441" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">anacron 影响范围与处置</title>
+  <desc id="f1d">上半部分逐行列出各发行版对 anacron 后门的受影响状态，右侧色块是处置结论；底部灰条提示 /tmp 自查方法及其文件大小会变化的坑。</desc>
+  <defs>
+    <style>
+      .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+      .hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+      .sub { fill: #6f7480; font-size: 12px; }
+      .rt { fill: #23262e; font-size: 14px; font-weight: 700; }
+      .rs { fill: #6f7480; font-size: 10.5px; }
+      .chip { font-size: 9.5px; font-weight: 700; }
+      .note { fill: #23262e; font-size: 10.5px; }
+      .cap { fill: #8b8f9a; font-size: 9.5px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="640" height="441" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="440" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="serif hd" x="32" y="45">anacron 影响范围：先看自己在哪一侧</text>
+  <text class="t sub" x="32" y="65.4">upstream anacron 2.3-46 至 2.3-53 被植入后门；按发行版频道分两侧看</text>
+  <line x1="32" y1="79.4" x2="608" y2="79.4" stroke="#23262e" stroke-width="2"/>
+  <text class="t rt" x="32" y="116.4">Debian 稳定版（trixie）</text>
+  <text class="t rs" x="32" y="132.4">停在 2.3-43，低于受影响区间</text>
+  <rect x="552.0" y="111.4" width="56.0" height="24" rx="12" fill="#e6f0eb"/>
+  <text class="t chip" x="580.0" y="127.4" fill="#2f7d5b" text-anchor="middle">不受影响</text>
+  <line x1="32" y1="145.4" x2="608" y2="145.4" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t rt" x="32" y="164.4">Debian testing / sid</text>
+  <text class="t rs" x="32" y="180.4">滚动更新，会带上 2.3-46 至 2.3-53</text>
+  <rect x="542.5" y="159.4" width="65.5" height="24" rx="12" fill="#f6e7e2"/>
+  <text class="t chip" x="575.2" y="175.4" fill="#b4543c" text-anchor="middle">核查后处理</text>
+  <line x1="32" y1="193.4" x2="608" y2="193.4" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t rt" x="32" y="212.4">Ubuntu 26.10</text>
+  <text class="t rs" x="32" y="228.4">桌面版默认安装 anacron</text>
+  <rect x="542.5" y="207.4" width="65.5" height="24" rx="12" fill="#f6e7e2"/>
+  <text class="t chip" x="575.2" y="223.4" fill="#b4543c" text-anchor="middle">核查后处理</text>
+  <line x1="32" y1="241.4" x2="608" y2="241.4" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t rt" x="32" y="260.4">Ubuntu 27.04 每日构建</text>
+  <text class="t rs" x="32" y="276.4">镜像包含受影响版本</text>
+  <rect x="542.5" y="255.4" width="65.5" height="24" rx="12" fill="#f6e7e2"/>
+  <text class="t chip" x="575.2" y="271.4" fill="#b4543c" text-anchor="middle">核查后处理</text>
+  <line x1="32" y1="289.4" x2="608" y2="289.4" stroke="#e7e6e1" stroke-width="1"/>
+  <text class="t rt" x="32" y="308.4">Kali Linux</text>
+  <text class="t rs" x="32" y="324.4">发行过受影响版本</text>
+  <rect x="542.5" y="303.4" width="65.5" height="24" rx="12" fill="#f6e7e2"/>
+  <text class="t chip" x="575.2" y="319.4" fill="#b4543c" text-anchor="middle">核查后处理</text>
+  <rect x="32" y="349.4" width="576" height="52.0" rx="4" fill="#efeeea"/>
+  <rect x="32" y="349.4" width="3" height="52.0" fill="#2f5fd0"/>
+  <text class="t note" x="46" y="370.4">自查提示：在 /tmp/anacron-* 里搜特征 Message-ID；anacron 跑过一次会追加邮件头，文件从约 4096 字节变成</text>
+  <text class="t note" x="46" y="387.4">4300 字节左右，只按大小找会漏报。</text>
+  <text class="t cap" x="32" y="423.4">资料：oss-security（2026-12-24）· 处置：能降级则降级，否则移除</text>
+  <text class="t cap" x="608" y="423.4" text-anchor="end">oldbird.run</text>
+</svg>
