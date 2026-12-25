@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">版本区间示意：被点名的只有 2.3-46 到 2.3-53 这一段</title>
+  <desc id="f1d">一条从左到右的版本轴。2.3-30 单独标出，位于区间之外；2.3-46 到 2.3-53 被浅蓝圆角框圈在一起。右侧虚线表示材料没有提及的部分。</desc>
+  <defs><style>
+    .t { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .serif { font-family: Georgia, "Songti SC", "Noto Serif CJK SC", serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    ..hd { fill: #23262e; font-size: 21px; font-weight: 700; }
+    ..sub { fill: #6f7480; font-size: 12px; }
+    ..lbl { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+    ..sm { fill: #6f7480; font-size: 11px; }
+    ..cap { fill: #8b8f9a; font-size: 9.5px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="300" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="299" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="serif hd" x="32" y="46">版本轴只标出被点名的两处</text>
+  <text class="t sub" x="32" y="72">从左到右按版本顺序；间距为示意，不代表版本数量</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <line x1="40" y1="170" x2="590" y2="170" stroke="#c9cbd1" stroke-width="1.5"/>
+  <path d="M 582 165 L 591 170 L 582 175 Z" fill="#c9cbd1"/>
+  <circle cx="58" cy="170" r="6.5" fill="#ffffff" stroke="#8a8f99" stroke-width="2"/>
+  <text class="t mono lbl" x="58" y="144" text-anchor="middle">2.3-30</text>
+  <text class="t sm" x="58" y="200" text-anchor="middle">区间之外</text>
+  <rect x="302" y="144" width="124" height="52" rx="8" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.5"/>
+  <circle cx="318" cy="170" r="5.5" fill="#2f5fd0"/>
+  <circle cx="410" cy="170" r="5.5" fill="#2f5fd0"/>
+  <text class="t mono lbl" x="318" y="140" text-anchor="middle">2.3-46</text>
+  <text class="t mono lbl" x="410" y="140" text-anchor="middle">2.3-53</text>
+  <text class="t sm" x="364.0" y="212" text-anchor="middle" fill="#2f5fd0" style="font-weight:700">受影响版本区间</text>
+  <line x1="462" y1="170" x2="582" y2="170" stroke="#c9cbd1" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <text class="t sm" x="522.0" y="158" text-anchor="middle">材料未提及</text>
+  <text class="t cap" x="32" y="254">来源：谷歌安全团队经 oss-security 公开的审计报告（2026-12-24）。</text>
+  <text class="t cap" x="32" y="270">2.3-30 取自 Debian 11 的 anacron 软件包页面。</text>
+  <text class="t cap" x="608" y="286" text-anchor="end">oldbird.run</text>
+</svg>
