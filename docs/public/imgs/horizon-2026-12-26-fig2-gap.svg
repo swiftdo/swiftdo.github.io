@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">横轴是底子，纵轴是当天</title>
+  <desc id="f2d">散点图。同榜四个仓库：Thysrael/Horizon 累计 19,030、单日 1,295；nextlevelbuilder/ui-ux-pro-max-skill 累计 172,535、单日 1,280；future-agi 累计 6,237、单日 1,180；alibaba/open-code-review 累计 61,630、单日 437。蓝色圆点是本期入选的两条。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .ax { fill: #5f6470; font-size: 11px; }
+    .lb { fill: #23262e; font-size: 13px; font-weight: 700; }
+    .lk { fill: #2f5fd0; font-size: 13px; font-weight: 700; }
+    .lv { fill: #5f6470; font-size: 11.5px; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="400" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="399" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">横轴是底子，纵轴是当天</text>
+  <text class="t sub" x="32" y="72">同为 12 月 26 日 15:07 榜单前几名，蓝色是本期入选的两条</text>
+  <line x1="80" y1="100" x2="80" y2="320" stroke="#23262e" stroke-width="1.5"/>
+  <line x1="80" y1="320" x2="608" y2="320" stroke="#23262e" stroke-width="1.5"/>
+  <text class="t ax" x="72" y="104" text-anchor="end">1,350</text>
+  <text class="t ax" x="72" y="165" text-anchor="end">1,000</text>
+  <text class="t ax" x="72" y="226" text-anchor="end">650</text>
+  <text class="t ax" x="72" y="287" text-anchor="end">300</text>
+  <text class="t ax" x="80" y="336">0</text>
+  <text class="t ax" x="200" y="336" text-anchor="middle">45,000</text>
+  <text class="t ax" x="320" y="336" text-anchor="middle">90,000</text>
+  <text class="t ax" x="440" y="336" text-anchor="middle">135,000</text>
+  <text class="t ax" x="560" y="336" text-anchor="middle">180,000</text>
+  <text class="t cap" x="608" y="354" text-anchor="end">横轴：累计星数　纵轴：单日新增</text>
+  <line x1="80" y1="161.7" x2="608" y2="161.7" stroke="#e3e2dd" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="121.6" y1="100" x2="121.6" y2="320" stroke="#e3e2dd" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="190.3" y1="100" x2="190.3" y2="320" stroke="#e3e2dd" stroke-width="1" stroke-dasharray="2 4"/>
+  <line x1="342.3" y1="100" x2="342.3" y2="320" stroke="#e3e2dd" stroke-width="1" stroke-dasharray="2 4"/>
+  <!-- Horizon 19,030 ; 1,295 -->
+  <circle cx="121.6" cy="106.1" r="4.5" fill="#23262e"/>
+  <text class="t lb" x="132" y="112">Thysrael/Horizon</text>
+  <text class="t lv" x="132" y="126">19,030 · +1,295</text>
+  <!-- ui-ux-pro-max-skill 172,535 ; 1,280 -->
+  <circle cx="541.2" cy="108.5" r="4.5" fill="#23262e"/>
+  <text class="t lb" x="531" y="102" text-anchor="end">ui-ux-pro-max-skill</text>
+  <text class="t lv" x="531" y="118" text-anchor="end">172,535 · +1,280</text>
+  <!-- future-agi 6,237 ; 1,180 -->
+  <circle cx="93.6" cy="139.1" r="5" fill="#2f5fd0"/>
+  <text class="t lk" x="104" y="143">future-agi</text>
+  <text class="t lv" x="104" y="157">6,237 · +1,180</text>
+  <!-- open-code-review 61,630 ; 437 -->
+  <circle cx="244.8" cy="265.3" r="5" fill="#2f5fd0"/>
+  <text class="t lk" x="255" y="261">open-code-review</text>
+  <text class="t lv" x="255" y="275">61,630 · +437</text>
+
+  <text class="t cap" x="32" y="384">GitHub Trending Today · 12-26 15:07 · 资料：Horizon 简报</text>
+</svg>

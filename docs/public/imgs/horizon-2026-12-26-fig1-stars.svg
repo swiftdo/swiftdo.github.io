@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">61,630 星对 1,180 星</title>
+  <desc id="f1d">两行条形图。上排累计星数：open-code-review 61,630，future-agi 6,237；下排单日新增：open-code-review 437，future-agi 1,180。每排按本行最大值定比例。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .ch { fill: #5f6470; font-size: 11px; font-weight: 700; }
+    .nm { fill: #23262e; font-size: 14px; font-weight: 700; }
+    .v { fill: #23262e; font-size: 13px; font-weight: 700; }
+    .vk { fill: #2f5fd0; font-size: 13px; font-weight: 700; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="340" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="339" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">61,630 星对 1,180 星</text>
+  <text class="t sub" x="32" y="72">两个仓库各占一种颜色，上排累计，下排单日新增</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+
+  <text class="t ch" x="32" y="110">累计星数</text>
+  <text class="t nm" x="32" y="144">open-code-review</text>
+  <rect x="32" y="152" width="400" height="18" rx="2" fill="#23262e"/>
+  <text class="t v" x="440" y="166">61,630</text>
+  <text class="t nm" x="32" y="204">future-agi</text>
+  <rect x="32" y="212" width="40.5" height="18" rx="2" fill="#2f5fd0"/>
+  <text class="t vk" x="80.5" y="226">6,237</text>
+  <line x1="32" y1="246" x2="608" y2="246" stroke="#e3e2dd" stroke-width="1"/>
+
+  <text class="t ch" x="32" y="268">单日新增</text>
+  <text class="t nm" x="144" y="268">open-code-review</text>
+  <rect x="344" y="254" width="148.1" height="18" rx="2" fill="#23262e"/>
+  <text class="t v" x="500" y="268">437</text>
+  <text class="t nm" x="144" y="298">future-agi</text>
+  <rect x="344" y="284" width="240" height="18" rx="2" fill="#2f5fd0"/>
+  <text class="t vk" x="592" y="298">1,180</text>
+
+  <text class="t cap" x="32" y="324">上排满条 = 61,630，下排满条 = 1,180，两排条长不可互比</text>
+  <text class="t cap" x="608" y="324" text-anchor="end">GitHub Trending Today · 12-26 15:07</text>
+</svg>
