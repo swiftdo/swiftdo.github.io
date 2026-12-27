@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 472" width="640" height="472" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">两张表：先要什么，再交什么</title>
+  <desc id="f2d">左列 agent-sprite-forge v1.1.0，右列 reverse-api-engineer v0.19.0，各四行：前三行是硬门槛，第四行是 README 自报的上限。蓝色条是绕不开的硬门槛，灰条是自报的限制。</desc>
+  <defs><style>    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .col { fill: #f7f7f5; font-size: 12.5px; font-weight: 700; }
+    .k { fill: #8b8f9a; font-size: 11px; }
+    .m { font-family: ui-monospace, Menlo, monospace; font-weight: 700; font-size: 12px; }
+    .v { font-family: ui-monospace, Menlo, monospace; font-size: 11px; fill: #5f6470; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="472" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="471" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">两张表：先要什么，再交什么</text>
+  <text class="t sub" x="32" y="72">每列四行。蓝条是绕不开的硬门槛，灰条是 README 自报的上限</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <rect x="32" y="104" width="280" height="26" rx="2" fill="#23262e"/>
+  <text class="mono col" x="44" y="121">0x0funky / agent-sprite-forge</text>
+  <rect x="328" y="104" width="280" height="26" rx="2" fill="#23262e"/>
+  <text class="mono col" x="340" y="121">kalil0321 / reverse-api-engineer</text>
+  <rect x="32" y="142" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="46" y="156">硬门槛</text>
+  <text class="m" x="46" y="178"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">Python 3.10+ 与 numpy、Pillow、scipy</tspan></text>
+  <text class="v" x="46" y="197">出视频另要 ffmpeg 5.1 以上</text>
+  <line x1="32" y1="210" x2="312" y2="210" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="328" y="142" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="342" y="156">硬门槛</text>
+  <text class="m" x="342" y="178"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">uv tool install，PyPI 上是 0.19.0</tspan></text>
+  <text class="v" x="342" y="197">Python 3.11+；停用 Intel Mac 与 32 位 Windows</text>
+  <line x1="328" y1="210" x2="608" y2="210" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="32" y="218" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="46" y="232">硬门槛</text>
+  <text class="m" x="46" y="254"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">图像与视频：五家 API key 之一</tspan></text>
+  <text class="v" x="46" y="273">或用已登录的 Codex、Antigravity、Grok CLI</text>
+  <line x1="32" y1="286" x2="312" y2="286" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="328" y="218" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="342" y="232">硬门槛</text>
+  <text class="m" x="342" y="254"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">agent 模式需 Node.js 20.19+、Chrome 146+</tspan></text>
+  <text class="v" x="342" y="273">且要在 chrome://inspect 打开远程调试</text>
+  <line x1="328" y1="286" x2="608" y2="286" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="32" y="294" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="46" y="308">硬门槛</text>
+  <text class="m" x="46" y="330"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">首领战与横版关卡要 Blender 4.2+</tspan></text>
+  <text class="v" x="46" y="349">浏览器用 Chrome、Edge 或 Chromium</text>
+  <line x1="32" y1="362" x2="312" y2="362" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="328" y="294" width="4" height="60" fill="#2f5fd0"/>
+  <text class="t k" x="342" y="308">硬门槛</text>
+  <text class="m" x="342" y="330"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">逆向第三方站点，牵涉到网站条款</tspan></text>
+  <text class="v" x="342" y="349">Caveats 只写了两条注意事项</text>
+  <line x1="328" y1="362" x2="608" y2="362" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="32" y="370" width="4" height="60" fill="#8a8f99"/>
+  <text class="t k" x="46" y="384">自报上限</text>
+  <text class="m" x="46" y="406"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">只在一台 Windows 的 Chrome、Edge 上试过</tspan></text>
+  <text class="v" x="46" y="425">生成的图与视频不在 MIT 许可覆盖内</text>
+  <line x1="32" y1="438" x2="312" y2="438" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="328" y="370" width="4" height="60" fill="#8a8f99"/>
+  <text class="t k" x="342" y="384">自报上限</text>
+  <text class="m" x="342" y="406"><tspan class="t" font-weight="400" fill="#23262e" font-size="12.5">隔离模式走本机 Ollama，只重跑已有抓包</tspan></text>
+  <text class="v" x="342" y="425">隔离下 agent 与 manual 抓包被拒绝</text>
+  <line x1="328" y1="438" x2="608" y2="438" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t cap" x="32" y="458">来源：两份 README 的 Quickstart、Requirements、Install、Notes and limits、Caveats 与 Isolated runs 各节</text>
+</svg>
