@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" width="640" height="296" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">0.75 美元折回来是 5.02 元</title>
+  <desc id="f2d">每 1000 次成功的图片搜索请求。媒体标题写 5 元；DeepSeek 计费页写 0.75 美元，按 2026-12-27 汇率 1 美元兑 6.6903 元折算为 5.02 元。两者相差 0.02 元。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .nm { fill: #23262e; font-size: 14px; font-weight: 700; }
+    .v { fill: #23262e; font-size: 13px; font-weight: 700; }
+    .vk { fill: #2f5fd0; font-size: 13px; font-weight: 700; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+    .ax { fill: #8b8f9a; font-size: 10.5px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="296" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="295" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">0.75 美元折回来是 5.02 元</text>
+  <text class="t sub" x="32" y="72">每 1,000 次成功的图片搜索请求，同一计价单位</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+
+  <line x1="32" y1="100" x2="32" y2="226" stroke="#e3e2dd" stroke-width="1"/>
+  <line x1="224" y1="100" x2="224" y2="226" stroke="#e3e2dd" stroke-width="1"/>
+  <line x1="416" y1="100" x2="416" y2="226" stroke="#e3e2dd" stroke-width="1"/>
+  <line x1="608" y1="100" x2="608" y2="226" stroke="#e3e2dd" stroke-width="1"/>
+
+  <text class="t nm" x="32" y="122">各家标题的报价</text>
+  <rect x="32" y="132" width="480" height="22" rx="2" fill="#23262e"/>
+  <text class="t v" x="520" y="148">5 元</text>
+
+  <text class="t nm" x="32" y="180">官方价目表折算</text>
+  <rect x="32" y="190" width="481.7" height="22" rx="2" fill="#2f5fd0"/>
+  <text class="t vk" x="522" y="206">5.02 元</text>
+
+  <text class="t ax" x="32" y="240" text-anchor="middle">0</text>
+  <text class="t ax" x="224" y="240" text-anchor="middle">2 元</text>
+  <text class="t ax" x="416" y="240" text-anchor="middle">4 元</text>
+  <text class="t ax" x="604" y="240" text-anchor="middle">6 元</text>
+
+  <line x1="32" y1="254" x2="608" y2="254" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t cap" x="32" y="276">官方价：Search API（文本和图片搜索）每 1,000 次成功请求 $0.75</text>
+  <text class="t cap" x="608" y="276" text-anchor="end">折算汇率 1 美元 = 6.6903 元 · 12-27</text>
+</svg>
