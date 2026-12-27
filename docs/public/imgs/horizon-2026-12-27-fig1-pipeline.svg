@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 614" width="640" height="614" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">同一个 agent，两种输入，两种产出</title>
+  <desc id="f1d">左右两列各四个方格，从上往下：左列是输入一句话、画主图、做动作、导出精灵表；右列是输入网址与目标、录流量成 HAR、模型读流量写客户端、客户端落盘。</desc>
+  <defs><style>
+    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .col { fill: #23262e; font-size: 12.5px; font-weight: 700; }
+    .rep { fill: #8b8f9a; font-size: 12px; }
+    .nm { fill: #23262e; font-size: 15px; font-weight: 700; }
+    .ds { fill: #5f6470; font-size: 12px; }
+    .st { fill: #8b8f9a; font-size: 10.5px; }
+    .kw { fill: #2f5fd0; font-size: 12px; font-weight: 700; }
+    .cap { fill: #8b8f9a; font-size: 10px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="614" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="613" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">同一个 agent，两种输入，两种产出</text>
+  <text class="t sub" x="32" y="72">左列 agent-sprite-forge：从一张画开始。右列 reverse-api-engineer：从一次抓包开始</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <rect x="32" y="112" width="280" height="24" rx="2" fill="#23262e"/>
+  <text class="mono col" x="42" y="128" style="font-size:11px;fill:#f7f7f5" xml:space="preserve">0x0funky / agent-sprite-forge</text>
+  <text class="t rep" x="32" y="154">榜单 #2 · 新增 512 星 · 累计 8,216</text>
+  <rect x="32" y="174" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="46" y="188">给 agent</text>
+  <text class="t ds" x="46" y="210">一句话点名角色</text>
+  <text class="t st" x="46" y="230">输入</text>
+  <line x1="46" y1="238" x2="46" y2="268" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M42.5 263 L46 269 L49.5 263" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="32" y="278" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="46" y="292">画主图</text>
+  <text class="t ds" x="46" y="314">出几张候选，人挑一张</text>
+  <text class="t st" x="46" y="334">中间产物</text>
+  <line x1="46" y1="342" x2="46" y2="372" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M42.5 367 L46 373 L49.5 367" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="32" y="382" width="4" height="62" fill="#2f5fd0"/>
+  <text class="t kw" x="46" y="396">做动作</text>
+  <text class="t ds" x="46" y="418">六个动作，各生成一段图生视频</text>
+  <text class="t st" x="46" y="438">中间产物</text>
+  <line x1="46" y1="446" x2="46" y2="476" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M42.5 471 L46 477 L49.5 471" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="32" y="486" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="46" y="500">导出</text>
+  <text class="t ds" x="46" y="522">拆帧、抠底，成精灵表</text>
+  <text class="t st" x="46" y="542">留在本机</text>
+  <text class="t cap" x="32" y="584">两个子技能接力，产出在本地</text>
+  <line x1="32" y1="594" x2="312" y2="594" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="328" y="112" width="280" height="24" rx="2" fill="#23262e"/>
+  <text class="mono col" x="338" y="128" style="font-size:11px;fill:#f7f7f5" xml:space="preserve">kalil0321 / reverse-api-engineer</text>
+  <text class="t rep" x="328" y="154">榜单 #5 · 新增 1,380 星 · 累计 13,222</text>
+  <rect x="328" y="174" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="342" y="188">给 agent</text>
+  <text class="t ds" x="342" y="210">网址加一句目标</text>
+  <text class="t st" x="342" y="230">输入</text>
+  <line x1="342" y1="238" x2="342" y2="268" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M338.5 263 L342 269 L345.5 263" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="328" y="278" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="342" y="292">录流量</text>
+  <text class="t ds" x="342" y="314">浏览器打开页面，录成 HAR</text>
+  <text class="t st" x="342" y="334">中间产物</text>
+  <line x1="342" y1="342" x2="342" y2="372" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M338.5 367 L342 373 L345.5 367" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="328" y="382" width="4" height="62" fill="#2f5fd0"/>
+  <text class="t kw" x="342" y="396">写客户端</text>
+  <text class="t ds" x="342" y="418">模型读 HAR，写出能跑的代码</text>
+  <text class="t st" x="342" y="438">中间产物</text>
+  <line x1="342" y1="446" x2="342" y2="476" stroke="#e3e2dd" stroke-width="1.5"/>
+  <path d="M338.5 471 L342 477 L345.5 471" fill="none" stroke="#8a8f99" stroke-width="1.5"/>
+  <rect x="328" y="486" width="4" height="62" fill="#8a8f99"/>
+  <text class="t kw" x="342" y="500">落盘</text>
+  <text class="t ds" x="342" y="522">客户端和示例用法放本机</text>
+  <text class="t st" x="342" y="542">留在本机</text>
+  <text class="t cap" x="328" y="584">manual / engineer / agent 三种模式</text>
+  <line x1="328" y1="594" x2="608" y2="594" stroke="#e3e2dd" stroke-width="1"/>
+</svg>
