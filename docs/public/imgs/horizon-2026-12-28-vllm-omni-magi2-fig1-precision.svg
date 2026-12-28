@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" role="img" aria-labelledby="t1 d1">
+  <title id="t1">八张 B300 上四种专家精度的耗时、峰值显存与 RGB 误差</title>
+  <desc id="d1">博客表格数据：咖啡馆 10 秒 720p prompt，seed 42，16 步，每种配置只跑一次。Native BF16 116.05 秒、峰值 166.98 GiB；FlashInfer BF16 113.36 秒、173.42 GiB、RGB 误差 1.44；FlashInfer MXFP8 114.15 秒、114.73 GiB、误差 2.37；FlashInfer NVFP4 111.58 秒、89.41 GiB、误差 7.23。RGB 误差是相对 Native BF16 的平均绝对误差。</desc>
+  <defs>
+    <style>
+      .f { font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .lab { font-size: 13px; fill: #374151; }
+      .g { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .v { font-size: 12px; fill: #1f2328; }
+      .e { font-size: 12px; font-weight: 700; fill: #2f5fd0; }
+      .n { font-size: 12px; fill: #6b7280; }
+      .h { font-size: 12px; font-weight: 700; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="409" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">四种专家精度的峰值显存与像素误差</text>
+  <text class="f sub" x="28" y="68">vLLM Blog 表格数据；8×B300，10 秒咖啡馆 prompt，每次配置各计时一次</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <text class="f h" x="28" y="108">峰值显存（最高一张卡，GiB）</text>
+  <line x1="28" y1="120" x2="612" y2="120" stroke="#e3e2dd"/>
+
+  <text class="f lab" x="28" y="144">Native BF16</text>
+  <rect x="140" y="131" width="330" height="18" rx="3" fill="#c9ced6"/>
+  <text class="f v" x="478" y="145">166.98</text>
+  <text class="f lab" x="28" y="176">FlashInfer BF16</text>
+  <rect x="140" y="163" width="343" height="18" rx="3" fill="#b9c0ca"/>
+  <text class="f v" x="491" y="177">173.42</text>
+  <text class="f lab" x="28" y="208">FlashInfer MXFP8</text>
+  <rect x="140" y="195" width="227" height="18" rx="3" fill="#8fa8d8"/>
+  <text class="f v" x="375" y="209">114.73</text>
+  <text class="f lab" x="28" y="240">FlashInfer NVFP4</text>
+  <rect x="140" y="227" width="177" height="18" rx="3" fill="#2f5fd0"/>
+  <text class="f e" x="325" y="241">89.41</text>
+
+  <line x1="28" y1="264" x2="612" y2="264" stroke="#e3e2dd"/>
+  <text class="f h" x="28" y="286">同一次请求的耗时（秒）</text>
+  <text class="f v" x="140" y="306">Native 116.05 · Fl. BF16 113.36 · MXFP8 114.15 · NVFP4 111.58</text>
+  <text class="f h" x="28" y="330">相对 Native BF16 的 RGB 平均绝对误差（0–255，逐帧原始像素）</text>
+  <text class="f v" x="140" y="350">FlashInfer BF16 1.44 · MXFP8 2.37 · NVFP4 7.23</text>
+  <line x1="28" y1="368" x2="612" y2="368" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="390">作者说明：每种配置只计时一次，不能据此认定 1.78 秒加速可复现；音频质量与口型同步未评分。</text>
+</svg>

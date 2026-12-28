@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" width="640" height="452" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Sol-Attn 与 Dense 注意力的服务端耗时对比</title>
+  <desc id="d1">vLLM Blog 表格数据：8 张 GPU 上同一 4 秒 720p 请求，Dense 与 Sol-Attn 的服务端耗时比，大于 1 表示更快。RTX PRO 6000：纯文本 1.63 倍、首帧 1.73 倍、混合参考 1.27 倍；H100：1.21 倍、1.07 倍、0.91 倍；H200：1.23 倍、1.08 倍、0.93 倍；B200：1.26 倍、1.05 倍、0.68 倍。每组为每个后端一次请求，开发权重。</desc>
+  <defs>
+    <style>
+      .f { font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .b { font-size: 13px; fill: #1f2328; }
+      .e { font-size: 13px; font-weight: 700; fill: #2f5fd0; }
+      .n { font-size: 12px; fill: #6b7280; }
+      .h { font-size: 12px; font-weight: 700; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="451" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">Sol-Attn 在四套 8 卡系统上的耗时比</text>
+  <text class="f sub" x="28" y="68">vLLM Blog 表格；4 秒 720p 请求，数值为 Dense 服务端时间 ÷ Sol-Attn 服务端时间</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <text class="f h" x="28" y="110">系统</text>
+  <text class="f h" x="234" y="110">纯文本</text>
+  <text class="f h" x="334" y="110">首帧锁定</text>
+  <text class="f h" x="444" y="110">混合参考</text>
+  <line x1="28" y1="122" x2="612" y2="122" stroke="#e3e2dd"/>
+
+  <text class="f b" x="28" y="152">RTX PRO 6000</text>
+  <text class="f e" x="234" y="152">1.63×</text>
+  <text class="f e" x="334" y="152">1.73×</text>
+  <text class="f e" x="444" y="152">1.27×</text>
+  <line x1="28" y1="170" x2="612" y2="170" stroke="#e3e2dd"/>
+
+  <text class="f b" x="28" y="200">H100</text>
+  <text class="f e" x="234" y="200">1.21×</text>
+  <text class="f e" x="334" y="200">1.07×</text>
+  <text class="f b" x="444" y="200">0.91×</text>
+  <line x1="28" y1="218" x2="612" y2="218" stroke="#e3e2dd"/>
+
+  <text class="f b" x="28" y="248">H200</text>
+  <text class="f e" x="234" y="248">1.23×</text>
+  <text class="f e" x="334" y="248">1.08×</text>
+  <text class="f b" x="444" y="248">0.93×</text>
+  <line x1="28" y1="266" x2="612" y2="266" stroke="#e3e2dd"/>
+
+  <text class="f b" x="28" y="296">B200</text>
+  <text class="f e" x="234" y="296">1.26×</text>
+  <text class="f e" x="334" y="296">1.05×</text>
+  <text class="f b" x="444" y="296">0.68×</text>
+  <line x1="28" y1="314" x2="612" y2="314" stroke="#e3e2dd"/>
+
+  <text class="f n" x="28" y="340">低于 1× 表示 Sol-Attn 更慢；混合参考在 H100、H200、B200 上都是 Dense 更快。</text>
+  <text class="f n" x="28" y="362">B200 上混合参考 54.48 秒变为 79.76 秒；纯文本 31.72 秒变为 25.12 秒。</text>
+  <line x1="28" y1="384" x2="612" y2="384" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="406">每组每个后端只跑一次请求，使用开发权重；不同系统可能在不同主机上测。</text>
+</svg>
