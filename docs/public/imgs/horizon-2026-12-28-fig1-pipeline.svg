@@ -61,7 +61,7 @@
   <text class="f m b" x="494" y="206" font-size="11.5">"result"</text>
   <text class="f s" x="494" y="223">正文、评论、字幕</text>
   <text class="f m b" x="494" y="252" font-size="11.5">"error.hint"</text>
-  <text class="f s" x="494" y="269">失败时的修复命令</text>
+  <text class="f s" x="494" y="269">报错提示信息</text>
   <line x1="494" y1="292" x2="598" y2="292" stroke="#e3e2dd"/>
   <text class="f s" x="494" y="314">Agent 读字段直接答</text>
   <text class="f s" x="494" y="332">不用自己解析网页</text>
