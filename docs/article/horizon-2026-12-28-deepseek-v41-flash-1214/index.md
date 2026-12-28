@@ -17,9 +17,9 @@ DeepSeek-V4.1-Flash-1214 是 DeepSeek 在 2026 年 12 月 14 日发布的 Flash 
 
 官方新闻公告写明，DeepSeek V4.1 Flash 通过英伟达 GPU 和昇腾 950DT 联合训练，最新版本迭代至 V4.1-Flash-1214，API 调用方式保持不变。更新日志列出三块内容。
 
-- 性能与耗时：相比 1017 版本，新模型在总输出长度相近的情况下借助并行工具调用，减少了等待工具返回的次数与时间，缩短端到端任务耗时。公告称整体性能已媲美参数规模为其数倍的其他开源模型，同时写明仍与海外顶尖模型存在差距。
-- 自动电脑操作：强化了 CUA（Computer Use Agent）能力，在 Agent 框架内授予权限并给出指令后，模型可读取屏幕信息并操作电脑完成任务。
-- 自我改进能力：公告称增强了对算子编写、框架设计等模型自我训练所需能力的训练，并为此构造了两个内部评测集：Internal-RSI-Infra-Bench 覆盖分布式并行与通信、强化学习基础设施、Agent Harness 开发、容错存储和集群故障排查；Internal-Ascend-Kernel-Bench 评测在昇腾 950DT 上编写算子。官方未公布这两个内部评测集的具体分数。
+- 性能与耗时。相比 1017 版本，新模型在总输出长度相近的情况下借助并行工具调用，减少了等待工具返回的次数与时间，缩短端到端任务耗时。公告称整体性能已媲美参数规模为其数倍的其他开源模型，同时写明仍与海外顶尖模型存在差距。
+- 自动电脑操作。强化了 CUA（Computer Use Agent）能力，在 Agent 框架内授予权限并给出指令后，模型可读取屏幕信息并操作电脑完成任务。
+- 自我改进能力。公告称增强了对算子编写、框架设计等模型自我训练所需能力的训练，并为此构造了 Internal-RSI-Infra-Bench 与 Internal-Ascend-Kernel-Bench 两个内部评测集。前者覆盖分布式并行与通信、强化学习基础设施、Agent Harness 开发、容错存储和集群故障排查，后者评测在昇腾 950DT 上编写算子。公告没有列出这两个评测集的具体分数。
 
 ## 官方公布的基准测试成绩
 
@@ -41,7 +41,7 @@ DeepSeek-V4.1-Flash-1214 是 DeepSeek 在 2026 年 12 月 14 日发布的 Flash 
 
 官方文档写明，API 中继续使用模型名 `deepseek-flash` 即可访问这一版本，调用方式与价格保持不变。旧的 `deepseek-v4-flash` 与 `deepseek-v4-flash-vision-exp` 名称仍可调用，但对应模型已下线，请求由 DeepSeek-V4.1-Flash-1214 提供服务并按 Flash 价格计费。模型在 API 中的版本标识为 DeepSeek-V4.1-Flash-1214，上下文长度 1M，最大输出长度 384K。
 
-公告列出的可调用 CUA 能力的框架有 DeepSeek Harness（需升级至 0.3.0-rc2 版本）、Codex、Claude Code 与 OpenCode，并写明已适配 DSH CUA、Trycua、Codex CUA 等后端组合。
+公告列出的支持 CUA 能力的框架有 DeepSeek Harness（需升级至 0.3.0-rc2 版本）、Codex、Claude Code 与 OpenCode，并写明已适配 DSH CUA、Trycua、Codex CUA 等后端组合。
 
 官方文档首页给出的最小调用请求如下，需要先在终端把 `DEEPSEEK_API_KEY` 设为申请的 API key：
 
@@ -64,7 +64,7 @@ chat/completions \
 
 ## 价格、并发限制与自测要求
 
-官方「模型 & 价格」页显示，`deepseek-flash` 支持非思考模式与默认的思考模式，图像理解可用，FIM 补全只在非思考模式下支持。计费按输入和输出 token 总量计算，空闲与高峰两档价格见下。
+官方「模型 & 价格」页显示，`deepseek-flash` 支持非思考模式与默认的思考模式，图像理解可用，FIM 补全只在非思考模式下支持。计费按输入和输出 token 总量计算，价格分空闲与高峰两档，见下图。
 
 [![deepseek-flash 官方三档计费项与空闲高峰两档价格表](/imgs/horizon-2026-12-28-deepseek-v41-flash-1214-fig1-price.svg)](/imgs/horizon-2026-12-28-deepseek-v41-flash-1214-fig1-price.svg)
 
@@ -74,7 +74,7 @@ chat/completions \
 
 ## 开源权重与本地推理
 
-模型卡写明仓库与权重采用 MIT 许可证，权重文件共 48 个分片，含 fp8 与 fp4 量化张量。模型卡说明，`encoding/` 目录提供多轮对话、工具调用、思考模式、图片输入等场景的提示词编码参考实现，另提供 Rust 库 deepseek-recipe 作为生产用编码工具。官方推荐的采样参数为 `temperature` 1.0、`top_p` 1.0、上下文窗口 1M tokens、`max_tokens` 不少于 256K。
+模型卡写明仓库与权重采用 MIT 许可证。Hugging Face 仓库文件列表显示权重分 48 个 safetensors 分片，量化配置中权重为 fp8、专家为 fp4。模型卡说明，`encoding/` 目录提供多轮对话、工具调用、思考模式、图片输入等场景的提示词编码参考实现，另提供 Rust 库 deepseek-recipe 作为生产用编码工具。官方推荐的采样参数为 `temperature` 1.0、`top_p` 1.0、上下文窗口 1M tokens、`max_tokens` 不少于 256K。
 
 本地推理部分，模型卡指向 `inference/` 目录，并附上安装与转换命令：
 
@@ -91,7 +91,7 @@ python convert.py \
 
 代码块里 `HF_CKPT` 指下载后的 Hugging Face 权重目录，`SAVE_PATH` 为转换后分片的保存目录，对应官方说明中的 `HF_CKPT_PATH` 变量。`requirements.txt` 列出的依赖包括 torch 2.10.0 及以上、transformers、tokenizers、safetensors 0.7.0 及以上、numpy、sympy、Pillow、tilelang 0.1.12 与 tqdm。官方说明，转换脚本按张量并行度每卡生成一个 checkpoint 分片，默认 `MP=8`，示例与交互式对话通过 `torchrun` 启动多个进程运行。
 
-官方同时写明这项实现的边界：它是可读的参考实现，而非生产级服务引擎；生成部分是普通的自回归采样；自测命令 `python model.py` 使用未初始化权重，只检查张量形状与算子通路，不校验数值结果。
+官方同时写明这项实现的边界：定位是可读的参考实现，不是生产级服务引擎；生成部分是普通的自回归采样；自测命令 `python model.py` 使用未初始化权重，只检查张量形状与算子通路，不校验数值结果。
 
 ## 第三方平台上的调用量
 
