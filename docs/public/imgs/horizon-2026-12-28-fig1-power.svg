@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 478" width="640" height="478" role="img" aria-labelledby="f1t f1d">
+  <title id="f1t">同一台 M4 Max 笔记本，三个场景改前改后的电池取电</title>
+  <desc id="f1d">Aurora Feed 报告的数字。静态待机：改前 3.49 W，改后 2.38 W，macOS 同为 4.78 W。浅色桌面：改前 5.50 W，改后 3.04 W。窗口里放 1080p 视频：改前 8.83 W，改后 3.16 W。屏幕亮度设为千分之三十。</desc>
+  <defs><style>.t{font-family:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;} .v{fill:#23262e;font-size:13px;} .vb{fill:#23262e;font-size:14px;font-weight:700;} .vb2{fill:#2f5fd0;font-size:14px;font-weight:700;} .lab{fill:#23262e;font-size:14.5px;font-weight:700;} .sb{fill:#5f6470;font-size:11.5px;} .hd{fill:#23262e;font-size:22px;font-weight:700;} .sub{fill:#5f6470;font-size:12.5px;} .ft{fill:#5f6470;font-size:11.5px;} .th{fill:#8b8f9a;font-size:10.5px;letter-spacing:0.6px;}</style></defs>
+  <rect x="0" y="0" width="640" height="478" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="477" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">同一台笔记本，三个场景的电池取电</text>
+  <text class="t sub" x="32" y="72">改前、改后、macOS 同亮度；屏幕亮度 30/1000，单位是瓦（W）</text>
+  <line x1="32" y1="90" x2="608" y2="90" stroke="#23262e" stroke-width="2"/>
+  <line x1="170.0" y1="116" x2="170.0" y2="474" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t th" x="170.0" y="110" text-anchor="middle">0</text>
+  <line x1="244.4" y1="116" x2="244.4" y2="474" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t th" x="244.4" y="110" text-anchor="middle">2</text>
+  <line x1="318.9" y1="116" x2="318.9" y2="474" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t th" x="318.9" y="110" text-anchor="middle">4</text>
+  <line x1="393.3" y1="116" x2="393.3" y2="474" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t th" x="393.3" y="110" text-anchor="middle">6</text>
+  <line x1="467.8" y1="116" x2="467.8" y2="474" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t th" x="467.8" y="110" text-anchor="middle">8 W</text>
+  <text class="t lab" x="32" y="166">静态待机</text>
+  <text class="t sb" x="168" y="168">屏幕亮着，桌面不动</text>
+  <rect x="170" y="172" width="129.9" height="13" fill="#b9b8b2"/>
+  <text class="t v" x="305.9" y="184" >3.49 W</text>
+  <rect x="170" y="191" width="88.6" height="13" fill="#2f5fd0"/>
+  <text class="t vb2" x="264.6" y="203">2.38 W</text>
+  <text class="t vb2" x="604" y="203" text-anchor="end">−32%</text>
+  <rect x="170" y="210" width="177.9" height="13" fill="none" stroke="#5f6470" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text class="t v" x="353.9" y="222">macOS 4.78 W</text>
+  <text class="t lab" x="32" y="265">浅色桌面</text>
+  <text class="t sb" x="168" y="267">窗口和菜单在刷新</text>
+  <rect x="170" y="271" width="204.7" height="13" fill="#b9b8b2"/>
+  <text class="t v" x="380.7" y="283" >5.50 W</text>
+  <rect x="170" y="290" width="113.2" height="13" fill="#2f5fd0"/>
+  <text class="t vb2" x="289.2" y="302">3.04 W</text>
+  <text class="t vb2" x="604" y="302" text-anchor="end">−45%</text>
+  <text class="t lab" x="32" y="345">窗口里放视频</text>
+  <text class="t sb" x="168" y="347">1080p、每秒 60 帧</text>
+  <rect x="170" y="351" width="328.7" height="13" fill="#b9b8b2"/>
+  <text class="t v" x="504.7" y="363" >8.83 W</text>
+  <rect x="170" y="370" width="117.6" height="13" fill="#2f5fd0"/>
+  <text class="t vb2" x="293.6" y="382">3.16 W</text>
+  <text class="t vb2" x="604" y="382" text-anchor="end">−64%</text>
+  <line x1="32" y1="404" x2="608" y2="404" stroke="#d9d8d3" stroke-width="1"/>
+  <rect x="32" y="418" width="16" height="9" fill="#b9b8b2"/><text class="t ft" x="48" y="427">改前</text>
+  <rect x="102" y="418" width="16" height="9" fill="#2f5fd0"/><text class="t ft" x="124" y="427">改后</text>
+  <rect x="182" y="418" width="16" height="9" fill="none" stroke="#5f6470" stroke-dasharray="4 3"/><text class="t ft" x="204" y="427">macOS，对照</text>
+  <text class="t ft" x="32" y="450">百分数是改后比改前的降幅。满电续航按 99.6 Wh 除以这个瓦数推算。</text>
+</svg>
