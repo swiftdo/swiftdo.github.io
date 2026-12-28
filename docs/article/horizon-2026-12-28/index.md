@@ -1,87 +1,112 @@
 ---
-title: "M4 Max 上 Linux 的续航，报告说最高 2.8 倍，测的是同一台笔记本和它的 18 处修复"
-description: "Aurora Feed 测了一台 16 英寸 M4 Max MacBook Pro，换完 18 处修复后电池取电降了三到六成。报告同时写明屏幕调得很暗、每次只采 12 秒，评论区的质疑也集中在这一点。"
+title: "Agent-Reach 上手避坑：别从 PyPI 装，15 项功能没过实测"
+description: "给 AI 装一个 CLI 就能读小红书、B站、Reddit 等 14 个渠道，但 PyPI 同名包是李鬼，v1.6.3 发布时 40 个动作有 15 个没过实测。附正确装法与账号风险清单。"
 createTime: 2026/12/28 09:24:02
 date: 2026-12-28
 tags:
-  - Linux
-  - Apple Silicon
-  - 能耗
-  - Hacker News
+  - AI Agent
+  - CLI
+  - GitHub
 ---
 
-# M4 Max 上 Linux 的续航，报告说最高 2.8 倍，测的是同一台笔记本和它的 18 处修复
+# Agent-Reach 上手避坑：别从 PyPI 装，15 项功能没过实测
 
-一台 16 英寸的 M4 Max MacBook Pro，装上 Linux，修完 18 处耗电的问题之后，电池取电比修之前少了三到六成。降幅最大的场景是在窗口里放 1080p 视频，从 8.83 W 降到 3.16 W，满电续航按功率折算，从 11.3 小时变成 31.6 小时。这是 Aurora Feed 这份报告的结论，作者署名 AxxzyWasTaken，页面更新到 12 月 28 日 09:33（北京时间），当天凌晨出现在 Hacker News。
+Agent-Reach 是一个装在你电脑上的命令行工具（CLI）加 Agent 技能包，让 Claude Code、Codex、Cursor、WorkBuddy 这类本机 AI 能直接读取小红书、B站、YouTube、Reddit、GitHub、雪球等 14 个渠道的正文和评论，而不只是搜到一个标题。最新版是 12 月 22 日发布的 v1.6.3，代码采用 MIT 许可。
 
-**2.8 倍是拿修好的 Linux 和修之前的 Linux 比，和 macOS 无关。** 这个倍数只出现在窗口里放视频这一个场景。至于 macOS 那一栏，报告在同屏幕亮度下测得 4.78 W，比 Linux 修之前还高。这一点在讨论区被反复质疑。
+它的卖点是「免费、零 API 费用、一句话装好」，对经常要让 AI 整理中文社区讨论的人确实有用。但把 README、安装说明和最近三版发布记录翻完，会发现三个 README 首屏不会告诉你的坑：PyPI 上的同名包是别人的项目，部分渠道依赖第三方服务和小号登录态，最新版发布时有 15 个动作没过官方实测。
 
-## 一台机器，五种负载
+## 它靠什么把内容读回来
 
-全部数字来自同一台机器，芯片是 M4 Max，苹果内部型号 J616C 和 T6041，32 核 GPU、14 核 CPU。系统是 Linux 7.4（k304）配 Mesa w77 和 Hyprland，电源模式 Balanced，电池标称 99.6 Wh，连着 Wi-Fi，键盘背光关着。
+开源版支持 14 个渠道，README 按维护状态把它们分成了三档：
 
-屏幕亮度设成 30，满分是 1000。报告自己的说法是，屏幕非常暗，亮度调高之后续航会短一些。
+- 默认档装好就能用。B站能搜视频、读视频信息和字幕；V2EX 能读帖子和完整回复；GitHub 能查仓库、README 和 Issue 讨论；YouTube 和通用网页也都在这一档。
+- 可选档要对 Agent 说一句「加上 XX」才会自动装依赖，包含小红书、雪球、BOSS 直聘、小宇宙播客、LinkedIn 和 Reddit。这一档多数要登录，小宇宙转文字还要 Groq Key。
+- 实验档只有 Twitter/X、Facebook、Instagram 三个，平台反爬严，作者明说可能随时失效。
 
-一共测了五种负载。桌面完全不动；桌面上有窗口和菜单在刷新；窗口里用 mpv 放 1080p60 视频；浏览器里放同样的视频；还有一个页面以每秒 120 帧不停滚动。取电读的是笔记本自己的电池传感器，每项负载先跑到稳定，再以每秒 2 次的频率采 12 秒。页面上的续航时间都是拿 99.6 Wh 除以这个平均瓦数算出来的，笔记本并没有真的放那么久。
+「免费」的背后，并不是所有请求都直接连到目标网站。从 README 致谢名单和最近几版的发布记录看，底层走的是三条通路：公开平台靠 OpenCLI、bili-cli、yt-dlp 这类本地工具拉取；网页搜索和阅读默认调 Jina Reader，限流时回退到 Exa；要登录的平台则通过一个专用后台浏览器，带着你本机保存的登录态去访问。
 
-[![三个场景改前改后的电池取电](/imgs/horizon-2026-12-28-fig1-power.svg)](/imgs/horizon-2026-12-28-fig1-power.svg)
+[![三条数据通路示意](/imgs/horizon-2026-12-28-fig1-pipeline.svg)](/imgs/horizon-2026-12-28-fig1-pipeline.svg)
 
-*图 1　每组三根条。灰条是修之前，蓝条是修之后，右端百分数是降幅。虚线框是 macOS 在同等亮度下的静态待机，只有这一个场景有对照。*
+*图 1　看指令的数据走向：本机 Agent 发出需求后，按渠道类型分流到免登录直连、带登录态的专用浏览器或第三方服务三条通路之一，结果统一以 JSON 返回。*
 
-五个场景的降幅各不一样。完全不动从 3.49 W 降到 2.38 W，省 32%。有菜单在刷新的桌面从 5.50 W 降到 3.04 W，省 45%。窗口放视频省 64%，浏览器放视频从 8.50 W 降到 3.56 W，省 58%。不停滚动最费电，从 15.50 W 降到 5.71 W，省 63%。
+## 正确安装步骤：避开 PyPI 同名包
 
-静态待机这一行还多了一根框线，是 macOS 的数字，4.78 W，折合 20.8 小时。报告的脚注说，macOS 那个数是在同等屏幕亮度下测的。Linux 修完的 2.38 W 比它低了约一半，最低一次读到 2.34 W。评论区最集中的质疑就在这里。
+准备上手前，先确认自己的环境满足这几条：
 
-## 电从哪里省下来
+- 系统与运行时：README 徽标写明 Python 3.10+，macOS、Linux、Windows 都支持。Windows 的黑窗口弹出和中文乱码问题在 v1.6.2 已经修好。
+- 安装工具 `uv`：这是一个轻量命令行安装器，不需要管理员密码。电脑上没有的话，官方安装脚本一行就能装上。
+- 本机执行权限：如果你让 AI 自动装，要在它的设置里打开「允许执行命令」。
 
-报告开头先回答了一个问题：省下来的电是不是只靠 GPU 驱动？答案是一个字，No。省电的来源分成四组：屏幕、闲置硬件、GPU 与桌面、CPU 和后台程序。四个地方一起起作用，报告没有给出每一块单独占多少，只有单独量过的改动才写了数字。
+最容易踩的第一个坑在包名上。README 和官方 `install.md` 都专门警告：**PyPI 上叫 `agent-reach` 的包不是这个项目**，它属于另一位开发者。直接 `pip install agent-reach` 会装错软件。官方本地版只从 GitHub Release 的 zip 包装。
 
-[![省电的来源分了四组](/imgs/horizon-2026-12-28-fig2-where.svg)](/imgs/horizon-2026-12-28-fig2-where.svg)
+想省事，把下面这句话直接发给你的本机 Agent，它会照着 `install.md` 自己跑完，以后升级也是这一句：
 
-*图 2　从屏幕往下读。小标题是报告分的组，每条是一个改动，下面一行是说明或数字，蓝字是单独量过的收益。*
+> 帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
 
-最直观的一条在屏幕。窗口里放视频的时候，过去每一帧都要经过 GPU 去合成，GPU 每秒被叫醒 242 次。现在显示硬件直接把视频缩放后叠到窗口上，GPU 每秒只醒 0.6 次，这一块额外耗电从 1.93 W 降到 0.07 W。桌面完全不动时，显示硬件自己把最后一帧重复显示，每秒 24 次，GPU 全程不醒。
+想自己在终端里装，用下面这组命令。官方 zip 链接有八十多个字符，超过手机代码区单行宽度，这里拆进变量 `U` 里拼接，整段复制到 bash 或 zsh 就能顺序执行：
 
-桌面那边有一个听起来像笑话的漏洞。Hyprland 窗口管理器的一层模糊规则少写了一个判断，滚动的每一帧被重复画了九遍。补上之后每帧只画一遍，单这一个漏洞就省 1.0 W，滚动时 GPU 占用从 10.3% 降到 3.1%。
+```bash
+U=https://github.com/Panniantong/
+U=${U}Agent-Reach/releases/latest/
+U=${U}download/agent-reach.zip
+uv tool install "$U"
+agent-reach setup
+```
 
-其余几处比较零碎。芯片里有八块没人用的区域，过去只是暂停，现在彻底断电，报告给了 52 项单元测试全过的记录。没插东西的 HDMI 口可以关掉电源，省 150.5 mW。SD 卡读卡器闲置时休眠，省 0.19 W。后台程序在待机时每秒唤醒 8.7 次，修完之后是 0。有些设备的节能要经历一次休眠再唤醒才开始生效，现在开机就生效。
+`setup` 会开启默认渠道，并给本机的 Agent 装好使用说明。如果装完提示找不到 `agent-reach`，运行 `uv tool update-shell` 再重开一个终端窗口。
 
-报告也写了试过又放弃的做法。有一种不压缩的显示层让滚动画面的显存带宽多了 0.65 W，颜色也对不上，被撤回了。
+接着用三条命令确认装好了、能不能读数据。1.6 之后的命令都返回一个 JSON，重点看 `ok` 字段和失败时的 `error.hint`：
 
-## 性能没有变差
+```bash
+agent-reach version
+agent-reach channels
+agent-reach read https://v2ex.com/
+```
 
-报告用 glmark2 测了三维性能，分数 4962，没有 GPU 故障，也没有内核报错，帧率没有损失。重负载照旧，GPU 和内存链路会切回高档，只有轻任务才降到低电压。笔记本能正常深睡，醒来之后 GPU 0.68 毫秒内恢复。空闲时内存链路的速度档位从 2 降到 0，最低的一档。
+`version` 输出 JSON 说明版本已在 1.6 以上；`channels` 列出已启用的渠道；第三条用免登录的 V2EX 首页试读，能拿到帖子列表就说明基础链路通了。它也支持按 URL 自动选渠道，把最后的地址换成 B站或 GitHub 链接就能直接读。
 
-## 讨论区不认账的地方
+## 限制与账号风险：用之前先看清这几条
 
-这篇帖子在 Hacker News 上拿到 151 分和 64 条评论。赞同的人说，如果数字站得住，Linux 会变成开发者笔记本更硬的理由。质疑的人也很具体，矛头几乎都指向那份测法。
+第一条限制直接关系到期望值。**最新版有 15 项功能没过发布实测**。v1.6.3 发布说明末尾写明，发布前真实测通了 25/40 个动作，其余 15 项由维护者批准豁免发布，上一版 v1.6.2 也是同样的 25/40。这 15 项具体分布如下：
 
-有人怀疑 4.78 W 这个待机数。他的参照是苹果给这台机器标的 18 小时视频播放，对应约 5.5 W，视频解码连下载才这个数，待机不可能只比它少 0.7 W。评论里还有人提到 Notebookcheck 的实测，说这家媒体测得 M4 Max 在 150 尼特亮度下播视频的整机功耗，比报告里 macOS 屏幕极暗却什么都不干时还低，由此认为这个测量可疑。Notebookcheck 的原始数据我这边没能核实，Phoronix 的对比页也打不开（返回 403）。
+- X（Twitter）4 项：测试机登录失效。
+- Instagram 3 项：测试机没登录。
+- 小红书 3 项：测试机登录失效。
+- Reddit 搜索与版块 2 项：测试出口被 403 网络安全页拦截，读单帖是通的。
+- 雪球热帖与热股 2 项：没有社区登录会话，行情和搜索已测通。
+- Facebook 搜索 1 项：上游对测试关键词返回空数据。
 
-也有人把 2.8 倍误读成和 macOS 比，下面立刻有人纠正，那是比修之前的 Linux。也有人凭文风认定这份报告是 AI 写的，说榜单式标题、加粗数字、夸张倍数是这类页面的老毛病。站另一边的只是推测：一个不带玻璃特效、不带 macOS 那套窗口合成器的 Linux 桌面，待机只用芯片一半的电说得过去。
+[![渠道门槛与发布实测状态](/imgs/horizon-2026-12-28-fig2-channels.svg)](/imgs/horizon-2026-12-28-fig2-channels.svg)
 
-讨论里还有人问 M1 Max 之类的老款能不能拿到同样的好处。Linux Journal 12 月 10 日报道过，Linux 7.5 的提交刚开始给 M4 Pro、M4 Max 和 M5 补设备树，加速显卡、完整的电源管理和外设支持仍是难题。报告里的收益因此高度依赖这一台机器、这一套内核、这一份桌面配置，搬到别的 Mac 上要先验证。
+*图 2　分两部分看：三档渠道各自要不要再登录、有没有 Key 门槛；实测卡片列出 v1.6.3 的通过数 25/40，以及 15 项豁免在哪些平台上。*
 
-## 大部分改动还没有合并
+如果你的主要需求是搜小红书或刷 Reddit 版块，恰好都踩在未实测名单里，装完先拿小样本验证，别默认开箱就稳。
 
-页面底部挂了一份自动更新的变更清单，截止北京时间 09:33 的统计是 4 个里程碑、13 个已合并的改动、57 个还开着的。单个页面显示 80 条。12 月 22 日有一条里程碑，说向公开项目提了 17 个改动；再往前翻还能看到 12 月 25 日和 26 日的几条。提交去向是 aurora-silicon 名下的内核和 Mesa 分支、Omarchy 的软件包和少数别的项目，公开的测试记录里能看到 48 项、52 项单元测试全过的字样。
+第二条是旧版本的安全账。**1.6.2 之前的旧版有已确认的安全漏洞**，12 月 12 日的 v1.6.2 修掉了安全研究者上报的两个问题（编号 #1024）：
 
-所以想用上这些修复，眼下得跟着作者的分支走，或者装 Aurora 这个面向 Apple Silicon 的系统。它另外还有 Debian、Fedora、NixOS、Arch 几种打包。等这些改动进入主线内核是另一回事。
+- B站短链越权：以前构造特殊的 `b23.tv` 链接，能让工具去解析 `file://` 或本机内网地址。修复后只认 http/https 且主机严格等于 `b23.tv`。
+- Windows 读取本机 Cookie：以前 `bili-cli` 会调用 `browser-cookie3` 读你自己浏览器里的 Cookie。修复后已禁掉这个行为，只读 `~/.agent-reach/` 目录里保存的登录态。
 
-## 其余三条没有新料
+还在跑旧版的，执行 `agent-reach update` 升级。从 1.5 或更早版本升上来的，官方要求改用 `uv tool` 重新安装，并运行一次 `agent-reach setup` 迁移配置。11 月以来新装专用浏览器失败的问题也在 1.6.2 修好了，遇到旧问题可运行 `agent-reach browser setup --retry-cloak` 修复。
 
-同一份速览里还有三条，核对下来都不构成新消息。
+剩下三条属于使用成本和账号边界，装之前想清楚：
 
-GitHub 日榜上的 agent-sprite-forge，速览写累计 8,954 颗星、单日新增约 770 颗星，来源条目标注的是 12 月 28 日 00:07。直接拉取当天的 RSS，这一条的时间和星数和 12 月 28 日早上 08:07 的榜单一模一样，说明第三方榜单还没更新。仓库页面 11:01 时显示 9,234 颗星。这个仓库白天刚写过一次。同榜第 3 名 Agent-Reach 也是同样的情况，11:02 读到 126,998 颗星，两分钟后又变成 127,006。
+- 登录态放在哪、会不会封号：小红书、Reddit、BOSS 都要登录态，统一存在本机 `~/.agent-reach/`，由独立后台浏览器访问（默认调试端口 9222，冲突时用 `agent-reach configure browser-port` 换端口）。README 承诺只读不发帖、不上传登录、不读密码库，但这属于项目方自述，我没有做独立的代码安全审计。作者本人建议用小号登录，因为平台可能限制被自动访问的账号。
+- 「零 API 费」的两处例外：读网页依赖 Jina Reader 和 Exa，有外部服务的速率限制，v1.6.3 才处理了 Jina 报 429 后的自动回退；语音转文字（YouTube 无字幕视频、小宇宙播客）要调 Groq 或 OpenAI 接口，需要自己配 Key。Key 在你自己的终端里运行 `agent-reach configure groq-key` 填写，别发进 AI 对话框。
+- 开源版与云端版的边界：抖音、TikTok、微信公众号和视频号等 60 多个源只有付费云端版（Agent Reach Cloud）提供，开源版不含。云端按量计费、调用成功才扣钱，接入地址是远程 MCP `https://agent-reach.ai/mcp/`。官网只有 `agent-reach.ai` 这一个域名，README 点名提醒 `agentreach.cfd`、`agentreach.net` 都是假冒站点。
 
-另外两条来自 Google News，都只有标题。一条说某个榜单的周调用量前五里中国占四席，DeepSeek 约占一半。另一条是凤凰网的早班车，转述日经报道，称 DeepSeek 新模型用华为昇腾训练。两条都没有正文，没有发布机构，也没有模型名和训练规模，只能当作线索。
+## 什么人适合装，什么人先等等
+
+如果你的日常工作是在本机 Agent 里做调研（比如「把这个 B站视频字幕拉出来总结」「看看 V2EX 和 GitHub 上怎么评价某个库」），而且愿意用小号维护几个可选平台的登录，值得花十分钟装上，默认渠道已经够用。
+
+如果你主要冲着稳定抓取小红书和 Reddit 来，或者电脑里跑的是自动化批量任务，建议先别急着依赖它：这两个平台恰好都在最近两版的未实测名单或 403 拦截名单里，实验渠道的接口也随时可能变。
+
+不想维护本地环境、不愿把任何平台登录态交给第三方工具，或者一定要用抖音和微信公众号数据的人，直接评估按量付费的官方云端版更省事，本地的开源版就不用装了。
 
 ## 参考
 
-- [Aurora Feed：M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
-- [Hacker News 讨论](https://news.ycombinator.com/item?id=51080048)
-- [Linux 7.5 Lays the Groundwork for Native Apple M4 Pro, M4 Max, and M5 Mac Support](https://www.linuxjournal.com/content/linux-75-lays-groundwork-native-apple-m4-pro-m4-max-and-m5-mac-support)
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-- [GitHub Trending Today 日榜 feed](https://githubtrending.today/feed.xml)
-- [aurora-silicon 组织页面](https://github.com/aurora-silicon)
+- [Agent-Reach GitHub README](https://github.com/Panniantong/Agent-Reach)
+- [官方安装与升级说明 docs/install.md](https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md)
+- [v1.6.3 发布说明（含 25/40 实测明细）](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3)
+- [v1.6.2 发布说明（含 #1024 安全修复）](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
+- [Agent Reach 官方站点与计费说明](https://agent-reach.ai/zh/guide)

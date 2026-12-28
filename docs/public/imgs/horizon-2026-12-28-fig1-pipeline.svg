@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="t1 d1">
+  <title id="t1">一条指令背后，走了哪条路</title>
+  <desc id="d1">展示从本机 Agent 到 agent-reach CLI 的三条数据通路：免登录直连、带登录态的专用浏览器、第三方外部服务，最后统一输出 JSON。</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; }
+      .m { font-family: ui-monospace, Menlo, Consolas, monospace; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 12.5px; fill: #6b7280; }
+      .h { font-size: 14px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 12px; fill: #374151; }
+      .s { font-size: 11px; fill: #6b7280; }
+      .bl { font-size: 11px; font-weight: 600; fill: #2f5fd0; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="419" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="26" y="44">一条指令背后，走了哪条路</text>
+  <text class="f sub" x="26" y="68">你只说需求，agent-reach 按渠道类型选不同的后端通路</text>
+
+  <!-- Column 1 -->
+  <rect x="26" y="98" width="128" height="256" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f h" x="42" y="126">本机 Agent</text>
+  <rect x="40" y="144" width="100" height="38" rx="5" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f b" x="90" y="168" text-anchor="middle">自然语言提问</text>
+  <rect x="40" y="192" width="100" height="38" rx="5" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f b" x="90" y="216" text-anchor="middle">判断目标平台</text>
+  <rect x="40" y="240" width="100" height="38" rx="5" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f m b" x="90" y="264" text-anchor="middle" font-size="11">read / search</text>
+  <text class="f s" x="90" y="316" text-anchor="middle">或手动敲命令</text>
+
+  <line x1="158" y1="226" x2="184" y2="226" stroke="#9ca3af" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Middle three pathways -->
+  <rect x="190" y="92" width="252" height="80" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <rect x="190" y="92" width="4" height="80" rx="2" fill="#6b7280"/>
+  <text class="f bl" x="206" y="114" fill="#374151">通路 A · 免登录直连</text>
+  <text class="f b" x="206" y="135">本地工具 OpenCLI、bili-cli、yt-dlp</text>
+  <text class="f s" x="206" y="156">V2EX、GitHub、B站搜索与视频信息</text>
+
+  <rect x="190" y="182" width="252" height="80" rx="8" fill="#eef3ff" stroke="#2f5fd0" stroke-width="1"/>
+  <text class="f bl" x="206" y="204">通路 B · 带登录态访问</text>
+  <text class="f b" x="206" y="225">专用后台浏览器（默认端口 9222）</text>
+  <text class="f s" x="206" y="246">小红书、Reddit、BOSS、雪球热帖</text>
+
+  <rect x="190" y="272" width="252" height="82" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <rect x="190" y="272" width="4" height="82" rx="2" fill="#6b7280"/>
+  <text class="f bl" x="206" y="294" fill="#374151">通路 C · 第三方外部服务</text>
+  <text class="f b" x="206" y="315">网页：Jina Reader（限流回退 Exa）</text>
+  <text class="f s" x="206" y="336">语音转写：Groq 或 OpenAI（需 Key）</text>
+
+  <line x1="446" y1="226" x2="472" y2="226" stroke="#9ca3af" stroke-width="1.2" marker-end="url(#arr)"/>
+
+  <!-- Column 3 -->
+  <rect x="478" y="98" width="136" height="256" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f h" x="494" y="126">统一 JSON 输出</text>
+  <text class="f m b" x="494" y="160" font-size="11.5">"ok"</text>
+  <text class="f s" x="494" y="177">是否执行成功</text>
+  <text class="f m b" x="494" y="206" font-size="11.5">"result"</text>
+  <text class="f s" x="494" y="223">正文、评论、字幕</text>
+  <text class="f m b" x="494" y="252" font-size="11.5">"error.hint"</text>
+  <text class="f s" x="494" y="269">失败时的修复命令</text>
+  <line x1="494" y1="292" x2="598" y2="292" stroke="#e3e2dd"/>
+  <text class="f s" x="494" y="314">Agent 读字段直接答</text>
+  <text class="f s" x="494" y="332">不用自己解析网页</text>
+
+  <text class="f s" x="26" y="388">数据落盘位置：所有工具、配置和登录态统一放在本机 ~/.agent-reach/ 目录下</text>
+</svg>
