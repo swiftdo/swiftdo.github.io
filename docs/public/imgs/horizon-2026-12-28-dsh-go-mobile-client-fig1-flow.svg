@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" role="img" aria-labelledby="t1 d1">
+  <title id="t1">DSH Go 的三种接入方式</title>
+  <desc id="d1">DSH Go 客户端与 DSH 引擎之间有三种连接方式：本机内置引擎、SSH 或 DSH Remote 连接远程主机、桌面端局域网网关扫码配对。模型请求由 App 直连用户配置的服务提供方。</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .h { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .s { font-size: 12px; fill: #6b7280; }
+      .e { font-size: 12px; font-weight: 700; fill: #2f5fd0; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="499" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">DSH Go 的三种接入方式</text>
+  <text class="f sub" x="28" y="68">依据官方 README「本机或远程都能跑」与安装说明</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <rect x="28" y="186" width="208" height="68" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f h" x="44" y="212">DSH Go 客户端</text>
+  <text class="f s" x="44" y="232">在模型渠道填一次 API Key</text>
+
+  <line x1="236" y1="220" x2="268" y2="220" stroke="#c8ccd4"/>
+  <line x1="268" y1="115" x2="268" y2="425" stroke="#c8ccd4"/>
+
+  <line x1="268" y1="115" x2="298" y2="115" stroke="#c8ccd4"/>
+  <polygon points="300,115 292,111 292,119" fill="#c8ccd4"/>
+  <text class="f e" x="310" y="100">方式一　本机运行</text>
+  <text class="f b" x="310" y="118">首次打开选「本机运行」，移动端内置</text>
+  <text class="f b" x="310" y="136">DSH 0.3.0-rc.2 引擎</text>
+
+  <line x1="268" y1="270" x2="298" y2="270" stroke="#c8ccd4"/>
+  <polygon points="300,270 292,266 292,274" fill="#c8ccd4"/>
+  <text class="f e" x="310" y="255">方式二　连接远程电脑</text>
+  <text class="f b" x="310" y="273">经 SSH 或 DSH Remote 连远程电脑</text>
+  <text class="f b" x="310" y="291">电脑未装 DSH 也可经 SSH 部署主机</text>
+
+  <line x1="268" y1="425" x2="298" y2="425" stroke="#c8ccd4"/>
+  <polygon points="300,425 292,421 292,429" fill="#c8ccd4"/>
+  <text class="f e" x="310" y="410">方式三　桌面端局域网网关</text>
+  <text class="f b" x="310" y="428">Windows / macOS / Linux 桌面端自带</text>
+  <text class="f b" x="310" y="446">加密局域网网关，手机扫码与桌面端配对</text>
+
+  <line x1="132" y1="254" x2="132" y2="298" stroke="#2f5fd0"/>
+  <polygon points="132,300 127,292 137,292" fill="#2f5fd0"/>
+  <text class="f s" x="144" y="282">模型请求直连提供方</text>
+  <rect x="28" y="308" width="208" height="68" rx="8" fill="#eef3ff" stroke="#2f5fd0" stroke-width="1.2"/>
+  <text class="f h" x="44" y="334">用户配置的模型提供方</text>
+  <text class="f s" x="44" y="354">按提供方定价计费</text>
+
+  <text class="f s" x="28" y="482">首次打开也可选「只用酒馆」，不安装本机运行环境。</text>
+</svg>

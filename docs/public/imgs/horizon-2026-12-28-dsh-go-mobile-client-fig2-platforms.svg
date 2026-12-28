@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" role="img" aria-labelledby="t1 d1">
+  <title id="t1">DSH Go 的六类安装包</title>
+  <desc id="d1">DSH Go 官方 README 对六个平台的系统版本、安装包与特别说明：Android 8.0 起、iOS 15.0 起、鸿蒙 7.0、Windows x64、macOS 13 起、Linux x64。</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .h { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .p { font-size: 14px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .s { font-size: 12px; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="469" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">六类安装包对应的系统版本</text>
+  <text class="f sub" x="28" y="68">官方 README「安装」一节列出的最低版本与安装包</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+  <text class="f h" x="28" y="110">平台与最低版本</text>
+  <text class="f h" x="222" y="110">安装包</text>
+  <text class="f h" x="420" y="110">README 注明的条件</text>
+  <line x1="28" y1="122" x2="612" y2="122" stroke="#e3e2dd"/>
+
+  <rect x="28" y="132" width="584" height="50" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f p" x="44" y="163">Android 8.0+</text>
+  <text class="f b" x="222" y="163">arm64 APK</text>
+  <text class="f s" x="420" y="163">支持应用内更新</text>
+
+  <rect x="28" y="188" width="584" height="50" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f p" x="44" y="219">iOS 15.0+</text>
+  <text class="f b" x="222" y="219">未签名 IPA</text>
+  <text class="f s" x="420" y="219">自签安装，或从源码构建</text>
+
+  <rect x="28" y="244" width="584" height="50" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f p" x="44" y="275">鸿蒙 7.0</text>
+  <text class="f b" x="222" y="275">未签名 HAP</text>
+  <text class="f s" x="420" y="275">API 26+，签名后旁加载</text>
+
+  <rect x="28" y="300" width="584" height="50" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f p" x="44" y="331">Windows x64</text>
+  <text class="f b" x="222" y="331">zip 便携包</text>
+  <text class="f s" x="420" y="331">自带 Node 22 与 VC++ 运行库</text>
+
+  <rect x="28" y="356" width="584" height="50" rx="8" fill="#eef3ff" stroke="#2f5fd0" stroke-width="1.2"/>
+  <text class="f p" x="44" y="387">macOS 13+</text>
+  <text class="f b" x="222" y="387">dmg 镜像</text>
+  <text class="f s" x="420" y="387">未公证，首次需「仍要打开」</text>
+
+  <rect x="28" y="412" width="584" height="36" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f p" x="44" y="436">Linux x64</text>
+  <text class="f b" x="222" y="436">AppImage / tar.gz</text>
+  <text class="f s" x="420" y="436">自带 Node 22，无需 libfuse2</text>
+</svg>
