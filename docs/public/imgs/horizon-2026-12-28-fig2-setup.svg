@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 412" width="640" height="412" role="img" aria-labelledby="f2t f2d">
+  <title id="f2t">同一张精灵，四种配置各做一遍</title>
+  <desc id="f2d">agent-sprite-forge 的 docs/which-ai.md 里的对比：一张成品精灵，一个飞踢加跑请求。Codex 单独 13 分钟，6 张图；Claude Code 加 Codex 101 分钟，12 张图、1 张退回；Claude Code 加 Codex 加 Grok 65 分钟，13 张图、2 段视频，作者首选；Grok 单独 22 分钟，3 段视频、1 段没用上。</desc>
+  <defs><style>    .t { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .hd { fill: #23262e; font-size: 22px; font-weight: 700; }
+    .sub { fill: #5f6470; font-size: 12.5px; }
+    .th { fill: #8b8f9a; font-size: 10.5px; letter-spacing: 0.6px; }
+    .nm { fill: #23262e; font-size: 13.5px; font-weight: 700; }
+    .sm { fill: #2f5fd0; font-size: 12px; }
+    .smm { fill: #5f6470; font-size: 12px; }
+    .mn { fill: #23262e; font-size: 13.5px; font-weight: 700; }
+    .mnb { fill: #2f5fd0; font-size: 13.5px; font-weight: 700; }
+    .num { fill: #23262e; font-size: 12.5px; }
+    .numh { fill: #2f5fd0; font-size: 12.5px; font-weight: 700; }
+    .ft { fill: #8b8f9a; font-size: 11.5px; }
+  </style></defs>
+  <rect x="0" y="0" width="640" height="412" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="411" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <text class="t hd" x="32" y="46">同一张 51×90 像素的精灵，四种配置各做一遍</text>
+  <text class="t sub" x="32" y="72">一次请求：一个飞轮侧踢，再接一段跑。只给成品图和指南，不给现成的动作素材</text>
+  <line x1="32" y1="86" x2="608" y2="86" stroke="#23262e" stroke-width="2"/>
+  <text class="t th" x="44" y="104">配置与模型</text>
+  <text class="t th" x="290" y="104">总耗时</text>
+  <text class="t th" x="380" y="104">画了多少</text>
+  <rect x="32" y="122" width="3" height="48" fill="#2f5fd0"/>
+  <rect x="35" y="120" width="573" height="52" fill="#efefec"/>
+  <text class="t nm" x="44" y="141">Codex 单独</text>
+  <text class="t sm" x="44" y="160">指挥并作画（GPT-6.3 Astra）</text>
+  <text class="t mnb" x="290" y="151">13 分钟</text>
+  <text class="t numh" x="380" y="151">6 张图</text>
+  <text class="t nm" x="44" y="197">Claude Code 加 Codex</text>
+  <text class="t smm" x="44" y="216">Claude Opus 5.6 指挥，Codex 作画</text>
+  <text class="t mn" x="290" y="207">101 分钟</text>
+  <text class="t num" x="380" y="207">12 张图，退回 1 张</text>
+  <rect x="32" y="234" width="3" height="48" fill="#2f5fd0"/>
+  <rect x="35" y="232" width="573" height="52" fill="#efefec"/>
+  <text class="t nm" x="44" y="253">Claude Code 加 Codex 加 Grok</text>
+  <text class="t sm" x="44" y="272">Grok 出动作，Codex 作画</text>
+  <text class="t mnb" x="290" y="263">65 分钟</text>
+  <text class="t numh" x="380" y="263">13 张图，2 段视频</text>
+  <text class="t nm" x="44" y="309">Grok 单独</text>
+  <text class="t smm" x="44" y="328">视频模型出动作（Grok 4.7）</text>
+  <text class="t mn" x="290" y="319">22 分钟</text>
+  <text class="t num" x="380" y="319">3 段视频，没用到 1 段</text>
+  <line x1="32" y1="342" x2="608" y2="342" stroke="#d9d8d3" stroke-width="1"/>
+  <text class="t ft" x="32" y="366">左边带蓝条的两行是作者推荐的配置。耗时是跑完一次飞踢加跑步的总时间，含返工。</text>
+  <text class="t ft" x="32" y="384">图中数字来自作者自己跑的一次，不是排名。</text>
+</svg>
