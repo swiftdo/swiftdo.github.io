@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 404" width="640" height="404" role="img" aria-labelledby="t1 d1">
+  <title id="t1">官网移动菜单里的三个桌面端下载链接，指向 download.deepseek.com 的固定文件名对象</title>
+  <desc id="d1">官网 DeepSeek Harness 页面 HTML 中可见的桌面端下载链接共三个，位于移动端菜单的下载桌面端展开项：macOS Apple silicon、Windows x64、Linux x64 AppImage。三者都指向 download.deepseek.com/desktop/ 下以 dsh-latest 开头的固定对象；响应头给出的文件名分别是文件名以 0.4.0-rc.1 开头，Linux 对象的时间是 2026 年 12 月 28 日 17:29 北京时间，Windows 与 macOS 对象是 12 月 26 日。</desc>
+  <defs>
+    <style>
+      .f { font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .g { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .m { font-family: "SF Mono", Menlo, monospace; font-size: 12px; fill: #374151; }
+      .e { font-size: 13px; font-weight: 700; fill: #2f5fd0; }
+      .em { font-family: "SF Mono", Menlo, monospace; font-size: 12px; fill: #2f5fd0; }
+      .n { font-size: 12px; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="403" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">官网页面里的三个桌面端链接</text>
+  <text class="f sub" x="28" y="68">2026-12-28 23:20 前后抓取 www.deepseek.com/harness/ 中英文两页 HTML</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <text class="f g" x="28" y="114">#harness-mobile-menu 下的下载桌面端展开项（移动端菜单，默认收起）</text>
+
+  <rect x="28" y="128" width="584" height="38" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="152">macOS (Apple silicon)</text>
+  <text class="m" x="222" y="152">dsh-latest-macos-arm64.dmg</text>
+  <text class="f n" x="470" y="152">12-26 16:00 GMT+8</text>
+
+  <rect x="28" y="172" width="584" height="38" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="196">Windows (x64)</text>
+  <text class="m" x="222" y="196">dsh-latest-windows-x64.exe</text>
+  <text class="f n" x="470" y="196">12-27 00:43 GMT+8</text>
+
+  <rect x="28" y="216" width="584" height="38" rx="8" fill="#ffffff" stroke="#2f5fd0" stroke-width="1.5"/>
+  <text class="f e" x="44" y="240">Linux (x64)</text>
+  <text class="em" x="222" y="240">dsh-latest-linux-x64.AppImage</text>
+  <text class="f e" x="470" y="240">12-28 17:29 GMT+8</text>
+
+  <text class="f sub" x="28" y="284">三个链接的公共前缀是 download.deepseek.com/desktop/；右侧日期取自响应头 Last-Modified，</text>
+  <text class="f sub" x="28" y="304">已换算为北京时间。桌面端首屏主按钮文案为下载桌面端 / Download Desktop，下拉里列出</text>
+  <text class="f sub" x="28" y="324">macOS、Windows、Linux 三项；同一页 HTML 里没有单独的 Download for Linux 文案。</text>
+  <text class="f sub" x="28" y="350">dsh-latest 指向固定对象，页面下载页与链接文件名不附带版本号。</text>
+  <line x1="28" y1="368" x2="612" y2="368" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="388">来源：官网页面 HTML 与其脚本块；download.deepseek.com 响应头实测。未下载整个安装包。</text>
+</svg>

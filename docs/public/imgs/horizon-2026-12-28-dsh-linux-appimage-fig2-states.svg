@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" aria-labelledby="t1 d1">
+  <title id="t1">官方文档写明的五项 Linux 状态与对应条件</title>
+  <desc id="d1">从官方桌面端打包与桌面端 README 整理：首次启动会在用户目录安装应用入口并注册 dsh 链接处理；每次启动调用 update-desktop-database；菜单与链接处理走固定符号链接 launch；user namespace 探测失败时 AppRun 关闭 Chromium 进程沙箱；切换版本前需完全退出，不要在旧版本运行时启动新构建。</desc>
+  <defs>
+    <style>
+      .f { font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .g { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .m { font-family: "SF Mono", Menlo, monospace; font-size: 12px; fill: #2f5fd0; }
+      .n { font-size: 12px; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="429" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">官方写的 Linux 运行细节</text>
+  <text class="f sub" x="28" y="68">apps/desktop/packaging/README.md 与 apps/desktop/README.md（master 分支）</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <rect x="28" y="100" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="116">首次启动</text>
+  <text class="f b" x="40" y="138">安装当前用户的应用入口与品牌图标，并注册 dsh://open</text>
+
+  <rect x="28" y="156" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="172">每次启动</text>
+  <text class="f b" x="40" y="194">调用 update-desktop-database；缺少该工具时安装后重新启动</text>
+
+  <rect x="28" y="212" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="228">菜单与链接处理</text>
+  <text class="f b" x="40" y="250">走固定符号链接</text>
+  <text class="m" x="150" y="250">$XDG_DATA_HOME/deepseek-harness/launch</text>
+
+  <rect x="28" y="268" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="284">进程沙箱</text>
+  <text class="f b" x="40" y="306">unshare -Ur true 探测失败时，AppRun 自动关闭 Chromium 进程沙箱</text>
+
+  <rect x="28" y="324" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="340">切换版本</text>
+  <text class="f b" x="40" y="362">先完全退出；旧路径被移走时，运行中的实例只为同一构建改用新路径</text>
+
+  <line x1="28" y1="384" x2="612" y2="384" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="406">以上均按官方文档原文转述，未在本文环境启动该 AppImage 验证。</text>
+</svg>
