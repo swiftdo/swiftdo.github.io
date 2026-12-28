@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 392" width="640" height="392" role="img" aria-labelledby="t1 d1">
+  <title id="t1">MindMem 三种版本各自的数据库形态</title>
+  <desc id="d1">分组对照：插件索引安装的 v1.0.0 与源码候选版 0.13.0-rc.13 使用明文 SQLite，没有加密选项。Windows x64 加密预览构建有三种模式：off 默认明文；local 用 AES-256 加密数据页，密钥由当前 Windows 用户的 DPAPI 保护；pq 同样加密数据页，再加 X25519 与 ML-KEM-768 混合保护密钥。</desc>
+  <defs>
+    <style>
+      .f { font-family: "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .g { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .e { font-size: 13px; font-weight: 700; fill: #2f5fd0; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="391" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">三种版本各自的数据库形态</text>
+  <text class="f sub" x="28" y="68">依据 README「配置与隐私」、隐私与加密文档与平台说明</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <rect x="28" y="102" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="119">插件索引安装的 v1.0.0 与源码候选版 0.13.0-rc.13</text>
+  <rect x="28" y="134" width="584" height="54" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="166">数据库为明文 SQLite，不包含加密选项</text>
+
+  <rect x="28" y="206" width="3" height="22" fill="#2f5fd0"/>
+  <text class="f g" x="40" y="223">Windows x64 加密预览构建</text>
+  <rect x="28" y="240" width="584" height="102" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="269">off（默认）　明文 SQLite</text>
+  <path d="M28 288H612M44 288V337M112 305H600" fill="none" stroke="#e3e2dd"/>
+  <text class="f e" x="52" y="313">local</text>
+  <text class="f b" x="112" y="313">AES-256 加密数据页，密钥由当前</text>
+  <text class="f b" x="112" y="333">Windows 用户 DPAPI 保护</text>
+  <line x1="28" y1="342" x2="612" y2="342" stroke="#e3e2dd"/>
+  <text class="f e" x="52" y="367">pq</text>
+  <text class="f b" x="112" y="367">同样的数据页加密，另用 X25519 与 ML-KEM-768 混合保护密钥</text>
+</svg>
