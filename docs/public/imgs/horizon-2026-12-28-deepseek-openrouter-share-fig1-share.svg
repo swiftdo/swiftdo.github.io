@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" role="img" aria-labelledby="t1 d1">
+  <title id="t1">OpenRouter 周份额表与 Artificial Analysis 智能指数对照</title>
+  <desc id="d1">OpenRouter 排行榜截至 2026 年 12 月 27 日的文本请求作者份额：DeepSeek 40.5%，OpenAI 17.7%，Google 12.3%，Anthropic 5.7%，三家合计 35.7%。Artificial Analysis 榜单：Claude Opus 5.6 智能指数 65，DeepSeek V4.1 Flash 1214 为 40。</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .lab { font-size: 13px; fill: #374151; }
+      .h { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .v { font-size: 12px; fill: #1f2328; }
+      .e { font-size: 12px; font-weight: 700; fill: #2f5fd0; }
+      .n { font-size: 12px; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="499" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">份额与质量指数来自两份不同的榜</text>
+  <text class="f sub" x="28" y="68">左半区 OpenRouter，截至 12 月 27 日的周数据；右半区 Artificial Analysis，12 月 29 日访问</text>
+  <line x1="28" y1="86" x2="612" y2="86" stroke="#e3e2dd"/>
+
+  <text class="f h" x="28" y="110">OpenRouter：两周内文本请求作者份额</text>
+  <line x1="28" y1="122" x2="612" y2="122" stroke="#e3e2dd"/>
+
+  <text class="f lab" x="28" y="148">DeepSeek</text>
+  <rect x="170" y="135" width="330" height="18" rx="3" fill="#2f5fd0"/>
+  <text class="f e" x="508" y="149">40.5%</text>
+
+  <text class="f lab" x="28" y="178">OpenAI</text>
+  <rect x="170" y="165" width="144" height="18" rx="3" fill="#b9c0ca"/>
+  <text class="f v" x="322" y="179">17.7%</text>
+
+  <text class="f lab" x="28" y="208">Google</text>
+  <rect x="170" y="195" width="100" height="18" rx="3" fill="#b9c0ca"/>
+  <text class="f v" x="278" y="209">12.3%</text>
+
+  <text class="f lab" x="28" y="238">Anthropic</text>
+  <rect x="170" y="225" width="46" height="18" rx="3" fill="#b9c0ca"/>
+  <text class="f v" x="224" y="239">5.7%</text>
+
+  <text class="f lab" x="28" y="268">三家合计</text>
+  <rect x="170" y="255" width="291" height="18" rx="3" fill="#6b7280"/>
+  <text class="f v" x="469" y="269">35.7%</text>
+
+  <line x1="28" y1="290" x2="612" y2="290" stroke="#e3e2dd"/>
+
+  <text class="f h" x="28" y="314">Artificial Analysis：智能指数（max 档）</text>
+  <line x1="28" y1="326" x2="612" y2="326" stroke="#e3e2dd"/>
+
+  <text class="f lab" x="28" y="352">Claude Opus 5.6</text>
+  <rect x="170" y="339" width="330" height="18" rx="3" fill="#b9c0ca"/>
+  <text class="f v" x="508" y="353">65</text>
+
+  <text class="f v" x="20" y="383">DeepSeek V4.1 Flash 1214</text>
+  <rect x="170" y="369" width="240" height="18" rx="3" fill="#2f5fd0"/>
+  <text class="f e" x="418" y="383">40</text>
+
+  <line x1="28" y1="404" x2="612" y2="404" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="428">OpenRouter 份额按作者统计文本请求数，不含图像模型；页面注：只反映 OpenRouter 一座平台。</text>
+  <text class="f n" x="28" y="450">Artificial Analysis 指数为独立第三方评分；同页列 DeepSeek V4.1 Flash 1214 单任务成本 1.17 美元。</text>
+  <text class="f n" x="28" y="472">两份榜单的方法不同，本图只并列展示各自原值，不做换算。</text>
+</svg>

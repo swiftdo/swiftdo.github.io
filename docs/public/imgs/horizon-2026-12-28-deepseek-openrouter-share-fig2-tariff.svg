@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-labelledby="t1 d1">
+  <title id="t1">deepseek-flash 三个计费项：空闲与高峰两档</title>
+  <desc id="d1">DeepSeek 官方中文定价页所列 deepseek-flash（版本 DeepSeek-V4.1-Flash-1214）的每百万 tokens 单价：输入缓存命中空闲 0.02 元、高峰 0.04 元；输入缓存未命中空闲 1 元、高峰 2 元；输出空闲 4 元、高峰 8 元。高峰时段为北京时间周一至周五 9:00-12:00 与 14:00-18:00，不含中国法定节假日。</desc>
+  <defs>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #1f2328; }
+      .sub { font-size: 13px; fill: #6b7280; }
+      .h { font-size: 13px; font-weight: 700; fill: #1f2328; }
+      .b { font-size: 13px; fill: #374151; }
+      .v { font-size: 16px; font-weight: 700; fill: #2f5fd0; }
+      .s { font-size: 12px; fill: #6b7280; }
+      .n { font-size: 12px; fill: #6b7280; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="639" height="479" rx="12" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text class="f title" x="28" y="44">deepseek-flash 的三个计费项</text>
+  <text class="f sub" x="28" y="68">单位：元 / 百万 tokens（官方文档「模型 &amp; 价格」中文页，12 月 29 日访问）</text>
+
+  <line x1="28" y1="88" x2="612" y2="88" stroke="#e3e2dd"/>
+  <text class="f h" x="28" y="112">计费项</text>
+  <text class="f h" x="330" y="112">空闲时段</text>
+  <text class="f h" x="470" y="112">高峰时段</text>
+
+  <line x1="28" y1="126" x2="612" y2="126" stroke="#e3e2dd"/>
+  <rect x="28" y="136" width="584" height="64" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="164">输入（缓存命中）</text>
+  <text class="f s" x="44" y="184">命中已有缓存前缀的输入 token</text>
+  <text class="f v" x="330" y="176">0.02 元</text>
+  <text class="f v" x="470" y="176">0.04 元</text>
+
+  <rect x="28" y="208" width="584" height="64" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="236">输入（缓存未命中）</text>
+  <text class="f s" x="44" y="256">未命中缓存的输入 token</text>
+  <text class="f v" x="330" y="248">1 元</text>
+  <text class="f v" x="470" y="248">2 元</text>
+
+  <rect x="28" y="280" width="584" height="64" rx="8" fill="#ffffff" stroke="#e3e2dd"/>
+  <text class="f b" x="44" y="308">输出</text>
+  <text class="f s" x="44" y="328">模型生成的输出 token</text>
+  <text class="f v" x="330" y="320">4 元</text>
+  <text class="f v" x="470" y="320">8 元</text>
+
+  <line x1="28" y1="364" x2="612" y2="364" stroke="#e3e2dd"/>
+  <text class="f n" x="28" y="390">高峰时段：北京时间周一至周五 9:00-12:00、14:00-18:00，不含中国法定节假日；</text>
+  <text class="f n" x="28" y="412">其余时段（含周末与法定节假日全天）为空闲时段，空闲价是高峰价的一半。</text>
+  <text class="f n" x="28" y="434">同一模型 deepseek-flash，调用方式未变；deepseek-v4-pro 另有其价格表。</text>
+  <text class="f n" x="28" y="456">Search API（文本与图片搜索）与 Fetch API 各为每 1,000 次成功请求 5 元。</text>
+</svg>
