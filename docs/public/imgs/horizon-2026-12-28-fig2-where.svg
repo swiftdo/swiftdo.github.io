@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" width="640" height="540" role="img" aria-labelledby="f2t f2d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 486" width="640" height="486" role="img" aria-labelledby="f2t f2d">
   <title id="f2t">省下来的电花在哪里：四个地方各自做了什么</title>
   <desc id="f2d">Aurora Feed 报告把省电的来源分成四组：屏幕、闲置硬件、GPU 与桌面、CPU 与后台程序。每组列出改动，单独测过的数字照写。报告说四组一起起作用，没有给出每组的百分比。</desc>
   <defs><style>.t{font-family:-apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;} .hd{fill:#23262e;font-size:22px;font-weight:700;} .sub{fill:#5f6470;font-size:12.5px;} .col{fill:#23262e;font-size:14.5px;font-weight:700;} .item{fill:#23262e;font-size:13px;font-weight:600;} .num{fill:#2f5fd0;font-size:11.5px;} .ft{fill:#5f6470;font-size:11.5px;}</style></defs>
-  <rect x="0" y="0" width="640" height="540" fill="#f7f7f5"/>
-  <rect x="0.5" y="0.5" width="639" height="539" fill="none" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="0" y="0" width="640" height="486" fill="#f7f7f5"/>
+  <rect x="0.5" y="0.5" width="639" height="485" fill="none" stroke="#e3e2dd" stroke-width="1"/>
   <text class="t hd" x="32" y="46">省电的来源分了四组</text>
   <text class="t sub" x="32" y="72">四组一起起作用，报告没有给每组单独的分摊比例</text>
   <line x1="32" y1="90" x2="608" y2="90" stroke="#23262e" stroke-width="2"/>
