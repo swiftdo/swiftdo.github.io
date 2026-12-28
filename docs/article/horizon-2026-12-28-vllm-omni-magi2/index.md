@@ -13,7 +13,7 @@ tags:
 
 # vLLM-Omni 支持 MAGI-2：NVFP4 省 84 GiB，误差变大
 
-vLLM-Omni 团队与 Inferact 在 2026 年 12 月 29 日发布博客，宣布 vLLM-Omni 首日支持 Sand.ai 的 MAGI-2：一个 482B 参数的扩散 Transformer，同时生成视频与立体声音频。旧版仓库同时合入了 MAGI-2 的部署 recipe。本文按官方博客的数据与官方 recipe 的命令，整理它的结构、8 卡 B300 上的量化实测、稀疏注意力结果与启动方式。
+vLLM-Omni 团队与 Inferact 在 2026 年 12 月 29 日发布博客，宣布 vLLM-Omni 首日支持 Sand.ai 的 MAGI-2：一个 482B 参数的扩散 Transformer，同时生成视频与立体声音频。官方仓库在 12 月 28 日 16:38 UTC（北京时间 12 月 29 日 00:38）合入了这批 MAGI-2 的部署 recipe。本文按官方博客与仓库文档，整理它的结构、8 卡 B300 上的量化实测、稀疏注意力结果与启动方式。
 
 [![MAGI-2 架构示意图：视频与音频两条流分别经编码器进入联合去噪的 DiT 与 MoE 层，再经各自的解码器输出](/imgs/horizon-2026-12-28-vllm-omni-magi2-magi2-architecture.png)](/imgs/horizon-2026-12-28-vllm-omni-magi2-magi2-architecture.png)
 
@@ -109,7 +109,7 @@ uv pip install vllm-omni==0.34.0
 uv pip check
 ```
 
-vLLM-Omni 官方仓库 recipes 目录里，这组 recipe 的索引提交时间是 2026-12-28 16:38 UTC（北京时间 12 月 29 日 00:38）。官方仓库的 README 写明 vLLM-Omni 使用 Apache 2.0 许可证。
+官方仓库的 README 写明 vLLM-Omni 使用 Apache 2.0 许可证。
 
 ## 官方注明的运行要求与限制
 
@@ -151,7 +151,7 @@ ffprobe -v error -show_entries \
   -of json bell.mp4
 ```
 
-- 异步接口：`POST /v1/videos` 返回带 `id` 的 job JSON；`GET /v1/videos/{id}` 查状态，`completed` 后用 `GET /v1/videos/{id}/content` 下载。5 秒请求在 25 fps 下返回 126 帧。同步与异步都支持首帧锁定与混合参考，上限是额外 50 张参考图、10 个视频与 10 段独立音频，同类素材合计不超过 60 秒。
+- 异步接口：`POST /v1/videos` 返回带 `id` 的 job JSON；`GET /v1/videos/{id}` 查状态，`completed` 后用 `GET /v1/videos/{id}/content` 下载。5 秒请求在 25 fps 下返回 126 帧。博客列出的参考上限是额外 50 张参考图、10 个视频与 10 段独立音频，每段 2 到 30 秒，同类素材合计不超过 60 秒，单次 HTTP 请求最多上传 12 个文件。
 - 测试过的 GPU 组合：recipes 的 CUDA 页给出了 H100、H200、RTX PRO 6000、B200、B300 各一页。博客只验证了 8 卡：H100/H200 用 FlashInfer FP8 并常驻 8 层，RTX PRO 6000 用 NVFP4 常驻 8 层，B200 用 FlashInfer BF16 全常驻，B300 用原生 BF16 全常驻。更长片段和更多参考输入会推高峰值显存。
 - FlashInfer 的前提：需要带 CuTe DSL 与 `multi_head_latent_moe` 的构建，用 eager 模式、Ulysses 8、DiT TP1 与固定 BF16 源权重，关闭确定性模式、HSDP、LoRA 与 BF16 checkpoint 的 mmap 缓存，切换格式要重启服务。8 卡时每个 worker 在主机内存要暂存约 108 GiB 的 BF16 专家，父进程加缓冲还要留余量。
 - 其它精度与特性都会改变输出：NVFP4、FP8、MXFP8、Cache-DiT 与窗口注意力都是如此。Sol-Attn 需要 0.5.0 与 CuTe DSL，不能和 Ring、AllGather-KV 或确定性模式同时开启。张量并行、Ring、HSDP、LoRA 等先在更小模型或单个算子上测过。
