@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 434" width="640" height="434" role="img" aria-labelledby="t d">
+<title id="t">咖啡店提示词下四种路由专家配置的耗时、峰值显存与 RGB 误差</title>
+<desc id="d">vLLM 官方博客在八张 B300 上对 1280×720、十秒、25 帧每秒、16 步的咖啡店提示词各跑一次离线请求。四行依次为 Native BF16、FlashInfer NVFP4、FlashInfer BF16、FlashInfer MXFP8，列出耗时、八卡最高峰值显存和相对 Native BF16 原始帧的 RGB 平均绝对误差。</desc>
+<defs><style>.f{font-family:system-ui,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}.hd{fill:#8a8f98;font-size:12px;font-weight:600}.nm{fill:#1f2328;font-size:14px;font-weight:600}.big{fill:#1f2328;font-size:14.5px;font-weight:700}.em{fill:#2f5fd0;font-size:14.5px;font-weight:700}.sub{fill:#6b7177;font-size:11.5px}.ttl{fill:#1f2328;font-size:15px;font-weight:700}</style></defs>
+<rect x="0" y="0" width="640" height="434" fill="#f7f7f5" stroke="#e3e2dd" stroke-width="1"/>
+<text class="f ttl" x="24" y="38">咖啡店提示词 · 单次离线请求</text>
+<text class="f sub" x="24" y="60">1280×720 · 10 秒 · 25 帧每秒 · 16 步 · 8 张 B300</text>
+<text class="f hd" x="24" y="96">路由专家配置</text>
+<text class="f hd" x="168" y="96">耗时（秒）</text>
+<text class="f hd" x="292" y="96">峰值显存（GiB）</text>
+<text class="f hd" x="452" y="96">RGB 平均误差</text>
+<line x1="24" y1="112" x2="616" y2="112" stroke="#e3e2dd" stroke-width="1"/>
+<circle cx="30" cy="138" r="3.5" fill="#b9bdc4"/>
+<text class="f nm" x="42" y="143">Native BF16</text>
+<rect x="168" y="132" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="168" y="132" width="60.0" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="237" y="143">116.05</text>
+<rect x="292" y="132" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="292" y="132" width="57.5" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="361" y="143">166.98</text>
+<text class="f sub" x="292" y="168">误差以此为参照</text>
+<text class="f big" x="452" y="143" fill="#6b7177">参照</text>
+<line x1="24" y1="190" x2="616" y2="190" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="16" y="192" width="608" height="74" rx="6" fill="#e9effc"/>
+<circle cx="30" cy="216" r="3.5" fill="#2f5fd0"/>
+<text class="f nm" x="42" y="221">FlashInfer NVFP4</text>
+<rect x="168" y="210" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="168" y="210" width="57.6" height="12" rx="2" fill="#2f5fd0"/>
+<text class="f em" x="237" y="221">111.58</text>
+<rect x="292" y="210" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="292" y="210" width="30.8" height="12" rx="2" fill="#2f5fd0"/>
+<text class="f em" x="361" y="221">89.41</text>
+<text class="f sub" x="292" y="246">较 FlashInfer BF16 低 48.4%</text>
+<text class="f em" x="452" y="221">7.23</text>
+<rect x="496" y="210" width="72" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="496" y="210" width="65.1" height="12" rx="2" fill="#2f5fd0"/>
+<line x1="24" y1="268" x2="616" y2="268" stroke="#e3e2dd" stroke-width="1"/>
+<circle cx="30" cy="294" r="3.5" fill="#b9bdc4"/>
+<text class="f nm" x="42" y="299">FlashInfer BF16</text>
+<rect x="168" y="288" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="168" y="288" width="58.6" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="237" y="299">113.36</text>
+<rect x="292" y="288" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="292" y="288" width="59.7" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="361" y="299">173.42</text>
+<text class="f sub" x="292" y="324">显存基准组</text>
+<text class="f big" x="452" y="299">1.44</text>
+<rect x="496" y="288" width="72" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="496" y="288" width="13.0" height="12" rx="2" fill="#8fa8e8"/>
+<line x1="24" y1="346" x2="616" y2="346" stroke="#e3e2dd" stroke-width="1"/>
+<circle cx="30" cy="372" r="3.5" fill="#b9bdc4"/>
+<text class="f nm" x="42" y="377">FlashInfer MXFP8</text>
+<rect x="168" y="366" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="168" y="366" width="59.0" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="237" y="377">114.15</text>
+<rect x="292" y="366" width="62" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="292" y="366" width="39.5" height="12" rx="2" fill="#8fa8e8"/>
+<text class="f big" x="361" y="377">114.73</text>
+<text class="f sub" x="292" y="402">较 FlashInfer BF16 低 33.8%</text>
+<text class="f big" x="452" y="377">2.37</text>
+<rect x="496" y="366" width="72" height="12" rx="2" fill="#e6e6e1"/>
+<rect x="496" y="366" width="21.3" height="12" rx="2" fill="#8fa8e8"/>
+</svg>
