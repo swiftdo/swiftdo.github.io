@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 398" width="640" height="398" role="img" aria-labelledby="t d">
+<title id="t">Anthropic 欺诈防止测试的覆盖范围</title>
+<desc id="d">Anthropic 帮助中心文章写明，测试于 12 月 15 日至 27 日在 Claude Desktop 运行，覆盖不到 10% 的 Free、Pro、Max、Ultra 账户；未在 Team、Enterprise、API 账户、终端中的 Claude Code、第三方 Claude 和 Claude for Government 上运行。iOS 与 Android 应用另有类似测试的代码，已关闭。</desc>
+<defs><style>.f{font-family:system-ui,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}.hd{fill:#8a8f98;font-size:12px;font-weight:600}.nm{fill:#1f2328;font-size:14px;font-weight:600}.big{fill:#1f2328;font-size:14.5px;font-weight:700}.em{fill:#2f5fd0;font-size:14px;font-weight:700}.sub{fill:#6b7177;font-size:11.5px}.ttl{fill:#1f2328;font-size:15px;font-weight:700}.it{fill:#1f2328;font-size:13px}</style></defs>
+<rect x="0" y="0" width="640" height="398" fill="#f7f7f5" stroke="#e3e2dd" stroke-width="1"/>
+<text class="f ttl" x="24" y="38">测试覆盖了哪些账户</text>
+<text class="f sub" x="24" y="60">2026 年 12 月 15 日至 27 日 · Claude Desktop</text>
+<rect x="24" y="80" width="286" height="294" rx="6" fill="#e9effc"/>
+<text class="f hd" x="40" y="106">覆盖范围</text>
+<text class="f big" x="40" y="134" fill="#2f5fd0">不到 10% 的账户</text>
+<text class="f sub" x="40" y="154">个人计划，包括在工作设备上使用的</text>
+<line x1="40" y1="170" x2="294" y2="170" stroke="#cfdaf3" stroke-width="1"/>
+<text class="f it" x="40" y="194">Free 免费版</text>
+<text class="f it" x="40" y="218">Pro 专业版</text>
+<text class="f it" x="40" y="242">Max 最大版</text>
+<text class="f it" x="40" y="266">Ultra 超级版</text>
+<line x1="40" y1="284" x2="294" y2="284" stroke="#cfdaf3" stroke-width="1"/>
+<text class="f sub" x="40" y="306">收集的信息 7 类：设备标识符、硬件、</text>
+<text class="f sub" x="40" y="324">系统和安全设置、网络设置、区域设置、</text>
+<text class="f sub" x="40" y="342">设备设置、特定工具</text>
+<text class="f sub" x="40" y="362">官方：未读取聊天、文档或键入内容</text>
+<rect x="326" y="80" width="290" height="294" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<text class="f hd" x="342" y="106">未运行</text>
+<text class="f it" x="342" y="134">Team、Enterprise 计划</text>
+<text class="f it" x="342" y="158">API 账户</text>
+<text class="f it" x="342" y="182">终端中的 Claude Code</text>
+<text class="f it" x="342" y="206">第三方 Claude 安装</text>
+<text class="f it" x="342" y="230">Claude for Government</text>
+<line x1="342" y1="250" x2="600" y2="250" stroke="#e3e2dd" stroke-width="1"/>
+<text class="f sub" x="342" y="274">iOS、Android 应用也含有</text>
+<text class="f sub" x="342" y="292">类似测试的代码，现已关闭，</text>
+<text class="f sub" x="342" y="310">相关数据正在删除，后续</text>
+<text class="f sub" x="342" y="328">应用更新会移除代码。</text>
+<text class="f sub" x="342" y="362">来源：Anthropic 帮助中心</text>
+</svg>
