@@ -40,7 +40,7 @@ vLLM 团队 12 月 29 日在官方博客公布，vLLM-Omni 实现了对 Sand.ai 
 
 [![四种路由专家配置的耗时、峰值显存与 RGB 误差](/imgs/horizon-2026-12-29-vllm-omni-magi2-recipes-fig1-precision.svg)](/imgs/horizon-2026-12-29-vllm-omni-magi2-recipes-fig1-precision.svg)
 
-*图 2　官方博客给出的四种路由专家配置数值。RGB 误差是相对原生 BF16 原始帧的平均绝对误差，刻度 0 至 255。*
+*图 2　官方博客给出的四种路由专家配置数值。表中显存指八卡最高峰值分配，RGB 误差是相对原生 BF16 原始帧的平均绝对误差，刻度 0 至 255。*
 
 - FlashInfer NVFP4 峰值显存 89.41 GiB，比 FlashInfer BF16 的 173.42 GiB 少 84.01 GiB，降幅 48.4%。耗时从 113.36 秒变为 111.58 秒，官方说每个配置只计时一次，不把 1.78 秒当作可重复的加速。
 - 原生 BF16 是 116.05 秒、166.98 GiB，FlashInfer BF16 是 113.36 秒、173.42 GiB，FlashInfer MXFP8 是 114.15 秒、114.73 GiB。MXFP8 与 NVFP4 分别是 8 位和 4 位的权重与激活，只作用于路由专家。
@@ -54,7 +54,7 @@ vLLM 团队 12 月 29 日在官方博客公布，vLLM-Omni 实现了对 Sand.ai 
 
 [![五种 NVIDIA 卡上 Dense 与 Sol-Attn 的服务耗时](/imgs/horizon-2026-12-29-vllm-omni-magi2-recipes-fig2-solatten.svg)](/imgs/horizon-2026-12-29-vllm-omni-magi2-recipes-fig2-solatten.svg)
 
-*图 3　官方配方的服务耗时表：八张同型号卡、4 秒、720p、25 帧每秒、16 步、seed 42、开发版权重，预热后每格单次请求，含生成与保存 MP4。比值是 Dense 除以 Sol-Attn，小于 1 表示变慢。B300 只测了 Dense。*
+*图 3　官方配方的服务耗时：八张同型号卡、4 秒、720p、25 帧每秒、16 步、seed 42、开发版权重，预热后每格单次请求，含生成与保存 MP4。比值是 Dense 除以 Sol-Attn，小于 1 表示变慢。B300 只测了 Dense。*
 
 四种卡上 Sol-Attn 的结果并不一致。RTX PRO 6000 上三种输入都快，几何平均服务端耗时从 162.74 秒降到 106.47 秒，约 1.53 倍。H100、H200 和 B200 上文本与首帧图变快，混合参考反而变慢，B200 的混合参考从 54.48 秒升到 79.76 秒。
 
