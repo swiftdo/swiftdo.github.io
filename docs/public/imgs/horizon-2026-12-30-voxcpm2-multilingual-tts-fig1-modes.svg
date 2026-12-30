@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="306" viewBox="0 0 640 306" role="img" aria-labelledby="t d">
+<title id="t">VoxCPM2 四种生成模式的输入</title>
+<desc id="d">零样本、续写克隆、参考克隆、组合四种模式分别使用文本、参考音频、提示音频与转写文本中的哪几项。</desc>
+<rect x="0.5" y="0.5" width="639" height="305" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">四种生成模式的输入组合</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">VoxCPM2 在文本之外可以接参考音频、提示音频及其转写文本</text>
+<text x="330" y="90" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="middle">文本</text>
+<text x="404" y="90" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="middle">参考音频</text>
+<text x="478" y="90" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="middle">提示音频</text>
+<text x="552" y="90" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="middle">转写文本</text>
+<line x1="28" y1="102" x2="612" y2="102" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="28" y="112" width="584" height="40" rx="6" fill="#ffffff"/>
+<text x="38" y="129" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">零样本</text>
+<text x="38" y="145" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">仅输入待合成文本</text>
+<rect x="308" y="121" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="330" y="136" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<line x1="394" y1="132" x2="414" y2="132" stroke="#c9c8c2" stroke-width="1.2"/>
+<line x1="468" y1="132" x2="488" y2="132" stroke="#c9c8c2" stroke-width="1.2"/>
+<line x1="542" y1="132" x2="562" y2="132" stroke="#c9c8c2" stroke-width="1.2"/>
+<text x="38" y="173" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">续写克隆</text>
+<text x="38" y="189" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">提示音频与对应转写文本</text>
+<rect x="308" y="165" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="330" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<line x1="394" y1="176" x2="414" y2="176" stroke="#c9c8c2" stroke-width="1.2"/>
+<rect x="456" y="165" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="478" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="530" y="165" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="552" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="28" y="200" width="584" height="40" rx="6" fill="#ffffff"/>
+<text x="38" y="217" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">参考克隆</text>
+<text x="38" y="233" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">一段短参考音频，可选风格指令</text>
+<rect x="308" y="209" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="330" y="224" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="382" y="209" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="404" y="224" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<line x1="468" y1="220" x2="488" y2="220" stroke="#c9c8c2" stroke-width="1.2"/>
+<line x1="542" y1="220" x2="562" y2="220" stroke="#c9c8c2" stroke-width="1.2"/>
+<text x="38" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">组合</text>
+<text x="38" y="277" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">参考音频定音色，提示音频给上下文</text>
+<rect x="308" y="253" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="330" y="268" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="382" y="253" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="404" y="268" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="456" y="253" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="478" y="268" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<rect x="530" y="253" width="44" height="22" rx="11" fill="#e8eefb" stroke="#2f5fd0" stroke-width="1.2"/>
+<text x="552" y="268" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="500" fill="#2f5fd0" text-anchor="middle">用到</text>
+<line x1="28" y1="286" x2="612" y2="286" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="298" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">模型文档写明：组合模式的克隆相似度比单用参考音频或单用续写略高。</text>
+</svg>

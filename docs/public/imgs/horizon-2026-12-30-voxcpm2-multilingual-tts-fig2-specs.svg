@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="312" viewBox="0 0 640 312" role="img" aria-labelledby="t d">
+<title id="t">VoxCPM 三代模型的官方规格</title>
+<desc id="d">VoxCPM-0.5B、VoxCPM1.5、VoxCPM2 的参数、输出采样率、语言数、RTF 与显存对照。</desc>
+<rect x="0.5" y="0.5" width="639" height="311" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">三代模型的官方规格对照</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">数值取自 VoxCPM 仓库 README 与官方 FAQ</text>
+<rect x="28" y="74" width="584" height="30" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<text x="101.0" y="94" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">项目</text>
+<text x="247.0" y="94" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">VoxCPM-0.5B</text>
+<text x="393.0" y="94" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">VoxCPM1.5</text>
+<text x="539.0" y="94" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="middle">VoxCPM2</text>
+<rect x="28" y="108" width="584" height="25" rx="4" fill="#ffffff"/>
+<text x="38" y="126" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">参数</text>
+<text x="247.0" y="126" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">0.5B</text>
+<text x="393.0" y="126" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">0.6B</text>
+<text x="539.0" y="126" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">2B</text>
+<text x="38" y="153" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">输出采样率</text>
+<text x="247.0" y="153" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">16kHz</text>
+<text x="393.0" y="153" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">44.1kHz</text>
+<text x="539.0" y="153" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">48kHz</text>
+<rect x="28" y="162" width="584" height="25" rx="4" fill="#ffffff"/>
+<text x="38" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">语言数</text>
+<text x="247.0" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">2</text>
+<text x="393.0" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">2</text>
+<text x="539.0" y="180" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">30</text>
+<text x="38" y="207" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">RTF（RTX 4090）</text>
+<text x="247.0" y="207" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~0.17</text>
+<text x="393.0" y="207" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~0.15</text>
+<text x="539.0" y="207" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">~0.30</text>
+<rect x="28" y="216" width="584" height="25" rx="4" fill="#ffffff"/>
+<text x="38" y="234" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">Nano-vLLM RTF</text>
+<text x="247.0" y="234" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~0.10</text>
+<text x="393.0" y="234" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~0.08</text>
+<text x="539.0" y="234" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">~0.13</text>
+<text x="38" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">显存</text>
+<text x="247.0" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~5 GB</text>
+<text x="393.0" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">~6 GB</text>
+<text x="539.0" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#2f5fd0" text-anchor="middle">~8 GB</text>
+<line x1="28" y1="262" x2="612" y2="262" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="282" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">RTF 两列均在单张 RTX 4090、inference_timesteps=10 下测得；</text>
+<text x="28" y="297" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">0.5B 与 1.5B 的语言数只含中英文。</text>
+</svg>
