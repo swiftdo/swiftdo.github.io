@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="332" viewBox="0 0 640 332" role="img" aria-labelledby="t d">
+<title id="t">v0.4.1-alpha.1 发布说明的四个分组</title>
+<desc id="d">DeepSeek Harness 官方发布说明中文部分四个分组与各自条目数，共 25 条。</desc>
+<rect x="0.5" y="0.5" width="639" height="331" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">发布说明按四个分组列出 25 条</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">DeepSeek Harness v0.4.1-alpha.1，2026-12-29（UTC）</text>
+<text x="120" y="84" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">条目数</text>
+<text x="28" y="127.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="500" fill="#1f2328" text-anchor="start">新增功能</text>
+<rect x="120" y="110" width="99.11111111111111" height="24" rx="4" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="227.11111111111111" y="127.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">2 条</text>
+<line x1="28" y1="145.0" x2="612" y2="145.0" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="173.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="500" fill="#1f2328" text-anchor="start">体验优化</text>
+<rect x="120" y="156" width="247.77777777777777" height="24" rx="4" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="375.77777777777777" y="173.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">5 条</text>
+<line x1="28" y1="191.0" x2="612" y2="191.0" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="219.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="500" fill="#1f2328" text-anchor="start">问题修复</text>
+<rect x="120" y="202" width="446.0" height="24" rx="4" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="574.0" y="219.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">9 条</text>
+<line x1="28" y1="237.0" x2="612" y2="237.0" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="265.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="500" fill="#1f2328" text-anchor="start">其他变更</text>
+<rect x="120" y="248" width="446.0" height="24" rx="4" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="574.0" y="265.0" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">9 条</text>
+<line x1="28" y1="283.0" x2="612" y2="283.0" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="314" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">另有英文版本，条目与中文对应；计数按发布页中文段落逐条统计。</text>
+</svg>

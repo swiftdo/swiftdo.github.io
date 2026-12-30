@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="272" viewBox="0 0 640 272" role="img" aria-labelledby="t d">
+<title id="t">两天内的三次发布，以及 npm 标签指向哪个版本</title>
+<desc id="d">DeepSeek Harness 在 12 月 26 日至 29 日（UTC）的三次 GitHub 发布；npm 上 latest、next 指向 0.4.0-rc.2，alpha 指向 0.4.1-alpha.1。</desc>
+<rect x="0.5" y="0.5" width="639" height="271" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="36" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">三次发布与 npm 标签</text>
+<text x="28" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">时间均为 UTC；v0.4.0-rc.2 发布说明只有 2 条，v0.4.1-alpha.1 列出 25 条</text>
+<line x1="42" y1="112" x2="598" y2="112" stroke="#c9c7c0" stroke-width="1.6"/>
+<circle cx="46" cy="112" r="4" fill="#f7f7f5" stroke="#5f6368" stroke-width="1.6"/>
+<text x="46" y="136" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="start">v0.4.0-rc.1</text>
+<text x="46" y="152" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">12-26 16:19Z</text>
+<circle cx="375.59999999999997" cy="112" r="6" fill="#2f5fd0"/>
+<text x="375.59999999999997" y="72" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle">v0.4.0-rc.2</text>
+<text x="375.59999999999997" y="88" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="middle">12-29 11:27Z</text>
+<text x="375.59999999999997" y="138" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="middle">发布说明</text>
+<text x="375.59999999999997" y="154" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="middle">2 条</text>
+<circle cx="592" cy="112" r="6" fill="#2f5fd0"/>
+<text x="592" y="72" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="end">v0.4.1-alpha.1</text>
+<text x="592" y="88" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">12-29 15:04Z</text>
+<text x="592" y="138" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="end">发布说明</text>
+<text x="592" y="154" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="end">25 条</text>
+<rect x="28" y="172" width="584" height="64" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">npm 标签</text>
+<text x="148" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">指向版本</text>
+<text x="318" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">npm 发布时间（UTC）</text>
+<text x="42" y="212" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">latest、next</text>
+<text x="148" y="212" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">0.4.0-rc.2</text>
+<text x="318" y="212" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">12-29 11:51Z</text>
+<text x="42" y="229" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">alpha</text>
+<text x="148" y="229" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">0.4.1-alpha.1</text>
+<text x="318" y="229" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">12-29 13:36Z</text>
+<text x="28" y="263" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">来源：GitHub Releases Atom 与发布页；npm registry 的 @deepseek-ai/dsh 元数据（2026-12-30 查）。</text>
+</svg>
