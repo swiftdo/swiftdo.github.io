@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="362" viewBox="0 0 640 362" role="img" aria-labelledby="t d">
+<title id="t">marketplace.json 与 README 表格的条数</title>
+<desc id="d">cursor/plugins 的 marketplace.json 有 618 条，README 表格有 607 行，两边同名 606 个；按根目录与 third_party/ 拆分。</desc>
+<rect x="0.5" y="0.5" width="639" height="361" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">marketplace.json 与 README 表格的条数</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">仓库默认分支 HEAD，2026-12-30 23:00 前后（北京时间）抓取</text>
+<rect x="28.0" y="74" width="189.33333333333334" height="112" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42.0" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">marketplace.json</text>
+<text x="42.0" y="142" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="36" font-weight="600" fill="#1f2328" text-anchor="start">618</text>
+<text x="42.0" y="162" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">third_party/ 601 条</text>
+<text x="42.0" y="177" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">根目录 17 条</text>
+<rect x="225.33333333333334" y="74" width="189.33333333333334" height="112" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="239.33333333333334" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">README 表格行</text>
+<text x="239.33333333333334" y="142" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="36" font-weight="600" fill="#1f2328" text-anchor="start">607</text>
+<text x="239.33333333333334" y="162" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">third_party/ 590 行</text>
+<text x="239.33333333333334" y="177" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">根目录 17 行</text>
+<rect x="422.6666666666667" y="74" width="189.33333333333334" height="112" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="436.6666666666667" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">两边同名的插件</text>
+<text x="436.6666666666667" y="142" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="36" font-weight="600" fill="#2f5fd0" text-anchor="start">606</text>
+<text x="436.6666666666667" y="162" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">marketplace.json 多 12 个</text>
+<text x="436.6666666666667" y="177" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">README 没有独有名字</text>
+<text x="28" y="220" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">按所在目录拆分：根目录 17 个，其余在 third_party/</text>
+<text x="28" y="251" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="500" fill="#1f2328" text-anchor="start">marketplace.json</text>
+<rect x="150" y="236" width="8.5" height="22" rx="3" fill="#e8eefb" stroke="#2f5fd0"/>
+<rect x="158.5" y="236" width="300.5" height="22" rx="3" fill="#d3d9e3"/>
+<text x="166.5" y="251" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">third_party/ 601 条</text>
+<text x="28" y="289" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="500" fill="#1f2328" text-anchor="start">README 表格</text>
+<rect x="150" y="274" width="8.5" height="22" rx="3" fill="#e8eefb" stroke="#2f5fd0"/>
+<rect x="158.5" y="274" width="295.0" height="22" rx="3" fill="#d3d9e3"/>
+<text x="166.5" y="289" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">third_party/ 590 条</text>
+<rect x="150" y="310" width="12" height="12" rx="2" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="168" y="321" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">根目录（17 个）</text>
+<rect x="300" y="310" width="12" height="12" rx="2" fill="#d3d9e3"/>
+<text x="318" y="321" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">third_party/ 目录</text>
+<line x1="28" y1="332" x2="612" y2="332" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="350" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">README 表格第 6 列写明描述取自 marketplace，600 个以 Cursor 为作者。</text>
+</svg>

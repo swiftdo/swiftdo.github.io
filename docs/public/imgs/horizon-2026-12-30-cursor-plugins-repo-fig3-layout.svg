@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+<title id="t">四个插件目录与客户端读取的组件</title>
+<desc id="d">cursor-sdk 与 create-plugin 带 skills 等组件，github 与 playwright 声明 MCP 连接方式，均由各目录 plugin.json 与根 marketplace.json 列出。</desc>
+<rect x="0.5" y="0.5" width="639" height="399" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">四个插件目录与客户端读取的组件</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">README「Repository structure」与四个目录的 plugin.json</text>
+<rect x="28" y="76" width="168" height="56" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="100" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">cursor-sdk</text>
+<text x="42" y="119" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">skills/ 一个技能与引用文件</text>
+<path d="M196 104 C 230 104, 220 150, 268 150" fill="none" stroke="#2f5fd0" stroke-width="1"/>
+<rect x="28" y="142" width="168" height="56" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="166" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">create-plugin</text>
+<text x="42" y="185" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">skills/ rules/ agents/ 等</text>
+<path d="M196 170 C 230 170, 220 150, 268 150" fill="none" stroke="#2f5fd0" stroke-width="1"/>
+<rect x="28" y="208" width="168" height="56" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="232" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">github</text>
+<text x="42" y="251" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">mcp.json 远程 HTTP</text>
+<path d="M196 236 C 230 236, 220 150, 268 150" fill="none" stroke="#2f5fd0" stroke-width="1"/>
+<rect x="28" y="274" width="168" height="56" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="298" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">playwright</text>
+<text x="42" y="317" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">mcp.json 本机 stdio</text>
+<path d="M196 302 C 230 302, 220 150, 268 150" fill="none" stroke="#2f5fd0" stroke-width="1"/>
+<rect x="268" y="100" width="150" height="100" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="282" y="128" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">各目录的 plugin.json</text>
+<text x="282" y="150" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">声明组件路径</text>
+<text x="282" y="170" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">version 1.0.0</text>
+<text x="282" y="188" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">license MIT</text>
+<rect x="268" y="220" width="150" height="76" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="282" y="248" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">marketplace.json</text>
+<text x="282" y="268" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">618 条清单条目</text>
+<text x="282" y="286" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">name source 描述</text>
+<path d="M418 150 L454 150" fill="none" stroke="#2f5fd0" stroke-width="1.2"/>
+<path d="M448 145 L454 150 L448 155" fill="none" stroke="#2f5fd0" stroke-width="1.2"/>
+<path d="M418 258 L438 258 L438 176 L454 176" fill="none" stroke="#2f5fd0" stroke-width="1.2"/>
+<rect x="454" y="120" width="158" height="120" rx="6" fill="#e8eefb" stroke="#2f5fd0"/>
+<text x="468" y="148" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Cursor 客户端</text>
+<text x="468" y="172" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">展示清单</text>
+<text x="468" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">加载技能与规则</text>
+<text x="468" y="212" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">连接 MCP 服务器</text>
+<line x1="28" y1="354" x2="612" y2="354" stroke="#e3e2dd" stroke-width="1"/>
+<text x="28" y="374" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">清单里另有 minClientVersions 字段约束客户端版本，图中未展开。</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="302" viewBox="0 0 640 302" role="img" aria-labelledby="t d">
+<title id="t">github 与 playwright 的连接方式</title>
+<desc id="d">github 插件经远程 HTTP MCP 与插件变量认证，playwright 插件经 npx 启动本机 stdio MCP，两者都要求 Cursor 3.13.0 及以上。</desc>
+<rect x="0.5" y="0.5" width="639" height="301" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">github 与 playwright 的连接方式</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">字段与命令取自两个插件目录的 mcp.json、plugin.json 与 README</text>
+<rect x="28.0" y="74" width="286.0" height="180" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42.0" y="100" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">third_party/github</text>
+<text x="42.0" y="120" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="start">远程 HTTP MCP</text>
+<text x="42.0" y="148" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">https://api.githubcopilot.com/mcp/</text>
+<text x="42.0" y="170" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">Authorization: Bearer 加插件变量</text>
+<text x="42.0" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">GITHUB_PERSONAL_ACCESS_TOKEN</text>
+<line x1="42.0" y1="214" x2="300.0" y2="214" stroke="#e3e2dd" stroke-width="1"/>
+<text x="42.0" y="238" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Cursor 3.13.0 及以上；插件变量必填</text>
+<rect x="326.0" y="74" width="286.0" height="180" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="340.0" y="100" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">third_party/playwright</text>
+<text x="340.0" y="120" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="start">本机 stdio MCP</text>
+<text x="340.0" y="148" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#2f5fd0" text-anchor="start">命令 npx -y @playwright/mcp@latest</text>
+<text x="340.0" y="170" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">由 Cursor 启动并作为子进程运行</text>
+<text x="340.0" y="192" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">需要 Node.js 在 PATH 中</text>
+<line x1="340.0" y1="214" x2="598.0" y2="214" stroke="#e3e2dd" stroke-width="1"/>
+<text x="340.0" y="238" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Cursor 3.13.0 及以上；首跑下载浏览器</text>
+<text x="28" y="282" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">github 无本机命令，playwright 无远程 URL；两者清单里都写有 mcpServers。</text>
+</svg>
