@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="597" viewBox="0 0 640 597" role="img" aria-labelledby="t d">
+<title id="t">Go 版单进程 RAGFlow 的组成部分</title>
+<desc id="d">从 Nginx 的 80、443 端口和 9380 API、9381 Admin 端口进入单一 Go 进程，依靠 NATS JetStream 与 Kvrocks，配套 MySQL、MinIO、ClickHouse，文档引擎默认 Elasticsearch 8.19.4，DeepDoc 在进程内用 CPU 推理。</desc>
+<rect x="0.5" y="0.5" width="639" height="596" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="36" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">Go 版单进程部署的组成</text>
+<text x="24" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">依据官方 README 与 docker/README</text>
+<rect x="24" y="78" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="78" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Nginx 与 API 端口</text>
+<text x="42" y="116" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Nginx：80 / 443</text>
+<text x="42" y="134" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">API：9380 · Admin：9381</text>
+<rect x="24" y="158" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="158" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="178" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Go 服务进程</text>
+<text x="42" y="196" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">bin/ragflow_server</text>
+<text x="42" y="214" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Admin、API、Ingestor、Syncer、Chatter</text>
+<rect x="24" y="238" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="238" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="258" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">消息与缓存</text>
+<text x="42" y="276" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">NATS JetStream：消息队列</text>
+<text x="42" y="294" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Kvrocks：缓存与检查点</text>
+<rect x="24" y="318" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="318" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="338" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">数据存储</text>
+<text x="42" y="356" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">MySQL：业务元数据 · MinIO：对象存储</text>
+<text x="42" y="374" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">ClickHouse：文档引擎可选</text>
+<rect x="24" y="398" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="398" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="418" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">文档引擎</text>
+<text x="42" y="436" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">Elasticsearch 8.19.4 默认</text>
+<text x="42" y="454" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">也可选 Infinity、OpenSearch 等</text>
+<rect x="24" y="478" width="592" height="70" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="478" width="4" height="70" rx="2" fill="#2f5fd0"/>
+<text x="42" y="498" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">DeepDoc</text>
+<text x="42" y="516" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">版面分析、OCR、表格识别</text>
+<text x="42" y="534" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">进程内 CPU 推理</text>
+<text x="24" y="568" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">默认 profile：DOC_ENGINE=elasticsearch、DEVICE=cpu、</text>
+<text x="24" y="585" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">METADATA_DB_PROFILE=mysql，由 docker/.env 决定。</text>
+</svg>
