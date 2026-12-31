@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="262" viewBox="0 0 640 262" role="img" aria-labelledby="t d">
+<title id="t">Turing 整组 GPC 解锁的实证与候选范围</title>
+<desc id="d">一行一张卡：TU104 RTX 2060 有外部实机首证，TU106 RTX 2070 只做了负控，Tesla T10 无 FLR 不适用，其余 TU102 至 TU117 为逐卡候选。</desc>
+<rect x="0.5" y="0.5" width="639" height="261" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">整组 GPC 解锁的证据范围</text>
+<text x="28" y="56" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">卡型与状态均出自 v2.3.0-rc7 发布说明的证据表</text>
+<text x="28" y="85" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="start">卡型</text>
+<text x="244" y="85" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="start">状态</text>
+<text x="368" y="85" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#5f6368" text-anchor="start">说明</text>
+<line x1="28" y1="96" x2="612" y2="96" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="24" y="103" width="592" height="34" rx="6" fill="#e8eefb"/>
+<text x="28" y="125" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">TU104 RTX 2060</text>
+<text x="244" y="125" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#2f5fd0" text-anchor="start">外部首证，单卡</text>
+<text x="368" y="125" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">30 → 44 SM</text>
+<rect x="24" y="141" width="592" height="34" rx="6" fill="#ffffff"/>
+<text x="28" y="163" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">TU106 RTX 2070 满血</text>
+<text x="244" y="163" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">机制负控</text>
+<text x="368" y="163" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">拓扑保持 36 SM</text>
+<rect x="24" y="179" width="592" height="34" rx="6" fill="#ffffff"/>
+<text x="28" y="201" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">TU102 Tesla T10</text>
+<text x="244" y="201" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">不适用</text>
+<text x="368" y="201" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">无 FLR，DEVCAP bit28=0</text>
+<rect x="24" y="217" width="592" height="34" rx="6" fill="#ffffff"/>
+<text x="28" y="239" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start">其余支持 FLR 卡</text>
+<text x="244" y="239" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">逐卡候选</text>
+<text x="368" y="239" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#1f2328" text-anchor="start">尚无整组解锁样本</text>
+</svg>

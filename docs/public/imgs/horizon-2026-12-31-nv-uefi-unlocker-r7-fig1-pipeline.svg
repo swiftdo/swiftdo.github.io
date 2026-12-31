@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="404" viewBox="0 0 640 404" role="img" aria-labelledby="t d">
+<title id="t">TU10x 整组 GPC 解锁的两段式提交链路</title>
+<desc id="d">从影子编辑读回、原厂签名复原、PCIe FLR、post-FLR 拓扑复核到 Pass 2 重新点火和 ReBAR 回写，任一步不符即回滚并返回 ETpcEdit。</desc>
+<rect x="0.5" y="0.5" width="639" height="403" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="28" y="38" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">TU10x：一个事务里的五步</text>
+<text x="28" y="57" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">v2.3.0-rc7 发布说明记载的提交链路，TU11x 跳过 Pass 2</text>
+<line x1="45" y1="96" x2="45" y2="296" stroke="#c9c8c2" stroke-width="1.5"/>
+<circle cx="45" cy="96" r="11" fill="#2f5fd0"/>
+<text x="45" y="100" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<text x="72" y="93" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">编辑 GPC / PES / TPC 影子并读回</text>
+<text x="72" y="111" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">GPC 层只清选中 GPC 的目标位，不写 TPC 影子；TPC 层随后独立解析</text>
+<circle cx="45" cy="146" r="11" fill="#2f5fd0"/>
+<text x="45" y="150" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<text x="72" y="143" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">复原原厂签名，发起 PCIe FLR</text>
+<text x="72" y="161" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">fuse-shadow 在复位后保留，VBIOS 重跑 DevInit 并按新影子锁存拓扑</text>
+<circle cx="45" cy="196" r="11" fill="#2f5fd0"/>
+<text x="45" y="200" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<text x="72" y="193" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">post-FLR 拓扑复核</text>
+<text x="72" y="211" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">核对 STAT_GPC、RING_ENUM_GPC、GR_TOPO、PES 与 TPC 等读回</text>
+<circle cx="45" cy="246" r="11" fill="#2f5fd0"/>
+<text x="45" y="250" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">4</text>
+<text x="72" y="243" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">Pass 2 二次点火（仅 TU10x）</text>
+<text x="72" y="261" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">重新置 BME、按需点火 FWSEC 的 WPR2，重建 WprMeta 并重跑 Booter</text>
+<circle cx="45" cy="296" r="11" fill="#2f5fd0"/>
+<text x="45" y="300" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">5</text>
+<text x="72" y="293" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328" text-anchor="start">恢复 SS0 / SS1，回写 ReBAR 寄存器</text>
+<text x="72" y="311" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" font-weight="400" fill="#5f6368" text-anchor="start">回写 CFG / CTL 或 XVE 相关寄存器并读回，重放 Quadro 覆盖</text>
+<rect x="28" y="336" width="584" height="50" rx="6" fill="#ffffff" stroke="#e3e2dd" stroke-width="1"/>
+<rect x="28" y="336" width="3" height="50" rx="1.5" fill="#2f5fd0"/>
+<text x="44" y="356" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="500" fill="#1f2328" text-anchor="start">复核或 Pass 2 任一项不符：恢复全部 GPC / PES / TPC 影子，纠正 FLR，返回 ETpcEdit</text>
+<text x="44" y="374" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">发布说明写明，不在同一会话内重试。</text>
+</svg>
