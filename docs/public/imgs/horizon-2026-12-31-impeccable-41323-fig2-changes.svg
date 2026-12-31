@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="t d">
+<title id="t">4.13.23 更新日志里的三组改动与位置</title>
+<desc id="d">CLI 4.13.23 新增三项：loop listen 按服务器 Retry-After 退避并限制单监听器（单次最多 5 分钟），单张 critique 截图上限从 300 KB 提到 1 MB，Windows 批处理启动器按纯文本读取下载服务器回复。Skill 4.13.23 同时调整分享同步与设置。</desc>
+<rect x="0.5" y="0.5" width="639" height="399" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328">4.13.23 改动了什么</text>
+<text x="24" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">依据 impeccable.style/changelog 的 CLI 与 Skill 条目</text>
+
+<rect x="24" y="74" width="592" height="92" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="74" width="4" height="92" rx="2" fill="#2f5fd0"/>
+<text x="42" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">loop listen 的等待与去重</text>
+<text x="42" y="120" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">连接被拒时按 Retry-After 等待，指数退避加抖动，单次最多 5 分钟</text>
+<text x="42" y="140" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">同一登录、同一台机器只保留一个监听器　#2373</text>
+
+<rect x="24" y="176" width="592" height="92" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="176" width="4" height="92" rx="2" fill="#2f5fd0"/>
+<text x="42" y="200" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">单张 critique 截图上限</text>
+<text x="42" y="222" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">保存前重编码或裁剪之前，单帧上限从 300,000 字节改为 1,000,000 字节</text>
+<text x="42" y="242" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">长页面靠下的标注发现可保留在截图内　#2374</text>
+
+<rect x="24" y="278" width="592" height="92" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="278" width="4" height="92" rx="2" fill="#2f5fd0"/>
+<text x="42" y="302" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Windows 启动器与分享同步</text>
+<text x="42" y="324" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">Windows 批处理启动器按纯文本读取下载服务器的回复　#2380</text>
+<text x="42" y="344" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">分享同步补记 Settings 修订里新增的类型，不重新开启已拒绝或暂缓的项　#2387</text>
+</svg>

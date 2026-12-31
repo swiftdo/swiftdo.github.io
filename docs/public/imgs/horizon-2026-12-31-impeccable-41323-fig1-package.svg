@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">在 npm 上安装了 4.13.23 之后得到的四样东西</title>
+<desc id="d">impeccable@4.13.23 的 npm 标签是 beta，latest 仍是 4.13.22。包体 61217 字节，只有启动器、许可证与引擎校验清单；启动器按平台找引擎二进制 0.1.58，找不到就下载到 ~/.impeccable/bin/0.1.58。</desc>
+<defs>
+<marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#5f6368"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="639" height="419" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328">4.13.23 这个包里有什么</text>
+<text x="24" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">数据来自 npm registry 的 4.13.23 元数据与包内 cli/bin/cli.js</text>
+
+<rect x="24" y="74" width="592" height="62" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="74" width="4" height="62" rx="2" fill="#2f5fd0"/>
+<text x="42" y="97" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">npm 包 impeccable@4.13.23</text>
+<text x="42" y="117" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">解压后 61,217 字节，7 个文件</text>
+
+<line x1="320" y1="136" x2="320" y2="160" stroke="#5f6368" stroke-width="1.2" marker-end="url(#ar)"/>
+
+<rect x="24" y="162" width="288" height="96" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="184" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">cli/bin/cli.js 启动器</text>
+<text x="42" y="204" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">定位引擎二进制，原样转交参数</text>
+<text x="42" y="223" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">--version 由启动器自己回答</text>
+<text x="42" y="241" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">Node 要求 ≥18.19.0</text>
+
+<rect x="328" y="162" width="288" height="96" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="346" y="184" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">LICENSE 与校验清单</text>
+<text x="346" y="204" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">许可证 Apache-2.0</text>
+<text x="346" y="223" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">skill/scripts/</text>
+<text x="346" y="241" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">engine-checksums.txt 记录引擎摘要</text>
+
+<rect x="24" y="276" width="592" height="120" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="276" width="4" height="120" rx="2" fill="#2f5fd0"/>
+<text x="42" y="299" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">引擎位置查找顺序（VERSION = 0.1.58）</text>
+<text x="42" y="321" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">1　环境变量 IMPECCABLE_BIN 指向的可执行文件</text>
+<text x="42" y="341" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">2　可选依赖 @impeccable/cli-&lt;系统&gt;-&lt;架构&gt;，五个平台</text>
+<text x="42" y="361" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">3　用户缓存 ~/.impeccable/bin/0.1.58/，需通过摘要校验</text>
+<text x="42" y="381" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">4　从 GitHub Releases 下载同一版本，摘要不符即报错</text>
+</svg>
