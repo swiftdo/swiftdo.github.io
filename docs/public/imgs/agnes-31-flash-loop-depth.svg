@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="344" viewBox="0 0 640 344" role="img" aria-labelledby="t d">
+<title id="t">40 层底座到 48 层的循环块改法</title>
+<desc id="d">Qwen4-35B-A3B 是 40 层稀疏 MoE。Agnes 3.1 Flash 把 48 层中的第 16 至 27 层写成同一组 4 层权重连续执行三遍，每遍输出乘三分之一阻尼；语言模型约 42B 总参数、约 4.4B 激活。</desc>
+<rect x="0.5" y="0.5" width="639" height="343" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328">40 层底座到 48 层的改法</text>
+<text x="24" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">依据 Agnes 3.1 Flash 模型卡 Architecture 一节</text>
+
+<rect x="24" y="72" width="592" height="72" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="72" width="4" height="72" rx="2" fill="#9aa3b2"/>
+<text x="42" y="96" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Qwen4-35B-A3B 底座　40 层</text>
+<text x="42" y="118" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">每 4 层一组：3 层 Gated DeltaNet 线性注意力 + 1 层稀疏注意力</text>
+<text x="42" y="136" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">256 个路由专家选 8 个，外加 1 个常驻共享专家</text>
+
+<path d="M320 144 L320 166" stroke="#2f5fd0" stroke-width="1.5"/>
+<path d="M315 162 L320 169 L325 162" fill="none" stroke="#2f5fd0" stroke-width="1.5"/>
+
+<rect x="24" y="172" width="592" height="148" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="172" width="4" height="148" rx="2" fill="#2f5fd0"/>
+<text x="42" y="196" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Agnes 3.1 Flash　48 层，其中 16–27 层共用一组权重</text>
+
+<rect x="42" y="212" width="92" height="40" rx="4" fill="#eef0f4" stroke="#d7dbe2"/>
+<text x="88" y="237" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">1–15 层</text>
+
+<rect x="142" y="212" width="72" height="40" rx="4" fill="#e9f0ff" stroke="#2f5fd0"/>
+<text x="178" y="237" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">16–19</text>
+<rect x="220" y="212" width="72" height="40" rx="4" fill="#e9f0ff" stroke="#2f5fd0"/>
+<text x="256" y="237" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">20–23</text>
+<rect x="298" y="212" width="72" height="40" rx="4" fill="#e9f0ff" stroke="#2f5fd0"/>
+<text x="334" y="237" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">24–27</text>
+<path d="M214 232 L220 232 M292 232 L298 232" stroke="#2f5fd0" stroke-width="1"/>
+<text x="256" y="268" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#234a9e">同一组 4 层权重，连续跑 3 遍，每遍输出乘 1/3</text>
+
+<rect x="378" y="212" width="220" height="40" rx="4" fill="#eef0f4" stroke="#d7dbe2"/>
+<text x="488" y="237" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">28–48 层</text>
+
+<text x="42" y="296" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">语言模型约 42B 总参数、每 token 激活约 4.4B；另配 0.9B MTP 与 0.45B 视觉编码器</text>
+</svg>

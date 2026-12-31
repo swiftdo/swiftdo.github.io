@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="396" viewBox="0 0 640 396" role="img" aria-labelledby="t d">
+<title id="t">BF16 原版权重的三处存放与 4-bit 推算体积</title>
+<desc id="d">官方模型卡写明 BF16 权重约占 84 GB GPU 显存（不含 KV Cache）、20B n-gram 表约占 41 GB 主机内存、本地硬盘至少留 130 GB。按参数量推算，4-bit 主干约 21 GB、4-bit 查表约 11.5 GB。</desc>
+<rect x="0.5" y="0.5" width="639" height="395" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328">三处存放，三笔账</text>
+<text x="24" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#5f6368">BF16 数字出自官方模型卡；4-bit 体积按参数量推算</text>
+
+<rect x="24" y="72" width="184" height="124" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="24" y="72" width="4" height="124" rx="2" fill="#2f5fd0"/>
+<text x="40" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328">GPU 显存</text>
+<text x="40" y="132" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="22" font-weight="600" fill="#2f5fd0">约 84 GB</text>
+<text x="40" y="158" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">BF16 权重，未含 KV Cache</text>
+<text x="40" y="178" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">建议 2×80GB 或 1×180GB</text>
+
+<rect x="228" y="72" width="184" height="124" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="228" y="72" width="4" height="124" rx="2" fill="#9aa3b2"/>
+<text x="244" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328">主机内存</text>
+<text x="244" y="132" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="22" font-weight="600" fill="#3c4350">约 41 GB</text>
+<text x="244" y="158" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">20B n-gram 查表</text>
+<text x="244" y="178" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">由 vLLM 留在 CPU 内存</text>
+
+<rect x="432" y="72" width="184" height="124" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<rect x="432" y="72" width="4" height="124" rx="2" fill="#9aa3b2"/>
+<text x="448" y="98" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13" font-weight="600" fill="#1f2328">本地硬盘</text>
+<text x="448" y="132" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="22" font-weight="600" fill="#3c4350">≥130 GB</text>
+<text x="448" y="158" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">37 个 safetensors 分片</text>
+<text x="448" y="178" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">张量数据 127.2 GB</text>
+
+<rect x="24" y="212" width="592" height="172" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="236" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#1f2328">压到 4-bit 之后，显存和内存各剩多少</text>
+
+<text x="42" y="266" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">BF16 主干显存</text>
+<rect x="184" y="255" width="336" height="12" rx="2" fill="#eef0f4"/>
+<rect x="184" y="255" width="336" height="12" rx="2" fill="#9aa3b2"/>
+<text x="530" y="266" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">84 GB</text>
+
+<text x="42" y="294" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">4-bit 主干显存</text>
+<rect x="184" y="283" width="336" height="12" rx="2" fill="#eef0f4"/>
+<rect x="184" y="283" width="84" height="12" rx="2" fill="#2f5fd0"/>
+<text x="278" y="294" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">约 21 GB</text>
+
+<text x="42" y="322" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">BF16 n-gram 表</text>
+<rect x="184" y="311" width="336" height="12" rx="2" fill="#eef0f4"/>
+<rect x="184" y="311" width="164" height="12" rx="2" fill="#9aa3b2"/>
+<text x="358" y="322" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#3c4350">约 41 GB</text>
+
+<text x="42" y="350" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">4-bit n-gram 表</text>
+<rect x="184" y="339" width="336" height="12" rx="2" fill="#eef0f4"/>
+<rect x="184" y="339" width="46" height="12" rx="2" fill="#2f5fd0"/>
+<text x="240" y="350" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" fill="#234a9e">约 11.5 GB</text>
+
+<text x="42" y="374" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="11" fill="#5f6368">横条按 4 px 对应 1 GB 绘制；4-bit 数值为推算，实际体积随量化格式与引擎浮动</text>
+</svg>
