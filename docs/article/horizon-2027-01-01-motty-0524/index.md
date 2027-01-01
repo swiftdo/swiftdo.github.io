@@ -55,7 +55,7 @@ brew install --cask motty
 
 ```powershell
 # 后两行等价于官方 README
-scoop bucket add t8y2 \
+scoop bucket add t8y2 \ 
 https://github.com/t8y2/scoop-bucket
 scoop install t8y2/motty
 ```
@@ -75,7 +75,7 @@ docker run -d --name motty \
 ```sh
 # 两个仓库共用前缀，存入 $U
 U=https://github.com
-# 依次克隆到 motty 与 viva 目录
+# 依次克隆两个仓库
 git clone $U/t8y2/motty
 git clone $U/vivaui/viva
 cd motty
