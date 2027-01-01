@@ -47,14 +47,14 @@ docs/remote-desktop.md 写得更细。安全类型包括 RSA-AES（类型 5、6�
 
 ## 安装包与最小运行命令
 
-发布说明为每个平台列出安装包。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
+发布说明为每个平台列出安装包。下面两处命令把长地址存进了变量（`$b`、`$U`），子命令与官方 README 一致。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
 
 ```sh
 brew install --cask motty
 ```
 
 ```powershell
-# 地址存入变量 $b，用法与官方两条命令相同
+# 地址存入变量 $b，后两行同官方命令
 $b = "https://github.com/t8y2/scoop-bucket"
 scoop bucket add t8y2 $b
 scoop install t8y2/motty
