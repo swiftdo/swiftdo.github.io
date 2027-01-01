@@ -47,13 +47,13 @@ docs/remote-desktop.md 写得更细。安全类型包括 RSA-AES（类型 5、6�
 
 ## 安装包与最小运行命令
 
-发布说明为每个平台列出安装包。下面源码构建的克隆命令把长地址拆进了变量 `$U`，子命令与官方 README 相同。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
+发布说明为每个平台列出安装包。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
 
 ```sh
 brew install --cask motty
 ```
 
-Windows 用 Scoop 时，官方给出的命令是 `scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket`，随后运行下面的安装行。
+Windows 用 Scoop 时，先执行 `scoop bucket add t8y2` 加上仓库地址 `https://github.com/t8y2/scoop-bucket`，再运行下面的安装命令。
 
 ```powershell
 scoop install t8y2/motty
@@ -69,7 +69,7 @@ docker run -d --name motty \
   t8y2/motty-web:latest
 ```
 
-从源码构建需要 Go 1.26 或更新版本，并把 Viva 框架检出到仓库旁边的 `../viva` 目录；README 写明的构建环境为带 Metal 与 Xcode 命令行工具的 macOS、Windows 10/11，或带 X11 或 Wayland（GTK 3）的 Linux。
+从源码构建需要 Go 1.26 或更新版本，并把 Viva 框架检出到仓库旁边的 `../viva` 目录。下面的克隆命令把仓库地址前缀存进变量 `$U`，等价于官方写法。README 写明的构建环境为带 Metal 与 Xcode 命令行工具的 macOS、Windows 10/11，或带 X11 或 Wayland（GTK 3）的 Linux。
 
 ```sh
 # 两个仓库共用前缀，存入 $U
@@ -91,7 +91,7 @@ go run ./cmd/motty
 
 - WebDAV 下载支持 AList/OpenList 的 302 重定向，最多跟随 5 次；其他来源收不到 WebDAV 凭据、Cookie 与 Referer，HTTPS 下载不会跳转到 HTTP。上传与连接检查不接受跨主机跳转。
 - 使用坚果云时，要在它的网页或客户端里先建同步文件夹，密码填第三方应用密码；官方页把这条写在 WebDAV 一类服务下，没有说所有云同步的远端地址都要 HTTPS。
-- 浏览器版的文件面板只显示远程文件，没有本地文件列表；远程转发目标由容器所在网络拨出；不检查也不下载更新，升级要换镜像并保留数据卷。镜像以 uid 1000 运行，挂载主机目录时 `data` 目录须归 1000:1000 所有。页面不提供链接 Markdown 笔记、OpenSSH 配置同步、终端输出日志、ZMODEM 等串口传输与背景图等桌面版功能。
+- 浏览器版的文件面板只显示远程文件，没有本地文件列表；远程转发目标由容器所在网络拨出；不检查也不下载更新，升级要换镜像并保留数据卷。镜像以 uid 1000 运行，挂载主机目录时 `data` 目录须归 1000:1000 所有。页面不提供关联 Markdown 笔记、OpenSSH 配置同步、终端输出日志、ZMODEM/XMODEM/YMODEM/trzsz 传输、背景图、自定义外部编辑器，以及导入其他客户端会话文件这些桌面版功能。
 - Mosh 会话在 SSH 完成认证后经 UDP 运行终端，没有 SFTP 文件面板、端口转发、远程监控、X11 或 ssh-agent 转发，也没有在服务器上运行的助手命令；需要这些功能时，官方建议该主机保持 SSH。
 - Android ADB 依赖本机的 `adb` 程序，设备要开启 USB 调试并授权本机；无线地址要连上才可用。
 
