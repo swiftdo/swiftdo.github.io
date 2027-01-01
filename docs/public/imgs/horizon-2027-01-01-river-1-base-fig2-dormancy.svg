@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>River-1-Base 公告记录的 SwiGLU 休眠比例</title>
+  <desc>官方公告称，训练早期有 18.0% 的 FFN 容量处于休眠；四次神经元复活后整体降到 8.8%，但前 20 层仍有 25.5% 的 SwiGLU 单元休眠。</desc>
+  <rect x="0.5" y="0.5" width="639" height="299" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">SwiGLU 休眠比例：整体降了，前 20 层仍高</text>
+
+  <!-- axis 0..30% : x = 250 + pct * 11.0 (0% at 250, 30% at 580) -->
+  <g stroke="#e3e2dd" stroke-width="1">
+    <line x1="250" y1="56" x2="250" y2="236"/>
+    <line x1="360" y1="56" x2="360" y2="236"/>
+    <line x1="470" y1="56" x2="470" y2="236"/>
+    <line x1="580" y1="56" x2="580" y2="236"/>
+  </g>
+  <g font-size="10.5" fill="#6b6f76" text-anchor="middle">
+    <text x="250" y="252">0%</text>
+    <text x="360" y="252">10%</text>
+    <text x="470" y="252">20%</text>
+    <text x="580" y="252">30%</text>
+  </g>
+
+  <!-- rows: y label baseline, bar y -->
+  <g font-size="12.5" fill="#1f2328">
+    <text x="24" y="88">训练早期</text>
+    <rect x="250" y="70" width="198" height="26" fill="#2f5fd0"/>
+    <text x="456" y="88" font-weight="600">18.0%</text>
+
+    <text x="24" y="148">四次复活后</text>
+    <rect x="250" y="130" width="96.8" height="26" fill="#2f5fd0"/>
+    <text x="355" y="148" font-weight="600">8.8%</text>
+
+    <text x="24" y="208">前 20 层</text>
+    <rect x="250" y="190" width="280.5" height="26" fill="#8fb0ec"/>
+    <text x="538" y="208" font-weight="600">25.5%</text>
+  </g>
+  <text x="24" y="282" font-size="11" fill="#6b6f76">口径：官方公告 Limitations 一节；前 20 层为复活后的数值</text>
+</svg>

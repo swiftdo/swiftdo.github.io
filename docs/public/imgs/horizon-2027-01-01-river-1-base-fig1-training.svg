@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="392" viewBox="0 0 640 392" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>River-1-Base 预训练三阶段上下文长度</title>
+  <desc>按 River 官方公告，River-1-Base 共训练 15.42T token，分为 16K 上下文 14.05T、262K 上下文 1.19T、1M 上下文线性退火 178B 三段。</desc>
+  <rect x="0.5" y="0.5" width="639" height="391" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">训练预算 15.42T token 的三段分配</text>
+  <text x="24" y="54" font-size="11.5" fill="#6b6f76">每段宽度按 token 数占 15.42T 的比例绘制</text>
+
+  <!-- bar: total width 592 (x 24..616) -->
+  <g>
+    <rect x="24" y="72" width="539.6" height="30" fill="#2f5fd0"/>
+    <rect x="563.6" y="72" width="45.7" height="30" fill="#8fb0ec"/>
+    <rect x="609.3" y="72" width="6.7" height="30" fill="#d9e2f7" stroke="#8fb0ec" stroke-width="0.8"/>
+  </g>
+  <text x="24" y="122" font-size="11.5" fill="#1f2328">14.05T token</text>
+  <text x="168" y="122" font-size="11" fill="#6b6f76">91.1%</text>
+  <text x="578" y="122" font-size="11" fill="#1f2328" text-anchor="middle">1.19T</text>
+  <text x="612" y="122" font-size="11" fill="#1f2328" text-anchor="end">178B</text>
+
+  <!-- legend / stage rows -->
+  <line x1="24" y1="140" x2="616" y2="140" stroke="#e3e2dd"/>
+
+  <g font-size="12.5" fill="#1f2328">
+    <rect x="24" y="158" width="10" height="10" rx="2" fill="#2f5fd0"/>
+    <text x="42" y="168" font-weight="600">16K 上下文</text>
+    <text x="616" y="168" text-anchor="end">14.05T token</text>
+    <text x="42" y="188" font-size="11.5" fill="#4a4f57">删去 git 历史中重复的样板文本，但仍保留在上下文里</text>
+
+    <rect x="24" y="214" width="10" height="10" rx="2" fill="#8fb0ec"/>
+    <text x="42" y="224" font-weight="600">262K 上下文</text>
+    <text x="616" y="224" text-anchor="end">1.19T token</text>
+    <text x="42" y="244" font-size="11.5" fill="#4a4f57">长代码、STEM 与书籍 token</text>
+
+    <rect x="24" y="270" width="10" height="10" rx="2" fill="#d9e2f7" stroke="#8fb0ec" stroke-width="0.8"/>
+    <text x="42" y="280" font-weight="600">1M 上下文</text>
+    <text x="616" y="280" text-anchor="end">178B token</text>
+    <text x="42" y="300" font-size="11.5" fill="#4a4f57">原生 1M 上下文的线性退火收尾</text>
+  </g>
+  <text x="24" y="364" font-size="11" fill="#6b6f76">数据来源：River AI 官方公告《Introducing River-1-Base》</text>
+</svg>
