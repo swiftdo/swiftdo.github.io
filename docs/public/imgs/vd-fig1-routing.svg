@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="460" viewBox="0 0 640 460" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>VoiceDive 三类指令的执行路径与数据去向</title>
+  <desc>按 VoiceDive README 的模块说明整理：固定口令、抢红包、AI Agent 转告、记忆与应声词在本机完成且不发云端；复杂指令才经快脑或慢脑发往 OpenRouter，附带识别文字、对话、窗口内容与记忆文档。Gate.swift 硬编码排除密码管理器与授权弹窗。</desc>
+  <rect x="0.5" y="0.5" width="639" height="459" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="33" font-size="15" font-weight="600" fill="#1f2328">三类指令各自走到哪一步</text>
+  <text x="24" y="55" font-size="11.5" fill="#6b6f76">按项目 README 的模块说明整理，灰色为本机，蓝色为经 OpenRouter</text>
+
+  <line x1="24" y1="72" x2="616" y2="72" stroke="#e3e2dd"/>
+
+  <!-- lane 1 -->
+  <text x="24" y="98" font-size="12.5" font-weight="600" fill="#1f2328">固定口令</text>
+  <text x="24" y="118" font-size="11.5" fill="#6b6f76">上下滚动、打开微信、深色模式</text>
+  <text x="24" y="138" font-size="11.5" fill="#6b6f76">抢红包、记忆词条、改应声词</text>
+  <text x="24" y="158" font-size="11.5" fill="#6b6f76">向 26 款 Agent 转告原话</text>
+  <rect x="248" y="96" width="112" height="72" rx="3" fill="#ecebe6" stroke="#d5d4ce"/>
+  <text x="304" y="126" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">本机 Reflex</text>
+  <text x="304" y="146" text-anchor="middle" font-size="11.5" fill="#6b6f76">/ Relay / Notebook</text>
+  <text x="380" y="126" font-size="12.5" font-weight="600" fill="#1f2328">¥0</text>
+  <text x="380" y="146" font-size="11.5" fill="#6b6f76">不调用云端模型</text>
+
+  <line x1="24" y1="182" x2="616" y2="182" stroke="#e3e2dd"/>
+
+  <!-- lane 2 -->
+  <text x="24" y="208" font-size="12.5" font-weight="600" fill="#1f2328">需要看屏的短指令</text>
+  <text x="24" y="228" font-size="11.5" fill="#6b6f76">拟邮件、建日程、发消息</text>
+  <rect x="248" y="196" width="112" height="52" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="304" y="218" text-anchor="middle" font-size="12" font-weight="600" fill="#2f5fd0">快脑</text>
+  <text x="304" y="236" text-anchor="middle" font-size="10.5" fill="#5a6f9e">guardian-1-decider</text>
+  <line x1="360" y1="222" x2="382" y2="222" stroke="#2f5fd0"/>
+  <rect x="382" y="196" width="118" height="52" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="441" y="218" text-anchor="middle" font-size="12" font-weight="600" fill="#2f5fd0">OpenRouter</text>
+  <text x="441" y="236" text-anchor="middle" font-size="10.5" fill="#5a6f9e">按量计费</text>
+
+  <line x1="24" y1="262" x2="616" y2="262" stroke="#e3e2dd"/>
+
+  <!-- lane 3 -->
+  <text x="24" y="288" font-size="12.5" font-weight="600" fill="#1f2328">长文与多步规划</text>
+  <text x="24" y="308" font-size="11.5" fill="#6b6f76">看图问答、写作、复杂任务</text>
+  <rect x="248" y="276" width="112" height="52" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="304" y="298" text-anchor="middle" font-size="12" font-weight="600" fill="#2f5fd0">慢脑</text>
+  <text x="304" y="316" text-anchor="middle" font-size="10.5" fill="#5a6f9e">qwen3.8-flash</text>
+  <line x1="360" y1="302" x2="382" y2="302" stroke="#2f5fd0"/>
+  <rect x="382" y="276" width="118" height="52" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="441" y="298" text-anchor="middle" font-size="12" font-weight="600" fill="#2f5fd0">OpenRouter</text>
+  <text x="441" y="316" text-anchor="middle" font-size="10.5" fill="#5a6f9e">按量计费</text>
+
+  <!-- shared gate + boundary -->
+  <line x1="24" y1="342" x2="616" y2="342" stroke="#e3e2dd"/>
+  <text x="24" y="366" font-size="12" font-weight="600" fill="#1f2328">发出前经过 Gate.swift</text>
+  <text x="24" y="386" font-size="11" fill="#6b6f76">密码管理器、钥匙串、授权弹窗不读不传；发送、删除、付款须亲口明说</text>
+  <text x="24" y="408" font-size="11" fill="#6b6f76">发给 OpenRouter 的内容：识别文字、最近对话、窗口按钮与文字（含聊天内容）、</text>
+  <text x="24" y="424" font-size="11" fill="#6b6f76">必要时附窗口截图，以及整份本地记忆文档。</text>
+  <text x="24" y="446" font-size="10" fill="#8a8e95">默认模型名取自 README；作者单次自测 17 分钟、约 590 次调用、148 万 token、$0.057（2026 年 12 月价格）</text>
+</svg>

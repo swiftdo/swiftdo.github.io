@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="476" viewBox="0 0 640 476" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>官方 SkyDive 与 VoiceDive 各自要跨过的门槛</title>
+  <desc>左列按 OpenAI 官方资料列出 SkyDive 的入口、订阅、额度与地区条件；右列列出 VoiceDive 的独立安装包、OpenRouter 按量付费，以及它自己新增的数据外发、非商用与未公证条件。蓝色卡片表示拆掉的门槛，灰色卡片表示仍要承担的条件。</desc>
+  <rect x="0.5" y="0.5" width="639" height="475" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="33" font-size="15" font-weight="600" fill="#1f2328">说一句话之前，两边各要跨过什么</text>
+  <text x="24" y="55" font-size="11.5" fill="#6b6f76">按双方官方资料整理；右列蓝色为拆掉的门槛，灰色为使用者仍要承担的条件</text>
+  <line x1="24" y1="72" x2="616" y2="72" stroke="#e3e2dd"/>
+
+  <text x="24" y="98" font-size="13" font-weight="600" fill="#1f2328">OpenAI SkyDive</text>
+  <text x="334" y="98" font-size="13" font-weight="600" fill="#2f5fd0">VoiceDive</text>
+
+  <!-- SkyDive row 1 -->
+  <rect x="24" y="112" width="282" height="62" rx="3" fill="#fbfbf9" stroke="#e3e2dd"/>
+  <text x="36" y="134" font-size="12" font-weight="600" fill="#1f2328">入口 · ChatGPT 桌面应用</text>
+  <text x="36" y="153" font-size="11" fill="#6b6f76">macOS 26+；12 月 18 日起 Windows 分批开放</text>
+  <text x="36" y="168" font-size="11" fill="#6b6f76">没有独立安装包</text>
+
+  <!-- VoiceDive row 1 -->
+  <rect x="334" y="112" width="282" height="62" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="346" y="134" font-size="12" font-weight="600" fill="#2f5fd0">入口 · 2 MB 独立应用</text>
+  <text x="346" y="153" font-size="11" fill="#1f2328">拆掉 ChatGPT 会员墙</text>
+  <text x="346" y="168" font-size="11" fill="#6b6f76">Apple 芯片 · macOS 26+</text>
+
+  <!-- SkyDive row 2 -->
+  <rect x="24" y="182" width="282" height="62" rx="3" fill="#fbfbf9" stroke="#e3e2dd"/>
+  <text x="36" y="204" font-size="12" font-weight="600" fill="#1f2328">账号 · Pro 或 Business Premium</text>
+  <text x="36" y="223" font-size="11" fill="#6b6f76">Pro 100 起 $100/月；Plus 限时每周 60 分钟</text>
+  <text x="36" y="238" font-size="11" fill="#6b6f76">限时权益 2027 年 1 月 2 日 10:00 PT 截止</text>
+
+  <!-- VoiceDive row 2 -->
+  <rect x="334" y="182" width="282" height="62" rx="3" fill="#eef2fc" stroke="#b9c8ee"/>
+  <text x="346" y="204" font-size="12" font-weight="600" fill="#2f5fd0">账号 · 自备 OpenRouter 密钥</text>
+  <text x="346" y="223" font-size="11" fill="#1f2328">无月费、无每周时长上限</text>
+  <text x="346" y="238" font-size="11" fill="#6b6f76">按实际调用量付费</text>
+
+  <!-- SkyDive row 3 -->
+  <rect x="24" y="252" width="282" height="62" rx="3" fill="#fbfbf9" stroke="#e3e2dd"/>
+  <text x="36" y="274" font-size="12" font-weight="600" fill="#1f2328">额度与地区</text>
+  <text x="36" y="293" font-size="11" fill="#6b6f76">Pro 100 约 5 小时/周，与 Work、Codex 共用</text>
+  <text x="36" y="308" font-size="11" fill="#6b6f76">个人 Pro 不含 EEA、英国、瑞士</text>
+
+  <!-- VoiceDive row 3 -->
+  <rect x="334" y="252" width="282" height="62" rx="3" fill="#f0efeb" stroke="#d5d4ce"/>
+  <text x="346" y="274" font-size="12" font-weight="600" fill="#1f2328">代价 · 数据离开这台 Mac</text>
+  <text x="346" y="293" font-size="11" fill="#6b6f76">非本地指令附窗口文字、截图与整份记忆</text>
+  <text x="346" y="308" font-size="11" fill="#6b6f76">发往第三方 OpenRouter，无地区限制</text>
+
+  <!-- SkyDive row 4 -->
+  <rect x="24" y="322" width="282" height="62" rx="3" fill="#fbfbf9" stroke="#e3e2dd"/>
+  <text x="36" y="344" font-size="12" font-weight="600" fill="#1f2328">数据口径</text>
+  <text x="36" y="363" font-size="11" fill="#6b6f76">官方称音视频不留存、不用于训练</text>
+  <text x="36" y="378" font-size="11" fill="#6b6f76">速度与基准成绩均为官方自测</text>
+
+  <!-- VoiceDive row 4 -->
+  <rect x="334" y="322" width="282" height="62" rx="3" fill="#f0efeb" stroke="#d5d4ce"/>
+  <text x="346" y="344" font-size="12" font-weight="600" fill="#1f2328">代价 · 协议与签名</text>
+  <text x="346" y="363" font-size="11" fill="#6b6f76">PolyForm Noncommercial，禁止商用</text>
+  <text x="346" y="378" font-size="11" fill="#6b6f76">尚未通过苹果公证，全部数字仅作者自测</text>
+
+  <text x="24" y="408" font-size="11" fill="#1f2328">官方卖的是实时视频流与执行速度，平替补的是会员墙与中文日常场景；两者没有谁替代谁。</text>
+  <line x1="24" y1="420" x2="616" y2="420" stroke="#e3e2dd"/>
+  <text x="24" y="438" font-size="10" fill="#8a8e95">左列取自 OpenAI 发布页与帮助中心（2026-12-14 发布、12-18 更新）。</text>
+  <text x="24" y="454" font-size="10" fill="#8a8e95">右列取自 VoiceDive README（2026-12-31）、RepoAlerts 与 skillsdepository 扫描。</text>
+</svg>

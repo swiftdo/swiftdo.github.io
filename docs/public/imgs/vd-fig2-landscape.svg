@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>SkyDive 开源平替按平台与协议分成四个位置</title>
+  <desc>横轴为平台覆盖（仅 macOS 到三端），纵轴为协议是否允许商用。Freefall 位于仅 macOS 且 MIT，Opensky、Valen-Skydive、openSkydive、iCode Dive 位于三端且可商用；VoiceDive 位于仅 macOS 且非商用，差异化在 2 MB 纯 Swift、微信与本机语音回话。星数为 2027-01-01 公开快照。</desc>
+  <rect x="0.5" y="0.5" width="639" height="407" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="33" font-size="15" font-weight="600" fill="#1f2328">同一波平替里，各自占住哪一块</text>
+  <text x="24" y="55" font-size="11.5" fill="#6b6f76">按平台覆盖与协议条款排布，蓝色框为本文主角</text>
+
+  <rect x="24" y="72" width="592" height="288" rx="4" fill="#fbfbf9" stroke="#e3e2dd"/>
+  <line x1="320" y1="72" x2="320" y2="360" stroke="#e3e2dd"/>
+  <line x1="24" y1="216" x2="616" y2="216" stroke="#e3e2dd"/>
+
+  <!-- top-left -->
+  <text x="38" y="96" font-size="11" font-weight="600" fill="#6b6f76">可商用协议 · 仅 macOS</text>
+  <text x="38" y="130" font-size="13" font-weight="600" fill="#1f2328">Freefall</text>
+  <text x="38" y="152" font-size="11.5" fill="#6b6f76">MIT · 约 1.8 万星（媒体报道）</text>
+  <text x="38" y="174" font-size="11.5" fill="#6b6f76">30 分钟复刻，后台模式与 MCP</text>
+  <text x="38" y="196" font-size="11" fill="#8a8e95">发布当晚第一批平替</text>
+
+  <!-- top-right -->
+  <text x="334" y="96" font-size="11" font-weight="600" fill="#6b6f76">可商用协议 · 三端</text>
+  <text x="334" y="126" font-size="12" font-weight="600" fill="#1f2328">Opensky · MIT · 约 1 万星</text>
+  <text x="334" y="150" font-size="11.5" fill="#6b6f76">Valen-Skydive · Apache-2.0 · 914 星</text>
+  <text x="334" y="174" font-size="11.5" fill="#6b6f76">openSkydive · Apache-2.0 · 571 星</text>
+  <text x="334" y="198" font-size="11.5" fill="#6b6f76">iCode Dive · Apache-2.0 · 交接编码 Agent</text>
+
+  <!-- bottom-left -->
+  <text x="38" y="240" font-size="11" font-weight="600" fill="#6b6f76">非商用协议 · 仅 macOS</text>
+  <rect x="36" y="252" width="268" height="96" rx="3" fill="#eef2fc" stroke="#2f5fd0"/>
+  <text x="48" y="276" font-size="13" font-weight="600" fill="#2f5fd0">VoiceDive · 约 318 星</text>
+  <text x="48" y="298" font-size="11.5" fill="#1f2328">PolyForm Noncommercial 1.0 · macOS 26+</text>
+  <text x="48" y="320" font-size="11.5" fill="#6b6f76">2 MB 纯 Swift · 微信 · 语音回话</text>
+  <text x="48" y="340" font-size="11.5" fill="#6b6f76">本地记忆文档 · 26 款 Agent 转告</text>
+
+  <!-- bottom-right -->
+  <text x="334" y="240" font-size="11" font-weight="600" fill="#6b6f76">非商用协议 · 三端</text>
+  <text x="334" y="282" font-size="11.5" fill="#8a8e95">本轮检索未收录到对应项目</text>
+
+  <text x="24" y="382" font-size="10" fill="#8a8e95">星数为 2027-01-01 公开快照（GitHub 页面、GitStars 与媒体报道），不代表软件质量。</text>
+  <text x="24" y="400" font-size="10" fill="#8a8e95">协议与星数按各项目公开页面整理；VoiceDive 使用 PolyForm Noncommercial 1.0.0。</text>
+</svg>
