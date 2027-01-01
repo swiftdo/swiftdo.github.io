@@ -47,16 +47,15 @@ docs/remote-desktop.md 写得更细。安全类型包括 RSA-AES（类型 5、6�
 
 ## 安装包与最小运行命令
 
-发布说明为每个平台列出安装包。下面两处命令为压到窄栏宽度做了折行与变量拆分，命令与参数和官方 README 相同。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
+发布说明为每个平台列出安装包。下面源码构建的克隆命令把长地址拆进了变量 `$U`，子命令与官方 README 相同。macOS 有 Apple Silicon 与 Intel 两种 `.dmg`；Windows x64 与 ARM64 有安装器和便携 `.zip`；Linux x64 与 ARM64 有 `.deb`、`.rpm`、`.tar.gz` 与 `.AppImage`。发布页附 SHA256SUMS 与 SIGNATURES 两个文件。
 
 ```sh
 brew install --cask motty
 ```
 
+Windows 用 Scoop 时，官方给出的命令是 `scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket`，随后运行下面的安装行。
+
 ```powershell
-# 后两行等价于官方 README
-scoop bucket add t8y2 \ 
-https://github.com/t8y2/scoop-bucket
 scoop install t8y2/motty
 ```
 
