@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="t d">
+  <title id="t">256k 分界与两段计费口径</title>
+  <desc id="d">Grok 5 Beta 的 API 计费分界：prompt 低于 256k 时输入 2 美元、缓存 0.20 美元、输出 6 美元每百万 token；达到 256k 后该请求全部 token 按输入 4 美元、缓存 0.40 美元、输出 12 美元计费；Beta 期间均为五折。</desc>
+  <defs>
+    <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M4 0H0V4" fill="none" stroke="#ecebe6" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="#f7f7f5"/>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <rect x="24" y="24" width="592" height="352" fill="#f7f7f5" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="56" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="17" font-weight="600" fill="#242830">256k 分界与两段计费口径</text>
+  <text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">单位：美元 / 百万 tokens；括号内为 Beta 五折价</text>
+  <line x1="40" y1="94" x2="600" y2="94" stroke="#e3e2dd" stroke-width="1"/>
+
+  <rect x="40" y="112" width="560" height="106" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="40" y="112" width="3" height="106" fill="#2f5fd0"/>
+  <text x="58" y="138" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" font-weight="600" fill="#2f5fd0">prompt &lt; 256k tokens</text>
+  <text x="58" y="170" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">输入</text>
+  <text x="58" y="194" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$2.00 <tspan font-size="11" font-weight="400" fill="#6b7280">($1.00)</tspan></text>
+  <text x="236" y="170" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">缓存输入</text>
+  <text x="236" y="194" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$0.20 <tspan font-size="11" font-weight="400" fill="#6b7280">($0.10)</tspan></text>
+  <text x="424" y="170" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">输出</text>
+  <text x="424" y="194" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$6.00 <tspan font-size="11" font-weight="400" fill="#6b7280">($3.00)</tspan></text>
+
+  <rect x="40" y="236" width="560" height="106" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="40" y="236" width="3" height="106" fill="#2f5fd0"/>
+  <text x="58" y="262" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="13" font-weight="600" fill="#2f5fd0">prompt ≥ 256k tokens（该请求全部 token 按本档计费）</text>
+  <text x="58" y="294" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">输入</text>
+  <text x="58" y="318" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$4.00 <tspan font-size="11" font-weight="400" fill="#6b7280">($2.00)</tspan></text>
+  <text x="236" y="294" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">缓存输入</text>
+  <text x="236" y="318" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$0.40 <tspan font-size="11" font-weight="400" fill="#6b7280">($0.20)</tspan></text>
+  <text x="424" y="294" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#6b7280">输出</text>
+  <text x="424" y="318" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="16" font-weight="600" fill="#242830">$12.00 <tspan font-size="11" font-weight="400" fill="#6b7280">($6.00)</tspan></text>
+
+  <line x1="40" y1="356" x2="600" y2="356" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="370" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#4b5563">上下文窗口 576,000 tokens（输入加输出）；默认输出上限 128,000 tokens，含推理与工具调用</text>
+</svg>

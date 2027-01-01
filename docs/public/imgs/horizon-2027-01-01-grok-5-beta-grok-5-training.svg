@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-labelledby="t d">
+  <title id="t">1.8 万亿参数与 22 万卡训练配置</title>
+  <desc id="d">按 SpaceX Super Intelligence 官方公告绘制的 Grok 5 训练规模：1.8 万亿参数循环 Transformer、100 万亿训练 token、22 万块 NVIDIA GB300 NVL72 GPU、11 天完成训练，机柜中位功率达额定 136 千瓦的 86%。</desc>
+  <defs>
+    <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M4 0H0V4" fill="none" stroke="#ecebe6" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="#f7f7f5"/>
+  <rect width="640" height="400" fill="url(#g)"/>
+  <rect x="24" y="24" width="592" height="352" fill="#f7f7f5" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="56" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="17" font-weight="600" fill="#242830">1.8 万亿参数与 22 万卡训练配置</text>
+  <text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">数字来自 SpaceX Super Intelligence 2026-12-31 公告</text>
+  <line x1="40" y1="94" x2="600" y2="94" stroke="#e3e2dd" stroke-width="1"/>
+
+  <rect x="40" y="112" width="268" height="104" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="40" y="112" width="3" height="104" fill="#2f5fd0"/>
+  <text x="58" y="152" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#2f5fd0">1.8T</text>
+  <text x="58" y="178" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5" fill="#242830">looped transformer 参数规模</text>
+  <text x="58" y="198" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">同组层在一次前向计算中重复使用</text>
+
+  <rect x="332" y="112" width="268" height="104" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="332" y="112" width="3" height="104" fill="#2f5fd0"/>
+  <text x="350" y="152" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#2f5fd0">100T</text>
+  <text x="350" y="178" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5" fill="#242830">训练 token 数</text>
+  <text x="350" y="198" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">官方称困惑度较前代明显下降</text>
+
+  <rect x="40" y="232" width="268" height="104" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="40" y="232" width="3" height="104" fill="#2f5fd0"/>
+  <text x="58" y="272" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#2f5fd0">220,000</text>
+  <text x="58" y="298" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5" fill="#242830">NVIDIA GB300 NVL72 GPU</text>
+  <text x="58" y="318" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">每 72 卡机柜调度操作与批次</text>
+
+  <rect x="332" y="232" width="268" height="104" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="332" y="232" width="3" height="104" fill="#2f5fd0"/>
+  <text x="350" y="272" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="28" font-weight="700" fill="#2f5fd0">11 天</text>
+  <text x="350" y="298" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12.5" fill="#242830">完成训练所用时长</text>
+  <text x="350" y="318" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">机柜中位功率达额定 136 kW 的 86%</text>
+
+  <line x1="40" y1="354" x2="600" y2="354" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="370" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11.5" fill="#4b5563">首个使用新 C++ 训练栈的模型；并行策略与计算、通信 kernel 均为内部构建</text>
+</svg>

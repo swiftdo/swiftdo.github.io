@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" width="640" height="452" role="img" aria-labelledby="t d">
+  <title id="t">Grok 5 与 Claude Opus 5.6 的官方规格对照</title>
+  <desc id="d">按双方官方文档与公告整理的对照：Grok 5 Beta 于 2026-12-31 发布，576k 上下文、输入 2 美元输出 6 美元、披露 1.8 万亿参数与 100 万亿训练 token、模型卡待发布；Claude Opus 5.6 于 2026-12-21 发布，1M 上下文、输入 4 美元输出 20 美元、未披露参数与架构、系统卡判定跨 CB-2 阈值并推迟全面发布。</desc>
+  <defs>
+    <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M4 0H0V4" fill="none" stroke="#ecebe6" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="452" fill="#f7f7f5"/>
+  <rect width="640" height="452" fill="url(#g)"/>
+  <rect x="24" y="24" width="592" height="404" fill="#f7f7f5" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="56" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="17" font-weight="600" fill="#242830">Grok 5 与 Claude Opus 5.6 的官方规格对照</text>
+  <text x="40" y="78" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">各栏数字取自双方官方公告与开发者文档，标价为每百万 tokens</text>
+  <line x1="40" y1="94" x2="600" y2="94" stroke="#e3e2dd" stroke-width="1"/>
+
+  <rect x="40" y="110" width="268" height="290" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="40" y="110" width="3" height="290" fill="#2f5fd0"/>
+  <text x="58" y="138" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#2f5fd0">Grok 5 Beta</text>
+  <text x="58" y="164" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">发布状态</text>
+  <text x="58" y="181" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">2026-12-31，受邀 Beta</text>
+  <line x1="58" y1="194" x2="290" y2="194" stroke="#ecebe6" stroke-width="1"/>
+  <text x="58" y="212" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">上下文与输出</text>
+  <text x="58" y="229" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">576k，默认输出 128k</text>
+  <line x1="58" y1="242" x2="290" y2="242" stroke="#ecebe6" stroke-width="1"/>
+  <text x="58" y="260" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">标价 / Beta 五折</text>
+  <text x="58" y="277" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">输入 $2 / $1，输出 $6 / $3</text>
+  <line x1="58" y1="290" x2="290" y2="290" stroke="#ecebe6" stroke-width="1"/>
+  <text x="58" y="308" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">参数与训练披露</text>
+  <text x="58" y="325" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">1.8T 循环 Transformer</text>
+  <text x="58" y="342" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">100T token，22 万卡 11 天</text>
+  <line x1="58" y1="355" x2="290" y2="355" stroke="#ecebe6" stroke-width="1"/>
+  <text x="58" y="373" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">安全文档</text>
+  <text x="58" y="390" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">完整模型卡尚未发布</text>
+
+  <rect x="332" y="110" width="268" height="290" fill="#fbfbfa" stroke="#e3e2dd" stroke-width="1"/>
+  <rect x="332" y="110" width="3" height="290" fill="#242830"/>
+  <text x="350" y="138" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="14" font-weight="700" fill="#242830">Claude Opus 5.6</text>
+  <text x="350" y="164" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">发布状态</text>
+  <text x="350" y="181" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">2026-12-21，正式可用</text>
+  <line x1="350" y1="194" x2="582" y2="194" stroke="#ecebe6" stroke-width="1"/>
+  <text x="350" y="212" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">上下文与输出</text>
+  <text x="350" y="229" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">1M，最大输出 128k</text>
+  <line x1="350" y1="242" x2="582" y2="242" stroke="#ecebe6" stroke-width="1"/>
+  <text x="350" y="260" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">标价与缓存读取</text>
+  <text x="350" y="277" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">输入 $4 / 输出 $20 / 缓存 $0.20</text>
+  <line x1="350" y1="290" x2="582" y2="290" stroke="#ecebe6" stroke-width="1"/>
+  <text x="350" y="308" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">参数与训练披露</text>
+  <text x="350" y="325" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">参数量、架构未披露</text>
+  <text x="350" y="342" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">自适应思考常开</text>
+  <line x1="350" y1="355" x2="582" y2="355" stroke="#ecebe6" stroke-width="1"/>
+  <text x="350" y="373" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#6b7280">安全文档</text>
+  <text x="350" y="390" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="12" fill="#242830">系统卡判定跨 CB-2 阈值</text>
+
+  <line x1="40" y1="408" x2="600" y2="408" stroke="#e3e2dd" stroke-width="1"/>
+  <text x="40" y="423" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif" font-size="11" fill="#4b5563">两者均为文本与图像输入、文本输出；Opus 5.6 价格不含 1.1 倍美国境内推理</text>
+</svg>
