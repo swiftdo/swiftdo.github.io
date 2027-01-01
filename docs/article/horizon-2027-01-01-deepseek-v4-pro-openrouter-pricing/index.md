@@ -75,8 +75,8 @@ DeepSeek 官方页写明 OpenAI 格式基础地址为 `https://api.deepseek.com`
 U=https://openrouter.ai/api/v1
 H=deepseek-v4-pro-20260423
 curl -s $U/models -o models.json
-curl -s \
-  $U/models/deepseek/$H/endpoints \
+P=$U/models/deepseek/$H
+curl -s "${P}/endpoints" \
   -o endpoints.json
 ```
 
