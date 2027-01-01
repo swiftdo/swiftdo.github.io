@@ -54,9 +54,9 @@ brew install --cask motty
 ```
 
 ```powershell
-# 后两行命令等价于官方 README
+# 后两行等价于官方 README
 scoop bucket add t8y2 \
-  https://github.com/t8y2/scoop-bucket
+https://github.com/t8y2/scoop-bucket
 scoop install t8y2/motty
 ```
 
