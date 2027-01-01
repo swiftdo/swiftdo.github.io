@@ -54,9 +54,8 @@ brew install --cask motty
 ```
 
 ```powershell
-# 地址存入变量 $b，等价于官方命令
-$b = "https://github.com/t8y2/scoop-bucket"
-scoop bucket add t8y2 $b
+scoop bucket add t8y2 \
+https://github.com/t8y2/scoop-bucket
 scoop install t8y2/motty
 ```
 
@@ -74,7 +73,8 @@ docker run -d --name motty \
 
 ```sh
 git clone https://github.com/t8y2/motty
-git clone https://github.com/vivaui/viva
+git clone \
+https://github.com/vivaui/viva
 cd motty
 go run ./cmd/motty
 ```
