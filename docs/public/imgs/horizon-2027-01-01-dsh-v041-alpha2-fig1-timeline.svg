@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="318" viewBox="0 0 640 318" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>DeepSeek Harness 0.4.1 两个预发布版的发布时间，以及 npm 上三个版本标签指向的版本</title>
+  <desc>按 GitHub Releases Atom 的 UTC 时间换算为北京时间：0.4.1-alpha.1 发布于 2026-12-29 23:04，0.4.1-alpha.2 发布于 2027-01-01 18:01；npm 在 18:23 收录 alpha.2。发布说明标注 alpha.2 为 Pre-release；npm 的 latest 与 next 标签都指向 0.4.0-rc.2，alpha 标签指向 0.4.1-alpha.2。</desc>
+  <rect x="0.5" y="0.5" width="639" height="317" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">两个预发布版的发布时刻与 npm 标签</text>
+  <text x="24" y="54" font-size="11.5" fill="#6b6f76">时间取 GitHub Releases Atom，北京时间；标签为 1 月 1 日 20:05（UTC+8）读取的 npm 注册表</text>
+
+  <!-- timeline -->
+  <line x1="30" y1="96" x2="610" y2="96" stroke="#c9c8c2" stroke-width="1"/>
+  <circle cx="130" cy="96" r="4.5" fill="#2f5fd0"/>
+  <circle cx="390" cy="96" r="4.5" fill="#2f5fd0"/>
+  <circle cx="520" cy="96" r="4.5" fill="#8fb0ec"/>
+
+  <text x="130" y="128" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">0.4.1-alpha.1</text>
+  <text x="130" y="146" font-size="11.5" fill="#4a4f57" text-anchor="middle">12-29 23:04 发布</text>
+  <text x="130" y="80" font-size="11.5" fill="#6b6f76" text-anchor="middle">Pre-release</text>
+  <text x="130" y="163" font-size="11.5" fill="#6b6f76" text-anchor="middle">npm 23:36 收录</text>
+
+  <text x="390" y="80" font-size="11.5" fill="#6b6f76" text-anchor="middle">Pre-release</text>
+  <text x="390" y="128" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="middle">0.4.1-alpha.2</text>
+  <text x="390" y="146" font-size="11.5" fill="#4a4f57" text-anchor="middle">01-01 18:01 发布</text>
+
+  <text x="520" y="163" font-size="11.5" fill="#6b6f76" text-anchor="middle">18:23 npm 收录</text>
+  
+  <line x1="24" y1="186" x2="616" y2="186" stroke="#e3e2dd"/>
+
+  <!-- npm tags -->
+  <text x="24" y="212" font-size="12" font-weight="600" fill="#1f2328">npm 上的版本标签</text>
+  <g font-size="12" fill="#1f2328">
+    <text x="24" y="242" fill="#4a4f57">latest</text>
+    <rect x="110" y="229" width="200" height="20" rx="3" fill="#f7f7f5" stroke="#c9c8c2"/>
+    <text x="122" y="243">0.4.0-rc.2</text>
+
+    <text x="330" y="242" fill="#4a4f57">next</text>
+    <rect x="382" y="229" width="200" height="20" rx="3" fill="#f7f7f5" stroke="#c9c8c2"/>
+    <text x="394" y="243">0.4.0-rc.2</text>
+
+    <text x="24" y="272" fill="#4a4f57">alpha</text>
+    <rect x="110" y="259" width="200" height="20" rx="3" fill="#2f5fd0"/>
+    <text x="122" y="273" fill="#ffffff">0.4.1-alpha.2</text>
+    <text x="326" y="273" font-size="11.5" fill="#6b6f76">最新预发布版挂在 alpha 标签下</text>
+  </g>
+
+  <text x="24" y="302" font-size="11" fill="#6b6f76">数据来源：deepseek-ai/deepseek-harness 的 Releases Atom 与 npm 注册表</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="308" viewBox="0 0 640 308" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>DeepSeek Harness 网页搜索提供方与图片搜索支持的对照</title>
+  <desc>据 DeepSeek Harness 0.4.1-alpha.1 升级指南与 Search API 文档：未配置 web.searchProvider 时，DeepSeek Search API 在所有模型路由上执行文本搜索与图片搜索，按每千次成功请求 5 元计费；选用 DeepSeek 服务端搜索时，图片搜索返回 WEB_IMAGE_SEARCH_UNSUPPORTED，文本搜索随模型 Token 计费。搜索提供方未实现图片搜索时不会改用其他提供方。</desc>
+  <rect x="0.5" y="0.5" width="639" height="307" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">网页搜索提供方与图片搜索支持</text>
+  <text x="24" y="54" font-size="11.5" fill="#6b6f76">据 0.4.1-alpha.1 升级指南与 DeepSeek API 文档：默认用 Search API，图片搜索不开在服务端搜索上</text>
+
+  <text x="24" y="88" font-size="11.5" font-weight="600" fill="#6b6f76">提供方</text>
+  <text x="220" y="88" font-size="11.5" font-weight="600" fill="#6b6f76">出现场景</text>
+  <text x="348" y="88" font-size="11.5" font-weight="600" fill="#6b6f76">文本搜索</text>
+  <text x="418" y="88" font-size="11.5" font-weight="600" fill="#6b6f76">图片搜索</text>
+  <text x="492" y="88" font-size="11.5" font-weight="600" fill="#6b6f76">计费口径</text>
+  <line x1="24" y1="98" x2="616" y2="98" stroke="#c9c8c2"/>
+
+  <g font-size="12" fill="#1f2328">
+    <text x="24" y="128" font-weight="600" fill="#2f5fd0">DeepSeek Search API</text>
+    <text x="220" y="128" fill="#4a4f57">默认自动选择</text>
+    <text x="348" y="128">支持</text>
+    <text x="418" y="128" font-weight="600" fill="#2f5fd0">支持</text>
+    <text x="492" y="128" fill="#4a4f57">千次成功请求 5 元</text>
+  </g>
+  <text x="24" y="150" font-size="11.5" fill="#4a4f57">未配置搜索提供方时，所有模型路由都用它；以文搜图、以图搜图共用每秒 100 次额度</text>
+  <line x1="24" y1="166" x2="616" y2="166" stroke="#e3e2dd"/>
+
+  <g font-size="12" fill="#1f2328">
+    <text x="24" y="192">deepseek-official</text>
+    <text x="220" y="192" fill="#4a4f57">手动选「DeepSeek</text>
+    <text x="220" y="208" fill="#4a4f57">服务端搜索」</text>
+    <text x="348" y="192">支持</text>
+    <text x="418" y="192" fill="#b23a3a">不支持</text>
+    <text x="492" y="192" fill="#4a4f57">计入模型 Token</text>
+  </g>
+  <text x="24" y="232" font-size="11.5" fill="#4a4f57">图片搜索报错 WEB_IMAGE_SEARCH_UNSUPPORTED，不会改用其他提供方</text>
+
+    <text x="24" y="290" font-size="11" fill="#6b6f76">数据来源：DeepSeek Harness 仓库升级指南、dsh-web 包 README 与 DeepSeek API 文档「网页搜索」</text>
+</svg>
