@@ -54,11 +54,12 @@ brew install --cask motty
 ```
 
 ```powershell
-scoop bucket add t8y2 https://github.com/t8y2/scoop-bucket
+scoop bucket add t8y2 \
+https://github.com/t8y2/scoop-bucket
 scoop install t8y2/motty
 ```
 
-浏览器版以 Docker 镜像 `t8y2/motty-web` 或 `ghcr.io/t8y2/motty` 发布，提供 amd64 与 arm64 两种架构。README 与官方 Docker 文档都给出一段 `docker run` 命令：映射 8090 端口，用 `MOTTY_PASSWORD` 设置登录密码，数据放在 `/data` 卷里。文档注明，Compose 列表写法里 `MOTTY_PASSWORD` 值的引号会被当作密码的一部分，要用映射写法。
+浏览器版以 Docker 镜像 `t8y2/motty-web` 或 `ghcr.io/t8y2/motty` 发布，提供 amd64 与 arm64 两种架构。README 与官方 Docker 文档都给出下面的 `docker run` 命令：映射 8090 端口，用 `MOTTY_PASSWORD` 设置登录密码，数据放在 `/data` 卷里。文档注明，Compose 列表写法里这个密码值的引号会被当作密码的一部分，要用映射写法。
 
 ```sh
 docker run -d --name motty \
@@ -68,11 +69,12 @@ docker run -d --name motty \
   t8y2/motty-web:latest
 ```
 
-从源码构建需要 Go 1.26 或更新版本，并把 Viva 框架检出到仓库旁边的 `../viva` 目录。README 写明的构建环境为带 Metal 与 Xcode 命令行工具的 macOS、Windows 10/11，或带 X11 或 Wayland（GTK 3）的 Linux。
+从源码构建需要 Go 1.26 或更新版本，并把 Viva 框架检出到仓库旁边的 `../viva` 目录；下面的克隆命令用反斜杠折成两行。README 写明的构建环境为带 Metal 与 Xcode 命令行工具的 macOS、Windows 10/11，或带 X11 或 Wayland（GTK 3）的 Linux。
 
 ```sh
 git clone https://github.com/t8y2/motty
-git clone https://github.com/vivaui/viva
+git clone \
+https://github.com/vivaui/viva
 cd motty
 go run ./cmd/motty
 ```
