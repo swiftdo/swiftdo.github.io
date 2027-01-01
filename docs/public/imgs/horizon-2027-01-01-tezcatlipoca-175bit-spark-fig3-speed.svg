@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="482" viewBox="0 0 640 482" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>单流与四流速度、长提示读取耗时、模型文件与内存占用</title>
+  <desc>模型卡与 writeup 给出的速度：循环版单流约 35 tok/s，四流合计约 57 tok/s。writeup 对比读 4.6 万 token 提示：单遍约 68 秒，循环版约 91 秒，并称循环约花 5% 的速度。模型文件：权重包 122 GB，Engram 表 190 GB，冷专家存储约 28 GB。内存：服务占 121 GB 中的约 110 GB。</desc>
+  <rect x="0.5" y="0.5" width="639" height="481" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-size="16" fill="#1f2328" font-weight="600">速度与内存：官方自测的数字分布</text>
+<text x="24" y="60" font-size="13.5" fill="#6b6f76">上半为 writeup 与模型卡记录的速度，下半为模型文件体积</text>
+<text x="24" y="106" font-size="13.5" fill="#1f2328" font-weight="600">单流生成速度（tok/s）</text>
+<text x="226" y="137" font-size="13.5" fill="#4a4f57" text-anchor="end">单遍（writeup）</text>
+<rect x="236" y="122" width="272.0" height="20" rx="3" fill="#c9c8c2"/>
+<text x="518.0" y="137" font-size="13.5" fill="#1f2328">约 40</text>
+<text x="226" y="171" font-size="13.5" fill="#4a4f57" font-weight="600" text-anchor="end">循环版（模型卡）</text>
+<rect x="236" y="156" width="238.0" height="20" rx="3" fill="#2f5fd0"/>
+<text x="484.0" y="171" font-size="13.5" fill="#2f5fd0" font-weight="600">约 35</text>
+<text x="24" y="222" font-size="13.5" fill="#1f2328" font-weight="600">读 4.6 万 token 长提示（秒）</text>
+<rect x="236" y="238" width="187.0" height="20" rx="3" fill="#c9c8c2"/>
+<text x="433.0" y="253" font-size="13.5" fill="#1f2328">单遍约 68 秒</text>
+<rect x="236" y="272" width="250.2" height="20" rx="3" fill="#2f5fd0"/>
+<text x="496.2" y="287" font-size="13.5" fill="#2f5fd0" font-weight="600">循环版约 91 秒</text>
+<text x="24" y="320" font-size="13" fill="#4a4f57">模型卡：四流合计约 57 tok/s；启动 18 到 24 分钟</text>
+<text x="24" y="342" font-size="13" fill="#4a4f57">启动后头 30 到 60 分钟，长提示最多慢 20%</text>
+<line x1="24" y1="362" x2="616" y2="362" stroke="#e3e2dd"/>
+<text x="24" y="390" font-size="13" fill="#1f2328" font-weight="600">模型文件：权重包 122 GB，Engram 表 190 GB，冷专家存储 28 GB</text>
+<rect x="24.0" y="402" width="178.1" height="20" rx="2" fill="#2f5fd0"/>
+<text x="113.1" y="417" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">权重 122</text>
+<rect x="204.1" y="402" width="277.4" height="20" rx="2" fill="#5577b8"/>
+<text x="342.8" y="417" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Engram 表 190</text>
+<rect x="483.5" y="402" width="40.9" height="20" rx="2" fill="#c48f7a"/>
+<text x="24" y="452" font-size="12.5" fill="#6b6f76">第三段色块为冷专家存储（28 GB）；Engram 表不载入内存，运行时从磁盘按行读取。</text>
+<text x="24" y="470" font-size="12.5" fill="#6b6f76">服务运行时占用 121 GB 统一内存中的约 110 GB。</text>
+</svg>

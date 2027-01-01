@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="404" viewBox="0 0 640 404" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>三套测试共 92 题在四个配置下的解出题数与输出 token</title>
+  <desc>Zerval 在 92 道题上比较四个配置：全精度解出 78 题，纯量化 74 题，循环加 A1 适配器 72 题，循环加 F1 适配器 76 题；括号内为输出 token 数，单位 K。F1 数字出自 writeup，其余三列两处一致。</desc>
+  <rect x="0.5" y="0.5" width="639" height="403" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-size="16" fill="#1f2328" font-weight="600">92 道题解出多少：四个配置的对照</text>
+<text x="24" y="60" font-size="13.5" fill="#6b6f76">条形长度是解出的题数，行尾是输出的 token 数（单位 K）</text>
+<line x1="190" y1="84" x2="190" y2="276" stroke="#e3e2dd"/>
+<text x="178" y="122" font-size="13.5" fill="#1f2328" text-anchor="end">全精度</text>
+<rect x="190" y="108" width="273.0" height="20" rx="3" fill="#c9c8c2"/>
+<text x="473.0" y="123" font-size="13.5" fill="#1f2328">78 / 92</text>
+<text x="616" y="123" font-size="13.5" fill="#6b6f76" text-anchor="end">863K</text>
+<text x="178" y="166" font-size="13.5" fill="#1f2328" text-anchor="end">纯量化</text>
+<rect x="190" y="152" width="259.0" height="20" rx="3" fill="#b9cdea"/>
+<text x="459.0" y="167" font-size="13.5" fill="#1f2328">74 / 92</text>
+<text x="616" y="167" font-size="13.5" fill="#6b6f76" text-anchor="end">968K</text>
+<text x="178" y="210" font-size="13.5" fill="#1f2328" text-anchor="end">循环 + A1</text>
+<rect x="190" y="196" width="252.0" height="20" rx="3" fill="#b9cdea"/>
+<text x="452.0" y="211" font-size="13.5" fill="#1f2328">72 / 92</text>
+<text x="616" y="211" font-size="13.5" fill="#6b6f76" text-anchor="end">856K</text>
+<text x="178" y="254" font-size="13.5" fill="#1f2328" font-weight="600" text-anchor="end">循环 + F1</text>
+<rect x="190" y="240" width="266.0" height="20" rx="3" fill="#2f5fd0"/>
+<text x="466.0" y="255" font-size="13.5" fill="#2f5fd0" font-weight="600">76 / 92</text>
+<text x="616" y="255" font-size="13.5" fill="#6b6f76" text-anchor="end">845K</text>
+<text x="616" y="76" font-size="12" fill="#6b6f76" text-anchor="end">输出 token</text>
+<line x1="24" y1="296" x2="616" y2="296" stroke="#e3e2dd"/>
+<text x="24" y="324" font-size="13.5" fill="#4a4f57">与全精度比：纯量化少 4 题；循环 + F1 少 2 题，输出 token 少 2%</text>
+<text x="24" y="352" font-size="13.5" fill="#2f5fd0" font-weight="600">0.2 版 X2 适配器已训练完成，用它的这轮评测官方写明未跑完；</text>
+<text x="24" y="373" font-size="13.5" fill="#2f5fd0" font-weight="600">循环两列用的是 0.1 版的 F1 与 A1。</text>
+<text x="24" y="396" font-size="12" fill="#6b6f76">模型卡：同一配置反复跑总数浮动 2 到 3 题；全部为 Zerval 自测。</text>
+</svg>

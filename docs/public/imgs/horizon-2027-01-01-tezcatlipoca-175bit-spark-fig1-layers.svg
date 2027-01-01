@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="462" viewBox="0 0 640 462" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>Tez 的两版循环适配器在 40 层里各覆盖哪几层</title>
+  <desc>模型 config.json 的层号为 0 至 39。循环核心在第 24 层与第 36 层，第二遍从这里重跑上半部分直到第 39 层。0.1 版 F1 适配器只覆盖第 24 至 39 层；0.2 版 X2 适配器的 LoRA 分三组：low 第 14 至 23 层，core 第 24 至 35 层，coda 第 36 至 39 层。</desc>
+  <rect x="0.5" y="0.5" width="639" height="461" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-size="16" fill="#1f2328" font-weight="600">各层适配器覆盖了哪一段，第二遍跑哪一段</text>
+<text x="24" y="60" font-size="13.5" fill="#6b6f76">层号 0 至 39。方块颜色标出循环适配器 LoRA 的覆盖范围</text>
+<text x="118.3" y="92" font-size="12.5" fill="#6b6f76" text-anchor="middle">0</text>
+<text x="244.3" y="92" font-size="12.5" fill="#6b6f76" text-anchor="middle">10</text>
+<text x="370.3" y="92" font-size="12.5" fill="#6b6f76" text-anchor="middle">20</text>
+<text x="496.3" y="92" font-size="12.5" fill="#6b6f76" text-anchor="middle">30</text>
+<text x="609.7" y="92" font-size="12.5" fill="#6b6f76" text-anchor="middle">39</text>
+<text x="24" y="133" font-size="13.5" fill="#4a4f57">基线权重</text>
+<rect x="112" y="118" width="504" height="20" rx="3" fill="#c9c8c2"/>
+<text x="112" y="154" font-size="12.5" fill="#4a4f57">第 0 至 39 层全部为 EXL3 量化权重</text>
+<text x="24" y="183" font-size="13.5" fill="#4a4f57">0.1 版 F1</text>
+<rect x="415.20" y="168" width="200.00" height="20" rx="3" fill="#2f5fd0"/>
+<text x="616" y="160" font-size="13.5" fill="#2f5fd0" font-weight="600" text-anchor="end">第 24 至 39 层：core 与 coda 两组</text>
+<text x="24" y="251" font-size="13.5" fill="#1f2328" font-weight="600">0.2 版 X2</text>
+<rect x="289.20" y="236" width="124.40" height="20" rx="3" fill="#8fb0ec"/>
+<rect x="415.20" y="236" width="149.60" height="20" rx="3" fill="#2f5fd0"/>
+<rect x="566.40" y="236" width="48.80" height="20" rx="3" fill="#2f5fd0"/>
+<text x="289.2" y="208" font-size="13.5" fill="#5577b8" font-weight="600" text-anchor="start">low：第 14 至 23 层</text>
+<text x="616" y="208" font-size="13.5" fill="#2f5fd0" font-weight="600" text-anchor="end">core：第 24 至 35 层</text>
+<text x="616" y="272" font-size="13.5" fill="#2f5fd0" font-weight="600" text-anchor="end">coda：第 36 至 39 层</text>
+<text x="24" y="344" font-size="13.5" fill="#1f2328" font-weight="600">两遍的分界</text>
+<rect x="112" y="322" width="504" height="34" rx="4" fill="#ecebf0"/>
+<rect x="414.4" y="322" width="201.6" height="34" rx="4" fill="#fbe7e3" stroke="#e3b3a8"/>
+<text x="263.2" y="344" font-size="13.5" fill="#4a4f57" text-anchor="middle">第一遍：第 0 至 39 层各一次</text>
+<text x="515.2" y="344" font-size="13.5" fill="#8a3b2c" font-weight="600" text-anchor="middle">第二遍：第 24 至 39 层</text>
+<line x1="414.4" y1="356" x2="414.4" y2="364" stroke="#8a3b2c"/>
+<text x="24" y="380" font-size="12.5" fill="#8a3b2c">循环核心在第 24、36 层，第二遍从第 24 层起重跑上半部分</text>
+<rect x="24" y="404" width="11" height="11" rx="2.5" fill="#c9c8c2"/>
+<text x="40" y="414" font-size="12.5" fill="#4a4f57">基线 EXL3 权重</text>
+<rect x="147.5" y="404" width="11" height="11" rx="2.5" fill="#8fb0ec"/>
+<text x="163.5" y="414" font-size="12.5" fill="#4a4f57">X2 的 low 组：第 14 至 23 层</text>
+<rect x="368.5" y="404" width="11" height="11" rx="2.5" fill="#2f5fd0"/>
+<text x="384.5" y="414" font-size="12.5" fill="#4a4f57">X2 的 core、coda 组：第 24 至 39 层</text>
+<text x="24" y="444" font-size="12" fill="#6b6f76">层号取自模型 config.json；覆盖层取自 loop-adapter 下各 loop.json</text>
+</svg>
