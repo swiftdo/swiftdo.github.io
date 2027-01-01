@@ -39,7 +39,8 @@ llmfit fit --perfect -n 5
 装得下的里面谁排前面，由用途权重决定。llmfit 把质量、速度、适配度、上下文四项加权：Chat 给速度 0.35，Reasoning 给质量 0.55。表里的 `◆` 是最佳权衡模型，没有别的模型能同时在质量、速度和内存三项上压过它，拿不定主意先从这个标记里挑。按 `s` 还能切到 `Qual+`、`Speed+`、`Room+`，分别偏质量、偏速度、给别的程序留内存。
 
 ```sh
-llmfit recommend --json --use-case coding --limit 3
+llmfit recommend --json \
+  --use-case coding --limit 3
 llmfit search "qwen3 8b"
 llmfit info Qwen/Qwen3-32B
 ```
@@ -66,14 +67,17 @@ llmfit bench --share
 TUI 里选中模型按 `p`，或用命令行 `llmfit plan`，计算方向就反过来了。输入上下文长度、量化格式和目标速度，它给出最低与推荐的显存、内存、CPU 核数，还列出可行路径和升级差值。比如想让 4B 模型在 8192 上下文下跑到 25 tok/s，命令一跑就知道现有机器差多少，是加内存能解决，还是得换显卡；买新卡、配迷你主机之前先用它倒推一遍，比照着模型卡上的参数猜靠谱。
 
 ```sh
-llmfit plan "Qwen/Qwen3-4B-MLX-4bit" \
-  --context 8192 --target-tps 25 --json
+llmfit plan \
+  "Qwen/Qwen3-4B-MLX-4bit" \
+  --context 8192 --target-tps 25 \
+  --json
 ```
 
 同一个思路还能反过来用：换卡前先看目标配置能跑什么。用 `--memory`、`--ram`、`--cpu-cores` 覆盖探测值，整张表按目标硬件重算，不必等机器到手再装一遍。虚拟机、显卡直通或 `nvidia-smi` 失灵导致探测认错时，也靠这组参数纠正。TUI 里按 `S` 做同样的事，顶部出现 `SIM` 徽标，按 `Ctrl-R` 恢复真实硬件。
 
 ```sh
-llmfit --memory=24G --ram=64G --cpu-cores=8 fit
+llmfit --memory=24G --ram=64G \
+  --cpu-cores=8 fit
 llmfit --memory=24G --cli
 ```
 
@@ -84,14 +88,17 @@ Apple Silicon 这类统一内存机器上，`--ram` 会连带更新显存；只�
 下之前算一笔硬盘账：`llmfit storage --keep 3` 按想保留的模型数估算 SSD 容量，`--selection largest` 看最占地方的组合，`--os-reserve`、`--scratch`、`--headroom` 留出系统和临时空间。
 
 ```sh
-llmfit storage --keep 3 --selection largest --json
+llmfit storage --keep 3 \
+  --selection largest --json
 ```
 
 `llmfit recommend --json` 可以直接喂给脚本或 Agent。`llmfit serve` 起一个 REST API 和 Web 控制台，`/api/v1/system` 返回节点硬件，`/api/v1/models/top` 返回这台机器上最合适的几个可运行模型；官方也提供多架构 Docker 镜像 `ghcr.io/alexsjones/llmfit`。
 
 ```sh
-llmfit serve --host 0.0.0.0 --port 8787
-curl -G http://localhost:8787/api/v1/models/top \
+llmfit serve --host 0.0.0.0 \
+  --port 8787
+curl -G \
+  localhost:8787/api/v1/models/top \
   -d limit=5 -d min_fit=good
 ```
 
@@ -140,13 +147,12 @@ LM Studio、Jan、Ollama 也会给粗粒度的 fit 提示，但它们才真正�
 Homebrew、WinGet、Scoop、MacPorts、uv 和预编译二进制都有，选一条：
 
 ```sh
-brew install AlexsJones/llmfit/llmfit
-curl -fsSL https://llmfit.axjns.dev/install.sh | \
-  sh -s -- --local
+brew install \
+  AlexsJones/llmfit/llmfit
 uvx llmfit
 ```
 
-第一行是 macOS 与 Linux 的预编译包，接着两行免 sudo 装到 `~/.local/bin`，最后一行不安装直接跑一次。先跑 `llmfit doctor` 确认硬件没认错，再进 TUI 挑模型、用 `info` 核对、下载后 `bench` 验一次真实速度，省得白下二十多 GB。
+第一行是 macOS 与 Linux 的预编译包，第二行不安装直接跑一次；WinGet、Scoop、MacPorts 和免 sudo 安装脚本见官方 README。先跑 `llmfit doctor` 确认硬件没认错，再进 TUI 挑模型、用 `info` 核对、下载后 `bench` 验一次真实速度，省得白下二十多 GB。
 
 ## 参考
 
