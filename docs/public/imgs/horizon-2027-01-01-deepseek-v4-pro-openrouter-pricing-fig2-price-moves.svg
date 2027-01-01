@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="474" viewBox="0 0 640 474" role="img" aria-labelledby="t d">
+<title id="t">deepseek/deepseek-v4-pro 汇总价的三个数字变动</title>
+<desc id="d">输入价 0.90 到 1.30 美元，输出价 1.70 到 2.60 美元，缓存读价 0.10 到 0.15 美元，均按每百万 token 计。</desc>
+<rect x="0.5" y="0.5" width="639" height="473" rx="10" fill="#f7f7f5" stroke="#e3e2dd"/>
+<text x="24" y="34" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="17" font-weight="600" fill="#1f2328" text-anchor="start">V4 Pro 汇总价的三个数字：旧值与新值</text>
+<text x="24" y="54" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">旧值取 12 月 31 日 01:03 快照，新值取 1 月 1 日 01:04 快照</text>
+<rect x="24" y="80" width="592" height="100" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="106" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328" text-anchor="start">输入（每百万 token）</text>
+<text x="598" y="106" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#2f5fd0" text-anchor="end">0.90 → 1.30</text>
+<text x="86" y="137" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">12-31</text>
+<text x="86" y="165" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">01-01</text>
+<rect x="92" y="127" width="156.5" height="13" rx="3" fill="#c9d6f3"/>
+<rect x="92" y="155" width="226.0" height="13" rx="3" fill="#2f5fd0"/>
+<text x="598" y="138" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#5f6368" text-anchor="end">$0.90</text>
+<text x="598" y="166" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="end">$1.30</text>
+<rect x="24" y="194" width="592" height="100" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="220" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328" text-anchor="start">输出（每百万 token）</text>
+<text x="598" y="220" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#2f5fd0" text-anchor="end">1.70 → 2.60</text>
+<text x="86" y="251" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">12-31</text>
+<text x="86" y="279" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">01-01</text>
+<rect x="92" y="241" width="295.5" height="13" rx="3" fill="#c9d6f3"/>
+<rect x="92" y="269" width="452.0" height="13" rx="3" fill="#2f5fd0"/>
+<text x="598" y="252" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#5f6368" text-anchor="end">$1.70</text>
+<text x="598" y="280" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="end">$2.60</text>
+<rect x="24" y="308" width="592" height="100" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+<text x="42" y="334" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328" text-anchor="start">缓存读（默认端点 SiliconFlow）</text>
+<text x="598" y="334" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="13.5" font-weight="600" fill="#2f5fd0" text-anchor="end">0.10 → 0.15</text>
+<text x="86" y="365" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">12-31</text>
+<text x="86" y="393" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="end">01-01</text>
+<rect x="92" y="355" width="17.4" height="13" rx="3" fill="#c9d6f3"/>
+<rect x="92" y="383" width="26.1" height="13" rx="3" fill="#2f5fd0"/>
+<text x="598" y="366" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#5f6368" text-anchor="end">$0.10</text>
+<text x="598" y="394" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="600" fill="#2f5fd0" text-anchor="end">$0.15</text>
+<text x="24" y="438" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">单位：美元 / 百万 token。快照来自 VerityLab；旧值 12 月 31 日 01:03，新值 1 月 1 日 01:04。</text>
+<text x="24" y="457" font-family="PingFang SC, Noto Sans CJK SC, Hiragino Sans GB, sans-serif" font-size="12" font-weight="400" fill="#5f6368" text-anchor="start">1 月 1 日 08:46 的 OpenRouter 接口读数与图中新值一致。</text>
+</svg>
