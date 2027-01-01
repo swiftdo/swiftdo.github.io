@@ -24,7 +24,9 @@ DeepSeek Harness 是 DeepSeek 的开源智能体框架，命令行工具叫 `dsh
 
 问题修复共四项：MCP 服务器使用说明超过长度上限时导致连接失败；Windows 中文输入法替换选区时误删选区后的文字；归档仍有后台任务的会话时确认弹窗布局错乱；Windows 上 Computer Use 激活最小化窗口或其他虚拟桌面的窗口时容易失败。
 
-其他变更方面，代码同步了 Cordis 上游的多项调整，新增 `fiber.setInject()`、`fiber.settle()`、`fiber.snapshot` 与 `Fiber.then`，`Fiber.await()` 改为按原始抛出值拒绝，`ctx.get()` 去掉 `strict` 参数，发布说明提示按升级指南适配。
+其他变更方面，代码同步了 Cordis 上游的多项调整。新增的有 `fiber.setInject()`，以及 `fiber.settle()`、`fiber.snapshot` 与 `Fiber.then`。
+
+其中 `Fiber.await()` 改为按原始抛出值拒绝，`ctx.get()` 去掉 `strict` 参数，发布说明提示按升级指南适配。
 
 Session 新增插件校验事件 `session/before-append`，插件可在日志写入前拒绝追加。
 
@@ -62,7 +64,7 @@ npx @deepseek-ai/dsh web
 npx @deepseek-ai/dsh web --no-open
 ```
 
-从源码运行需要克隆仓库后安装依赖、先构建一次，再用 `pnpm dsh` 启动。下面的克隆命令用两个环境变量拼接仓库地址，与官方原文等价。官方说明 `pnpm run build` 准备仓库产物，`pnpm dsh web` 直接使用这些已构建产物，不会重新构建。
+从源码运行需要克隆仓库后安装依赖、先构建一次，再用 `pnpm dsh` 启动。克隆命令用两个环境变量拼接仓库地址，与官方原文等价。官方说明 `pnpm run build` 准备仓库产物，`pnpm dsh web` 直接使用这些已构建产物，不会重新构建。
 
 ```sh
 R=https://github.com/deepseek-ai
@@ -90,7 +92,7 @@ pnpm dsh web
 
 *图 4　时间取自 GitHub Releases Atom（UTC，换算为北京时间加 8 小时）；npm 标签取自注册表。alpha.2 发布页标注为 Pre-release，npm 的 latest 仍是 0.4.0-rc.2。*
 
-npm 注册表的版本标签显示，这一版挂在 `alpha` 标签下，`latest` 与 `next` 仍指向 0.4.0-rc.2，所以直接运行 `npx @deepseek-ai/dsh web` 拿到的是 0.4.0-rc.2，不是本文所述的 alpha.2。
+npm 注册表的版本标签显示，这一版挂在 `alpha` 标签下，`latest` 与 `next` 仍指向 0.4.0-rc.2。因此 `npx @deepseek-ai/dsh web` 默认拿到的是 0.4.0-rc.2；要使用 alpha.2，需在包名后加上 `@alpha` 标签。
 
 官方文档中的限制与提示如下。
 
