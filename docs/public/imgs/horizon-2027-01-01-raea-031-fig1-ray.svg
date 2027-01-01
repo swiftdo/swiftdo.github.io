@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>raea 0.3.1 光线追踪的三条改动及官方自报数据</title>
+  <desc>按 raea 0.3.1 发布说明：支持 Vulkan 硬件光追后，官方在 Windows 与 RTX 4070 上用玻璃钟测试片测得每帧 2.1 秒降到 0.07 秒；rays: true 每次 8 条光线；无云端密钥的语音识别模型下载从 660 MB 降到 40 MB，英文词错率从 5.6% 升到 9%。</desc>
+  <rect x="0.5" y="0.5" width="639" height="429" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">0.3.1 发布说明记下的三组数字</text>
+  <text x="24" y="54" font-size="11.5" fill="#6b6f76">均为官方自报：光追改 Vulkan 硬件、每条光线 8 次采样、无密钥语音识别换小模型</text>
+
+  <!-- row 1 -->
+  <line x1="24" y1="72" x2="616" y2="72" stroke="#e3e2dd"/>
+  <text x="24" y="98" font-size="12.5" font-weight="600" fill="#1f2328">测试片单帧耗时</text>
+  <text x="24" y="118" font-size="11.5" fill="#6b6f76">Windows，RTX 4070，玻璃钟场景</text>
+  <text x="300" y="96" font-size="11.5" fill="#6b6f76">0.3.1 之前</text>
+  <text x="300" y="116" font-size="11.5" fill="#6b6f76">笔记本自带光追</text>
+  <rect x="300" y="124" width="230.6" height="16" rx="2" fill="#c9c8c2"/>
+  <text x="538" y="137" font-size="12.5" fill="#1f2328">2.1 秒</text>
+  <text x="300" y="158" font-size="11.5" fill="#2f5fd0">0.3.1（Vulkan）</text>
+  <rect x="300" y="166" width="7.7" height="16" rx="2" fill="#2f5fd0"/>
+  <text x="318" y="179" font-size="12.5" font-weight="600" fill="#2f5fd0">0.07 秒</text>
+
+  <!-- row 2 -->
+  <line x1="24" y1="208" x2="616" y2="208" stroke="#e3e2dd"/>
+  <text x="24" y="238" font-size="12.5" font-weight="600" fill="#1f2328">每条光线采样次数</text>
+  <text x="24" y="258" font-size="11.5" fill="#6b6f76">rays: true 的默认值</text>
+  <text x="300" y="238" font-size="12.5" fill="#4a4f57">0.3.0</text>
+  <text x="372" y="238" font-size="12.5" font-weight="600" fill="#1f2328">16 次</text>
+  <text x="300" y="262" font-size="12.5" fill="#2f5fd0">0.3.1</text>
+  <text x="372" y="262" font-size="12.5" font-weight="600" fill="#2f5fd0">8 次</text>
+  <text x="440" y="262" font-size="11.5" fill="#6b6f76">设 rays: 32 更细</text>
+
+  <!-- row 3 -->
+  <line x1="24" y1="288" x2="616" y2="288" stroke="#e3e2dd"/>
+  <text x="24" y="318" font-size="12.5" font-weight="600" fill="#1f2328">无云端密钥时的语音识别</text>
+  <text x="24" y="338" font-size="11.5" fill="#6b6f76">英文片段，官方自测</text>
+  <text x="300" y="318" font-size="11.5" fill="#6b6f76">模型下载</text>
+  <rect x="300" y="326" width="230.6" height="14" rx="2" fill="#c9c8c2"/>
+  <text x="538" y="338" font-size="12" fill="#1f2328">660 MB</text>
+  <rect x="300" y="346" width="14" height="14" rx="2" fill="#2f5fd0"/>
+  <text x="322" y="358" font-size="12" font-weight="600" fill="#2f5fd0">40 MB 以内</text>
+
+  <text x="300" y="388" font-size="11.5" fill="#6b6f76">词错率</text>
+  <text x="372" y="388" font-size="12.5" fill="#4a4f57">5.6%</text>
+  <text x="430" y="388" font-size="12.5" font-weight="600" fill="#2f5fd0">9%</text>
+  <text x="300" y="408" font-size="11.5" fill="#6b6f76">无密钥时速度快 3 至 7 倍，配 Groq 密钥则不变</text>
+
+  <text x="24" y="420" font-size="11" fill="#6b6f76">数据来源：shinyobjectz/raea 的 raea 0.3.1 发布说明</text>
+</svg>

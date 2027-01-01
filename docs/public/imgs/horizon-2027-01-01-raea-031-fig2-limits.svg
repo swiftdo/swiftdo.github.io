@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="392" viewBox="0 0 640 392" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>raea 0.3.0 与 0.3.1 安装包体积，以及两版写明的不支持事项</title>
+  <desc>按 raea 0.3.0 与 0.3.1 的发布说明：Mac 安装包从 0.2 的 328 MB 降到 0.3.0 的 55 MB，0.3.1 因加入 Slang 编译器等文件回到 70 MB，Linux 80 MB，Windows 90 MB。限制包括无法运行 0.2 及更早的 React 项目，Linux 暂时用不到 NVIDIA 显卡，光线追踪不支持 3D 物体贴视频和自定义着色器材质。</desc>
+  <rect x="0.5" y="0.5" width="639" height="391" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="32" font-size="15" font-weight="600" fill="#1f2328">写在发布说明里的门槛与限制</text>
+  <text x="24" y="54" font-size="11.5" fill="#6b6f76">上半为官方自述的下载体积，下半为 0.3.0、0.3.1 两个版本各自明写的限制</text>
+
+  <!-- bars -->
+  <g font-size="12" fill="#1f2328">
+    <text x="24" y="86">0.2（Mac）</text>
+    <rect x="120" y="74" width="472" height="16" rx="2" fill="#c9c8c2"/>
+    <text x="600" y="86" text-anchor="end" fill="#1f2328">328 MB</text>
+
+    <text x="24" y="110">0.3.0（Mac）</text>
+    <rect x="120" y="98" width="79.1" height="16" rx="2" fill="#8fb0ec"/>
+    <text x="207" y="110" fill="#1f2328">55 MB</text>
+
+    <text x="24" y="134">0.3.1（Mac）</text>
+    <rect x="120" y="122" width="100.7" height="16" rx="2" fill="#2f5fd0"/>
+    <text x="229" y="134" font-weight="600" fill="#2f5fd0">70 MB</text>
+
+    <text x="24" y="158">0.3.1（Linux）</text>
+    <rect x="120" y="146" width="115.1" height="16" rx="2" fill="#2f5fd0"/>
+    <text x="243" y="158" font-weight="600" fill="#2f5fd0">80 MB</text>
+
+    <text x="24" y="182">0.3.1（Windows）</text>
+    <rect x="120" y="170" width="129.5" height="16" rx="2" fill="#2f5fd0"/>
+    <text x="257" y="182" font-weight="600" fill="#2f5fd0">90 MB</text>
+  </g>
+
+  <line x1="24" y1="198" x2="616" y2="198" stroke="#e3e2dd"/>
+
+  <g font-size="12" fill="#1f2328">
+    <text x="24" y="222" font-weight="600">0.2 及更早的项目</text>
+    <text x="180" y="222" fill="#4a4f57">旧项目用 React 写成，0.3 无法运行，安装器安装 0.3 时保留这些项目</text>
+
+    <text x="24" y="248" font-weight="600">Linux 上的 NVIDIA 显卡</text>
+    <text x="180" y="248" fill="#4a4f57">0.3.1 还连不到 NVIDIA 显卡，改用机器上的其他显卡，修复计划放在下一版</text>
+
+    <text x="24" y="274" font-weight="600">光线追踪暂不支持</text>
+    <text x="180" y="274" fill="#4a4f57">3D 物体上的视频素材，以及材质上的自定义着色器</text>
+
+    <text x="24" y="300" font-weight="600">桌面应用</text>
+    <text x="180" y="300" fill="#4a4f57">0.3.0 发布说明：已装应用可继续用，但不再更新</text>
+
+    <text x="24" y="326" font-weight="600">许可</text>
+    <text x="180" y="326" fill="#4a4f57">FSL-1.1-ALv2：除竞品用途外可用，每个版本两年后转为 Apache 2.0</text>
+  </g>
+
+  <text x="24" y="364" font-size="11" fill="#6b6f76">数据来源：shinyobjectz/raea 的 raea 0.3.0、raea 0.3.1 发布说明与仓库 README</text>
+</svg>
