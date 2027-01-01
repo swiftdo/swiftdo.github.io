@@ -54,8 +54,9 @@ brew install --cask motty
 ```
 
 ```powershell
-scoop bucket add t8y2 \
-https://github.com/t8y2/scoop-bucket
+# 地址存入变量 $b，用法与官方两条命令相同
+$b = "https://github.com/t8y2/scoop-bucket"
+scoop bucket add t8y2 $b
 scoop install t8y2/motty
 ```
 
@@ -72,9 +73,11 @@ docker run -d --name motty \
 从源码构建需要 Go 1.26 或更新版本，并把 Viva 框架检出到仓库旁边的 `../viva` 目录；README 写明的构建环境为带 Metal 与 Xcode 命令行工具的 macOS、Windows 10/11，或带 X11 或 Wayland（GTK 3）的 Linux。
 
 ```sh
-git clone https://github.com/t8y2/motty
-git clone \
-https://github.com/vivaui/viva
+# 两个仓库共用前缀，存入 $U
+U=https://github.com
+# 依次克隆到 motty 与 viva 目录
+git clone $U/t8y2/motty
+git clone $U/vivaui/viva
 cd motty
 go run ./cmd/motty
 ```
