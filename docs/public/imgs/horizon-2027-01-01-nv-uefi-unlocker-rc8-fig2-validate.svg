@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="424" viewBox="0 0 640 424" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>rc8 发布说明列出的验证结果与适用范围</title>
+  <desc>五项验证的数字均出自 GitHub Release v2.3.0-rc8 的「验证与构建产物」一节，单位与附注照发布说明。</desc>
+  <rect x="0.5" y="0.5" width="639" height="423" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="34" font-size="16" fill="#1f2328" font-weight="600">发布说明列出的测试结果</text>
+  <text x="24" y="60" font-size="13.5" fill="#6b6f76">主机与工具测试在发布前离线运行，不是硅上验证</text>
+  <text x="24" y="92" font-size="13" fill="#6b6f76">项目 / 结果 / 说明</text>
+  <line x1="24" y1="102" x2="616" y2="102" stroke="#e3e2dd"/>
+
+  <text x="24" y="128" font-size="13.5" fill="#1f2328">主机测试 cargo xt</text>
+  <text x="190" y="128" font-size="13.5" fill="#2f5fd0" font-weight="600">805 passed</text>
+  <text x="300" y="128" font-size="12.5" fill="#6b6f76">0 failed，1 ignored；--offline --locked</text>
+  <line x1="24" y1="140" x2="616" y2="140" stroke="#efece7"/>
+
+  <text x="24" y="166" font-size="13.5" fill="#1f2328">ssdiag</text>
+  <text x="190" y="166" font-size="13.5" fill="#2f5fd0" font-weight="600">189 passed</text>
+  <text x="300" y="166" font-size="12.5" fill="#6b6f76">启用 throttlestop 同样 189</text>
+  <line x1="24" y1="178" x2="616" y2="178" stroke="#efece7"/>
+
+  <text x="24" y="204" font-size="13.5" fill="#1f2328">falcgen</text>
+  <text x="190" y="204" font-size="13.5" fill="#2f5fd0" font-weight="600">50 passed</text>
+  <text x="300" y="204" font-size="12.5" fill="#6b6f76">34 ignored</text>
+  <line x1="24" y1="216" x2="616" y2="216" stroke="#efece7"/>
+
+  <text x="24" y="242" font-size="13.5" fill="#1f2328">Python 工具测试</text>
+  <text x="190" y="242" font-size="13.5" fill="#2f5fd0" font-weight="600">335 tests OK</text>
+  <text x="300" y="242" font-size="12.5" fill="#6b6f76">tools/tests 下 test_*.py</text>
+  <line x1="24" y1="254" x2="616" y2="254" stroke="#efece7"/>
+
+  <text x="24" y="280" font-size="13.5" fill="#1f2328">文档链接检查</text>
+  <text x="190" y="280" font-size="13.5" fill="#2f5fd0" font-weight="600">0 新坏链</text>
+  <text x="300" y="280" font-size="12.5" fill="#6b6f76">576 个 markdown，2 条已知基线</text>
+  <line x1="24" y1="292" x2="616" y2="292" stroke="#efece7"/>
+
+  <text x="24" y="318" font-size="13.5" fill="#1f2328">EFI 构建门</text>
+  <text x="190" y="318" font-size="13.5" fill="#327a4f" font-weight="600">TX exit 0</text>
+  <text x="300" y="318" font-size="12.5" fill="#6b6f76">只读 exit 2、diag exit 3 为预期</text>
+
+  <line x1="24" y1="340" x2="616" y2="340" stroke="#e3e2dd"/>
+  <text x="24" y="366" font-size="13.5" fill="#2f5fd0" font-weight="600">QEMU/OVMF 无 GPU 负控 PASS（read-only banner / enumerate）</text>
+  <text x="24" y="394" font-size="13.5" fill="#4a4f57">发布说明同时写明：GA102 42 写金标在硅上 UNPROVEN，</text>
+  <text x="24" y="412" font-size="13.5" fill="#4a4f57">Pascal 只读扫描只作采集，不当作解锁。</text>
+</svg>

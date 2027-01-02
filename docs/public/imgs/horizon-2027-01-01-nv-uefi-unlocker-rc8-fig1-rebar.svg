@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+  <title>rc8 的 ReBAR 配置键与自动档取值</title>
+  <desc>rc8 发布说明与 docs/rebar-routes.md 的配置对照：rebar_route 默认 xve_pair，auto 按家族给出候选顺序；rebar_realloc 默认不启用，auto 在只读规划无解时升级。</desc>
+  <rect x="0.5" y="0.5" width="639" height="419" rx="8" fill="#f7f7f5" stroke="#e3e2dd"/>
+  <text x="24" y="34" font-size="16" fill="#1f2328" font-weight="600">rc8 新增的 ReBAR 自动档与家族候选</text>
+  <text x="24" y="60" font-size="13.5" fill="#6b6f76">都为 INI-only 键，缺省行为不变</text>
+
+  <rect x="24" y="80" width="290" height="150" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+  <text x="40" y="106" font-size="14" fill="#1f2328" font-weight="600">rebar_route　默认 xve_pair</text>
+  <line x1="40" y1="118" x2="298" y2="118" stroke="#e3e2dd"/>
+  <text x="40" y="141" font-size="13.5" fill="#4a4f57">Turing　config → xve_pair → cya_cfg</text>
+  <text x="40" y="168" font-size="13.5" fill="#4a4f57">Ampere　xve_pair → cya_cfg</text>
+  <text x="40" y="195" font-size="13.5" fill="#4a4f57">Ada　仅 xve_pair</text>
+  <text x="40" y="220" font-size="12.5" fill="#6b6f76">旧 ecam、sec2_cfg 不进入自动选择</text>
+
+  <rect x="326" y="80" width="290" height="150" rx="6" fill="#ffffff" stroke="#e3e2dd"/>
+  <text x="342" y="106" font-size="14" fill="#1f2328" font-weight="600">rebar_realloc　默认不启用</text>
+  <line x1="342" y1="118" x2="600" y2="118" stroke="#e3e2dd"/>
+  <text x="342" y="141" font-size="13.5" fill="#4a4f57">设置为 auto 时先做只读规划</text>
+  <text x="342" y="168" font-size="13.5" fill="#4a4f57">InPlace → Move → Expand</text>
+  <text x="342" y="195" font-size="13.5" fill="#2f5fd0" font-weight="600">无合法放置才升级到 reclaim</text>
+  <text x="342" y="220" font-size="12.5" fill="#6b6f76">升级发生在尚未写入任何寄存器时</text>
+
+  <text x="24" y="262" font-size="14" fill="#1f2328" font-weight="600">三条激活路线的写入口与复位策略</text>
+  <line x1="24" y1="274" x2="616" y2="274" stroke="#e3e2dd"/>
+  <text x="24" y="298" font-size="13.5" fill="#1f2328">路线</text>
+  <text x="150" y="298" font-size="13.5" fill="#1f2328">写入口</text>
+  <text x="430" y="298" font-size="13.5" fill="#1f2328">复位与门控</text>
+  <line x1="24" y1="310" x2="616" y2="310" stroke="#e3e2dd"/>
+  <text x="24" y="334" font-size="13.5" fill="#4a4f57">xve_pair（默认）</text>
+  <text x="150" y="334" font-size="13.5" fill="#4a4f57">BAR0 XVE MMIO 页</text>
+  <text x="430" y="334" font-size="13.5" fill="#4a4f57">需要 SBR</text>
+  <line x1="24" y1="346" x2="616" y2="346" stroke="#e3e2dd"/>
+  <text x="24" y="370" font-size="13.5" fill="#2f5fd0" font-weight="600">config（新增）</text>
+  <text x="150" y="370" font-size="13.5" fill="#4a4f57">PCIe 配置空间 0x610 等</text>
+  <text x="430" y="370" font-size="13.5" fill="#4a4f57">不 SBR、不碰 XVE 页</text>
+  <line x1="24" y1="382" x2="616" y2="382" stroke="#e3e2dd"/>
+  <text x="24" y="403" font-size="13.5" fill="#4a4f57">cya_cfg</text>
+  <text x="150" y="403" font-size="13.5" fill="#4a4f57">BAR0 XVE MMIO 页</text>
+  <text x="430" y="403" font-size="13.5" fill="#4a4f57">需要 SBR</text>
+</svg>
