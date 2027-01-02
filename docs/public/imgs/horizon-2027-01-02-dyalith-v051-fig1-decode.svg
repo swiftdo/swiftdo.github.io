@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 386" width="640" height="386" role="img">
+<title>DeepSeek-V4.1-Flash 在 4 张 32 GiB Volta PCIe 卡上的解码速度（官方 BENCHMARKS.md，tok/s）</title>
+<desc>横向条形图：v0.5.1 面板列出 4 组解码数字，Notes 表列出 10.5M TurboQuant 在 1 至 4 卡上的 serve LRU 缩放数字。</desc>
+<rect x="0" y="0" width="640" height="386" fill="#f7f7f5"/>
+<rect x="0.5" y="0.5" width="639" height="385" rx="8" fill="none" stroke="#e3e2dd"/>
+<text x="24" y="36" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="600" fill="#1f1f1c" text-anchor="start">官方 v0.5.1 面板的 DeepSeek-V4.1-Flash 解码速度</text>
+<text x="24" y="56" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" fill="#6b6a64" text-anchor="start">4 卡 = 2×V100S + 2×PG500，32 GiB HBM2，无 NVLink；单位为 tok/s</text>
+<line x1="252.0" y1="78" x2="252.0" y2="360" stroke="#d9d8d2" stroke-width="1"/>
+<text x="252.0" y="373" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="#6b6a64" text-anchor="middle">0</text>
+<line x1="368.0" y1="78" x2="368.0" y2="360" stroke="#d9d8d2" stroke-width="1"/>
+<text x="368.0" y="373" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="#6b6a64" text-anchor="middle">100</text>
+<line x1="484.0" y1="78" x2="484.0" y2="360" stroke="#d9d8d2" stroke-width="1"/>
+<text x="484.0" y="373" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="#6b6a64" text-anchor="middle">200</text>
+<line x1="600.0" y1="78" x2="600.0" y2="360" stroke="#d9d8d2" stroke-width="1"/>
+<text x="600.0" y="373" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="10.5" font-weight="400" fill="#6b6a64" text-anchor="middle">300</text>
+<text x="24" y="97" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="#2f5fd0" text-anchor="start">v0.5.1 面板：IQ2_XXS 与 10.5M TurboQuant</text>
+<text x="24" y="118" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">IQ2_XXS，代码</text>
+<rect x="252.0" y="106" width="329.6" height="18" rx="2" fill="#2f5fd0"/>
+<text x="587.556" y="119" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">284.1</text>
+<text x="24" y="148" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">IQ2_XXS，热态</text>
+<rect x="252.0" y="136" width="133.9" height="18" rx="2" fill="#2f5fd0"/>
+<text x="391.86400000000003" y="149" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">115.4</text>
+<text x="24" y="178" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">10.5M TQ，300K 现场</text>
+<rect x="252.0" y="166" width="218.8" height="18" rx="2" fill="#2f5fd0"/>
+<text x="476.77599999999995" y="179" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">188.6</text>
+<text x="24" y="208" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">10.5M TQ，829K 现场</text>
+<rect x="252.0" y="196" width="118.6" height="18" rx="2" fill="#2f5fd0"/>
+<text x="376.552" y="209" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">102.2</text>
+<text x="24" y="244" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="600" fill="#2f5fd0" text-anchor="start">Notes 表：10.5M TurboQuant，serve LRU 各档</text>
+<text x="24" y="265" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">TP=4，热 LRU</text>
+<rect x="252.6" y="253" width="91.3" height="18" rx="2" fill="#9fb6e6"/>
+<text x="349.872" y="266" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">79.20</text>
+<text x="24" y="295" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">TP=3，热 LRU</text>
+<rect x="252.6" y="283" width="55.7" height="18" rx="2" fill="#9fb6e6"/>
+<text x="314.3296" y="296" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">48.56</text>
+<text x="24" y="325" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">TP=2，冷 LRU</text>
+<rect x="252.6" y="313" width="22.2" height="18" rx="2" fill="#9fb6e6"/>
+<text x="280.8172" y="326" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">19.67</text>
+<text x="24" y="355" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" fill="#1f1f1c" text-anchor="start">TP=1，冷 LRU</text>
+<rect x="252.6" y="343" width="15.1" height="18" rx="2" fill="#9fb6e6"/>
+<text x="273.66" y="356" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#1f1f1c" text-anchor="start">13.50</text>
+</svg>
