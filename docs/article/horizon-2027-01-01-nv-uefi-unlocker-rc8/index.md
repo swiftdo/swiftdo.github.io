@@ -16,7 +16,7 @@ tags:
 
 nv-uefi-unlocker 是一个用 Rust 写的 UEFI 预驱动 NVIDIA 显卡解锁工具，面向 GTX 16 与 RTX 20、30、40 系列。项目在 2027 年 1 月 1 日（UTC）发布 v2.3.0-rc8 预发布版。
 
-这版把 ReBAR 激活与 BAR1 放置改为可自动选路的多路线流程。
+这版把 ReBAR 激活与 BAR1 放置改为可自动选路的多路线流程，新增的 Turing `config` 路线经 PCIe 配置空间写入，不需要 SBR。
 
 本版还新增一项硅上尚未验证的 30 系写入方案。GitHub 上标记为最新稳定版的仍是 v2.2.1。
 
@@ -68,10 +68,11 @@ rebar_realloc = auto
 
 FAQ 写明可选的 `tx.ini` 放在 U 盘根目录，例如 `\tx.ini`，同一个开关在 ini 与 marker 两处都设会被拒绝引导。
 
-30 系要试 42 写金标时，制盘多加一个参数：
+30 系要试 42 写金标时，制盘时把 `-Ga102Payload` 设为 `aon-all`：
 
 ```powershell
-.\make-usbroot.ps1 -Ga102Payload aon-all
+.\make-usbroot.ps1 `
+  -Ga102Payload aon-all
 ```
 
 进入系统后，Windows 用发布页附带的 `ssdiag` 0.9.16 检查，Linux 在源码仓库运行 `sudo python3 tools/diag-unlock.py`。
